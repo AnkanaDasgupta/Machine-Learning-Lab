@@ -1,0 +1,1245 @@
+Inches,Ram_GB,Weight_kg,Company,TypeName,ScreenResolution,Cpu,Memory,Gpu,OpSys,Price,PriceCategory
+13.3,8,1.37,Apple,Ultrabook,IPS Panel Retina Display 2560x1600,Intel Core i5 2.3GHz,128GB SSD,Intel Iris Plus Graphics 640,macOS,71378.6832,premium
+13.3,8,1.34,Apple,Ultrabook,1440x900,Intel Core i5 1.8GHz,128GB Flash Storage,Intel HD Graphics 6000,macOS,47895.5232,midrange
+15.6,8,1.86,HP,Notebook,Full HD 1920x1080,Intel Core i5 7200U 2.5GHz,256GB SSD,Intel HD Graphics 620,No OS,30636.0,budget
+15.4,16,1.83,Apple,Ultrabook,IPS Panel Retina Display 2880x1800,Intel Core i7 2.7GHz,512GB SSD,AMD Radeon Pro 455,macOS,135195.336,premium
+13.3,8,1.37,Apple,Ultrabook,IPS Panel Retina Display 2560x1600,Intel Core i5 3.1GHz,256GB SSD,Intel Iris Plus Graphics 650,macOS,96095.808,premium
+15.6,4,2.1,Acer,Notebook,1366x768,AMD A9-Series 9420 3GHz,500GB HDD,AMD Radeon R5,Windows 10,21312.0,budget
+15.4,16,2.04,Apple,Ultrabook,IPS Panel Retina Display 2880x1800,Intel Core i7 2.2GHz,256GB Flash Storage,Intel Iris Pro Graphics,Mac OS X,114017.6016,premium
+13.3,8,1.34,Apple,Ultrabook,1440x900,Intel Core i5 1.8GHz,256GB Flash Storage,Intel HD Graphics 6000,macOS,61735.536,midrange
+14.0,16,1.3,Asus,Ultrabook,Full HD 1920x1080,Intel Core i7 8550U 1.8GHz,512GB SSD,Nvidia GeForce MX150,Windows 10,79653.6,premium
+14.0,8,1.6,Acer,Ultrabook,IPS Panel Full HD 1920x1080,Intel Core i5 8250U 1.6GHz,256GB SSD,Intel UHD Graphics 620,Windows 10,41025.6,midrange
+15.6,4,1.86,HP,Notebook,1366x768,Intel Core i5 7200U 2.5GHz,500GB HDD,Intel HD Graphics 620,No OS,20986.992,budget
+15.6,4,1.86,HP,Notebook,Full HD 1920x1080,Intel Core i3 6006U 2GHz,500GB HDD,Intel HD Graphics 520,No OS,18381.0672,budget
+15.4,16,1.83,Apple,Ultrabook,IPS Panel Retina Display 2880x1800,Intel Core i7 2.8GHz,256GB SSD,AMD Radeon Pro 555,macOS,130001.6016,premium
+15.6,4,2.2,Dell,Notebook,Full HD 1920x1080,Intel Core i3 6006U 2GHz,256GB SSD,AMD Radeon R5 M430,Windows 10,26581.392,budget
+12.0,8,0.92,Apple,Ultrabook,IPS Panel Retina Display 2304x1440,Intel Core M m3 1.2GHz,256GB SSD,Intel HD Graphics 615,macOS,67260.672,midrange
+13.3,8,1.37,Apple,Ultrabook,IPS Panel Retina Display 2560x1600,Intel Core i5 2.3GHz,256GB SSD,Intel Iris Plus Graphics 640,macOS,80908.344,premium
+15.6,8,2.2,Dell,Notebook,Full HD 1920x1080,Intel Core i7 7500U 2.7GHz,256GB SSD,AMD Radeon R5 M430,Windows 10,39693.6,midrange
+15.4,16,1.83,Apple,Ultrabook,IPS Panel Retina Display 2880x1800,Intel Core i7 2.9GHz,512GB SSD,AMD Radeon Pro 560,macOS,152274.24,premium
+15.6,8,2.2,Lenovo,Notebook,Full HD 1920x1080,Intel Core i3 7100U 2.4GHz,1TB HDD,Nvidia GeForce 940MX,No OS,26586.72,budget
+13.3,8,1.22,Dell,Ultrabook,IPS Panel Full HD / Touchscreen 1920x1080,Intel Core i5 8250U 1.6GHz,128GB SSD,Intel UHD Graphics 620,Windows 10,52161.12,midrange
+15.6,8,2.5,Lenovo,Gaming,IPS Panel Full HD 1920x1080,Intel Core i5 7300HQ 2.5GHz,128GB SSD +  1TB HDD,Nvidia GeForce GTX 1050,Windows 10,53226.72,midrange
+15.6,4,1.86,HP,Notebook,1366x768,AMD E-Series E2-9000e 1.5GHz,500GB HDD,AMD Radeon R2,No OS,13746.24,budget
+13.3,8,1.62,Dell,2 in 1 Convertible,Full HD / Touchscreen 1920x1080,Intel Core i5 8250U 1.6GHz,256GB SSD,Intel UHD Graphics 620,Windows 10,43636.32,midrange
+15.6,8,1.91,HP,Ultrabook,Full HD 1920x1080,Intel Core i7 8550U 1.8GHz,256GB SSD,Intel HD Graphics 620,Windows 10,35111.52,budget
+15.6,4,2.3,Dell,Notebook,1366x768,Intel Core i3 6006U 2GHz,1TB HDD,Intel HD Graphics 520,Windows 10,22305.1392,budget
+13.3,8,1.35,Apple,Ultrabook,1440x900,Intel Core i5 1.6GHz,128GB Flash Storage,Intel HD Graphics 6000,Mac OS X,58554.72,midrange
+15.6,8,2.2,Dell,Notebook,Full HD 1920x1080,Intel Core i5 8250U 1.6GHz,256GB SSD,AMD Radeon 530,Windows 10,42624.0,midrange
+15.6,8,1.88,Dell,Ultrabook,Full HD 1920x1080,Intel Core i7 8650U 1.9GHz,256GB SSD +  256GB SSD,Intel UHD Graphics 620,Windows 10,69157.44,premium
+17.3,8,2.5,HP,Notebook,Full HD 1920x1080,Intel Core i5 8250U 1.6GHz,1TB HDD,Nvidia GeForce 930MX,Windows 10,47738.88,midrange
+15.6,4,1.89,Chuwi,Notebook,Full HD 1920x1080,Intel Atom x5-Z8300 1.44GHz,64GB Flash Storage,Intel HD Graphics,Windows 10,13053.0672,budget
+14.0,2,1.65,Asus,Notebook,1366x768,AMD E-Series E2-6110 1.5GHz,32GB Flash Storage,AMD Radeon R2,Windows 10,10602.72,budget
+17.3,4,2.71,HP,Notebook,Full HD 1920x1080,AMD A6-Series 9220 2.5GHz,500GB HDD,AMD Radeon 530,Windows 10,23389.92,budget
+13.3,16,1.2,Dell,Ultrabook,Touchscreen / Quad HD+ 3200x1800,Intel Core i7 8550U 1.8GHz,512GB SSD,Intel UHD Graphics 620,Windows 10,99580.32,premium
+13.3,8,1.35,Apple,Ultrabook,1440x900,Intel Core i5 1.6GHz,256GB Flash Storage,Intel HD Graphics 6000,Mac OS X,53173.44,midrange
+14.0,4,1.44,Lenovo,Notebook,1366x768,Intel Celeron Dual Core N3350 1.1GHz,64GB Flash Storage,Intel HD Graphics 500,Windows 10,13266.72,budget
+15.6,4,2.1,Acer,Notebook,1366x768,Intel Core i3 7130U 2.7GHz,1TB HDD,Intel HD Graphics 620,Linux,19553.76,budget
+17.3,8,2.8,Dell,Notebook,IPS Panel Full HD 1920x1080,Intel Core i5 8250U 1.6GHz,128GB SSD +  1TB HDD,AMD Radeon 530,Windows 10,52161.12,midrange
+15.6,4,1.86,HP,Notebook,1366x768,Intel Core i5 7200U 2.5GHz,1TB HDD,Intel HD Graphics 620,Windows 10,26037.4032,budget
+15.6,8,2.1,HP,Notebook,Full HD 1920x1080,Intel Core i5 8250U 1.6GHz,256GB SSD,Nvidia GeForce 930MX,Windows 10,46833.12,midrange
+15.6,4,2.0,Asus,Notebook,Full HD 1920x1080,Intel Core i3 6006U 2GHz,1TB HDD,Intel HD Graphics 620,Linux,20725.92,budget
+15.6,16,2.65,Dell,Gaming,IPS Panel Full HD 1920x1080,Intel Core i7 7700HQ 2.8GHz,256GB SSD +  1TB HDD,Nvidia GeForce GTX 1060,Windows 10,79866.72,premium
+15.6,8,2.3,Asus,Notebook,1366x768,Intel Core i5 7200U 2.5GHz,1TB HDD,Nvidia GeForce 940MX,Linux,27864.9072,budget
+15.6,4,2.2,Acer,Notebook,IPS Panel Full HD 1920x1080,Intel Core i5 8250U 1.6GHz,256GB SSD,Intel UHD Graphics 620,Windows 10,36336.96,budget
+17.3,12,2.77,Dell,2 in 1 Convertible,Full HD / Touchscreen 1920x1080,Intel Core i5 8250U 1.6GHz,1TB HDD,Nvidia GeForce 150MX,Windows 10,53226.72,midrange
+13.3,8,1.37,Apple,Ultrabook,IPS Panel Retina Display 2560x1600,Intel Core i5 2.0GHz,256GB SSD,Intel Iris Graphics 540,macOS,75604.32,premium
+17.3,8,3.2,Asus,Gaming,Full HD 1920x1080,AMD Ryzen 1700 3GHz,256GB SSD +  1TB HDD,AMD Radeon RX 580,Windows 10,69210.72,premium
+15.6,4,2.3,Dell,Notebook,Full HD 1920x1080,Intel Core i5 7200U 2.5GHz,256GB SSD,AMD Radeon R5 M430,Windows 10,34045.92,budget
+17.3,4,2.8,Asus,Notebook,1366x768,Intel Pentium Quad Core N4200 1.1GHz,1TB HDD,Nvidia GeForce 920MX,Windows 10,24828.48,budget
+15.6,8,2.2,Acer,Notebook,IPS Panel Full HD 1920x1080,Intel Core i7 8550U 1.8GHz,256GB SSD,Nvidia GeForce MX150,Windows 10,44808.48,midrange
+15.6,4,1.86,HP,Notebook,Full HD 1920x1080,AMD A6-Series 9220 2.5GHz,256GB SSD,AMD Radeon R4 Graphics,Windows 10,21231.5472,budget
+13.3,8,1.49,HP,Notebook,Full HD 1920x1080,Intel Core i7 8550U 1.8GHz,512GB SSD,Intel UHD Graphics 620,Windows 10,58767.84,midrange
+15.6,4,2.4,Acer,Notebook,1366x768,Intel Core i3 7100U 2.4GHz,1TB HDD,Intel HD Graphics 620,Windows 10,20459.52,budget
+15.6,8,2.13,Dell,Notebook,Full HD 1920x1080,Intel Core i7 8550U 1.8GHz,256GB SSD,AMD Radeon 520,Windows 10,40908.384,midrange
+15.6,4,1.91,HP,Notebook,Full HD 1920x1080,Intel Core i3 6006U 2GHz,128GB SSD,Intel HD Graphics 520,Windows 10,23389.92,budget
+15.6,4,2.0,Asus,Notebook,1366x768,Intel Core i5 7200U 2.5GHz,256GB SSD,Intel HD Graphics 620,Windows 10,31232.2032,budget
+17.3,16,2.43,MSI,Gaming,Full HD 1920x1080,Intel Core i7 7700HQ 2.8GHz,256GB SSD +  2TB HDD,Nvidia GeForce GTX 1070,Windows 10,130482.72,premium
+15.6,4,2.0,Asus,Notebook,Full HD 1920x1080,Intel Core i3 6006U 2GHz,256GB SSD,Intel HD Graphics 520,Linux,22111.2,budget
+17.3,16,2.8,Dell,Notebook,Full HD 1920x1080,Intel Core i7 8550U 1.8GHz,256GB SSD +  2TB HDD,AMD Radeon 530,Windows 10,69210.72,premium
+14.0,8,1.7,Dell,Ultrabook,Full HD 1920x1080,Intel Core i5 8250U 1.6GHz,256GB SSD,Intel UHD Graphics 620,Windows 10,46833.12,midrange
+14.0,8,1.7,Lenovo,Notebook,IPS Panel Full HD 1920x1080,Intel Core i3 7130U 2.7GHz,256GB SSD,Intel HD Graphics 620,No OS,31914.72,budget
+14.0,8,1.4,Asus,Notebook,Full HD 1920x1080,Intel Core i5 8250U 1.6GHz,256GB SSD,Intel UHD Graphics 620,Windows 10,50136.48,midrange
+15.6,8,1.86,HP,Notebook,Full HD 1920x1080,Intel Core i5 7200U 2.5GHz,256GB SSD,Intel HD Graphics 620,Windows 10,36763.2,budget
+15.6,16,1.8,Asus,Ultrabook,Full HD 1920x1080,Intel Core i7 7700HQ 2.8GHz,512GB SSD,Nvidia GeForce GTX 1050 Ti,Windows 10,105654.24,premium
+15.6,4,1.86,HP,Notebook,1366x768,Intel Core i3 6006U 2GHz,500GB HDD,AMD Radeon 520,Windows 10,23373.4032,budget
+14.0,4,1.44,HP,Notebook,1366x768,Intel Celeron Dual Core N3060 1.6GHz,32GB SSD,Intel HD Graphics 400,Windows 10,12201.12,budget
+15.6,4,1.9,Lenovo,Notebook,Full HD 1920x1080,Intel Core i5 7200U 2.5GHz,1TB HDD,Intel HD Graphics 620,Windows 10,29250.72,budget
+17.3,12,3.0,Asus,Gaming,Full HD 1920x1080,Intel Core i7 7700HQ 2.8GHz,1TB HDD,Nvidia GeForce GTX 1050 Ti,Linux,50562.72,midrange
+13.5,4,1.252,Microsoft,Ultrabook,Touchscreen 2256x1504,Intel Core i5 7200U 2.5GHz,128GB SSD,Intel HD Graphics 620,Windows 10 S,58021.92,midrange
+13.3,64,1.4,Dell,Ultrabook,IPS Panel Full HD 1920x1080,Intel Core i7 8550U 1.8GHz,256GB SSD,AMD Radeon 530,Windows 10,50882.4,midrange
+15.6,8,2.2,Dell,Notebook,Full HD 1920x1080,Intel Core i7 8550U 1.8GHz,256GB SSD,AMD Radeon 530,Windows 10,46353.6,midrange
+17.3,8,2.7,MSI,Gaming,Full HD 1920x1080,Intel Core i5 7300HQ 2.5GHz,128GB SSD +  1TB HDD,Nvidia GeForce GTX 1050,Windows 10,58341.6,midrange
+14.0,8,2.1,Acer,Notebook,1366x768,Intel Core i3 6006U 2GHz,1TB HDD,Intel HD Graphics 520,Windows 10,20725.92,budget
+15.6,8,2.2,Asus,Gaming,Full HD 1920x1080,Intel Core i7 7700HQ 2.8GHz,1TB HDD,Nvidia GeForce GTX 1050,Windows 10,50562.72,midrange
+15.6,8,2.2,Lenovo,Notebook,Full HD 1920x1080,Intel Core i5 7200U 2.5GHz,2TB HDD,Intel HD Graphics 620,No OS,27652.32,budget
+15.6,8,2.02,Dell,Notebook,Full HD 1920x1080,Intel Core i7 8550U 1.8GHz,128GB SSD +  1TB HDD,Intel UHD Graphics 620,Windows 10,45554.4,midrange
+15.6,4,2.2,Acer,Notebook,Full HD 1920x1080,Intel Core i3 7130U 2.7GHz,1TB HDD,Nvidia GeForce MX130,Windows 10,28238.4,budget
+17.3,8,2.5,HP,Notebook,Full HD 1920x1080,Intel Core i5 8250U 1.6GHz,128GB SSD +  1TB HDD,Nvidia GeForce 930MX,Windows 10,52054.56,midrange
+15.6,8,1.88,Dell,Ultrabook,IPS Panel Full HD 1920x1080,Intel Core i5 8250U 1.6GHz,256GB SSD,Intel UHD Graphics 620,Windows 10,58403.4048,midrange
+12.0,8,0.92,Apple,Ultrabook,IPS Panel Retina Display 2304x1440,Intel Core i5 1.3GHz,512GB SSD,Intel HD Graphics 615,macOS,80452.8,premium
+14.0,8,1.63,HP,Notebook,Full HD 1920x1080,Intel Core i5 8250U 1.6GHz,256GB SSD,Intel HD Graphics 620,Windows 10,45820.8,midrange
+15.6,4,2.2,Lenovo,Notebook,Full HD 1920x1080,AMD A6-Series 9220 2.5GHz,128GB SSD,AMD R4 Graphics,Windows 10,21258.72,budget
+15.6,4,2.1,Acer,Notebook,1366x768,AMD A9-Series 9420 3GHz,1TB HDD,AMD Radeon R5,Windows 10,21045.6,budget
+15.6,16,2.65,Dell,Gaming,IPS Panel Full HD 1920x1080,Intel Core i7 7700HQ 2.8GHz,128GB SSD +  1TB HDD,Nvidia GeForce GTX 1050 Ti,Windows 10,71874.72,premium
+15.6,8,1.83,HP,Ultrabook,IPS Panel Full HD 1920x1080,Intel Core i7 8550U 1.8GHz,256GB SSD,Nvidia GeForce GTX 940MX,Windows 10,37242.72,budget
+15.6,8,1.96,HP,Notebook,Full HD 1920x1080,Intel Core i5 7200U 2.5GHz,256GB SSD,Intel HD Graphics 620,Windows 10,31914.1872,budget
+15.6,16,2.2,Asus,Gaming,IPS Panel Full HD 1920x1080,Intel Core i7 7700HQ 2.8GHz,128GB SSD +  1TB HDD,Nvidia GeForce GTX 1060,Windows 10,77202.72,premium
+13.3,8,1.21,Dell,Ultrabook,IPS Panel Full HD 1920x1080,Intel Core i7 8550U 1.8GHz,256GB SSD,Intel UHD Graphics 620,Windows 10,87858.72,premium
+15.6,8,2.45,Asus,Gaming,Full HD 1920x1080,AMD FX 9830P 3GHz,1TB HDD,AMD Radeon RX 560,Windows 10,37242.72,budget
+15.6,2,2.2,Acer,Notebook,Full HD 1920x1080,Intel Core i7 8550U 1.8GHz,1TB HDD,Nvidia GeForce MX150,Windows 10,36709.92,budget
+13.3,16,1.49,HP,Notebook,Full HD 1920x1080,Intel Core i7 8550U 1.8GHz,512GB SSD,Intel UHD Graphics 620,Windows 10,63776.16,midrange
+15.6,8,2.65,Dell,Gaming,Full HD 1920x1080,Intel Core i5 7300HQ 2.5GHz,256GB SSD,Nvidia GeForce GTX 1060,Windows 10,63669.6,midrange
+14.0,8,1.25,Asus,Ultrabook,Full HD 1920x1080,Intel Core i7 7500U 2.7GHz,256GB SSD,Intel HD Graphics 620,Windows 10,55890.72,midrange
+13.3,8,1.5,Acer,2 in 1 Convertible,IPS Panel Full HD / Touchscreen 1920x1080,Intel Core i5 8250U 1.6GHz,256GB SSD,Intel UHD Graphics 620,Windows 10,45128.16,midrange
+15.6,8,2.2,Dell,Notebook,Full HD 1920x1080,Intel Core i7 7500U 2.7GHz,1TB HDD,AMD Radeon R5 M430,Linux,31962.672,budget
+15.6,4,2.2,Dell,Notebook,Full HD 1920x1080,Intel Core i3 6006U 2GHz,256GB SSD,AMD Radeon R5 M430,Linux,25840.8,budget
+15.6,6,2.0,Asus,Notebook,Full HD 1920x1080,Intel Core i3 7100U 2.4GHz,256GB SSD,Nvidia GeForce 920M,Windows 10,30742.56,budget
+15.6,12,2.62,HP,Gaming,IPS Panel Full HD 1920x1080,Intel Core i7 7700HQ 2.8GHz,128GB SSD +  1TB HDD,Nvidia GeForce GTX 1050,Windows 10,66546.72,midrange
+15.6,8,1.91,HP,Notebook,Full HD 1920x1080,Intel Core i7 7500U 2.7GHz,256GB SSD,AMD Radeon 530,Windows 10,38308.32,budget
+15.6,4,2.1,HP,Notebook,Full HD 1920x1080,AMD E-Series E2-9000e 1.5GHz,500GB HDD,AMD Radeon R2,Windows 10,18594.72,budget
+15.6,8,2.2,Dell,Notebook,Full HD 1920x1080,Intel Core i5 8250U 1.6GHz,1TB HDD,AMD Radeon 520,Linux,34472.16,budget
+13.3,8,1.38,HP,Ultrabook,IPS Panel Full HD 1920x1080,Intel Core i7 7500U 2.7GHz,256GB SSD,Nvidia GeForce MX150,Windows 10,59620.32,midrange
+13.5,8,1.252,Microsoft,Ultrabook,Touchscreen 2256x1504,Intel Core i5 7200U 2.5GHz,256GB SSD,Intel HD Graphics 620,Windows 10 S,71395.2,premium
+14.0,6,1.58,HP,Notebook,IPS Panel Full HD 1920x1080,Intel Core i5 7200U 2.5GHz,256GB SSD,Nvidia GeForce 940MX,Windows 10,35111.52,budget
+15.6,4,1.85,Lenovo,Notebook,Full HD 1920x1080,Intel Core i3 6006U 2GHz,1TB HDD,Intel HD Graphics 520,Windows 10,22105.872,budget
+14.0,8,1.3,Asus,Ultrabook,IPS Panel Full HD 1920x1080,Intel Core i7 7500U 2.7GHz,256GB SSD,Nvidia GeForce 940MX,Windows 10,63563.04,midrange
+15.6,16,2.2,MSI,Gaming,Full HD 1920x1080,Intel Core i7 7700HQ 2.8GHz,256GB SSD +  1TB HDD,Nvidia GeForce GTX 1050 Ti,Windows 10,69210.72,premium
+14.0,8,1.58,Lenovo,Notebook,IPS Panel Full HD 1920x1080,Intel Core i7 7500U 2.7GHz,256GB SSD,Intel HD Graphics 620,Windows 10,78854.4,premium
+15.6,16,1.5,Asus,Ultrabook,Full HD 1920x1080,Intel Core i7 8550U 1.8GHz,256GB SSD +  1TB HDD,Nvidia GeForce MX150,Windows 10,67239.36,midrange
+13.3,8,1.23,Dell,Ultrabook,Quad HD+ / Touchscreen 3200x1800,Intel Core i7 7560U 2.4GHz,256GB SSD,Intel Iris Plus Graphics 640,Windows 10,73473.12,premium
+13.3,8,1.37,Lenovo,2 in 1 Convertible,IPS Panel Full HD / Touchscreen 1920x1080,Intel Core i5 7200U 2.5GHz,256GB SSD,Intel HD Graphics 620,Windows 10,74538.72,premium
+14.0,4,1.63,HP,Notebook,IPS Panel 1366x768,Intel Core i5 8250U 1.6GHz,500GB HDD,Intel UHD Graphics 620,Windows 10,38468.16,budget
+13.3,8,1.21,Dell,Ultrabook,IPS Panel Full HD 1920x1080,Intel Core i5 8250U 1.6GHz,256GB SSD,Intel UHD Graphics 620,Windows 10,86793.12,premium
+14.0,8,1.63,HP,Notebook,Full HD 1920x1080,Intel Core i7 8550U 1.8GHz,512GB SSD,Intel UHD Graphics 620,Windows 10,57755.52,midrange
+15.6,8,2.16,Dell,Notebook,IPS Panel Full HD 1920x1080,Intel Core i7 8550U 1.8GHz,256GB SSD +  1TB HDD,Nvidia GeForce 940MX,Windows 10,60223.9824,midrange
+17.3,4,2.0,Asus,Notebook,Full HD 1920x1080,Intel Core i3 6006U 2GHz,1TB HDD,Nvidia GeForce 920MX,Windows 10,30049.92,budget
+15.6,8,1.7,Asus,Notebook,Full HD 1920x1080,Intel Core i7 8550U 1.8GHz,256GB SSD,Nvidia GeForce 940MX,Windows 10,59567.04,midrange
+15.6,6,2.1,Acer,Notebook,IPS Panel Full HD / Touchscreen 1920x1080,Intel Core i3 7100U 2.4GHz,1TB HDD,Intel HD Graphics 620,Windows 10,25521.12,budget
+15.6,16,1.8,MSI,Gaming,Full HD 1920x1080,Intel Core i7 7700HQ 2.8GHz,256GB SSD +  2TB HDD,Nvidia GeForce GTX 1070,Windows 10,119427.12,premium
+15.6,8,2.2,Lenovo,Notebook,Full HD 1920x1080,Intel Core i5 7200U 2.5GHz,256GB SSD,Nvidia GeForce 940MX,No OS,33513.12,budget
+17.3,16,2.5,HP,Notebook,Full HD 1920x1080,Intel Core i7 8550U 1.8GHz,512GB SSD,Nvidia GeForce 930MX,Windows 10,67718.88,midrange
+15.6,4,2.1,Acer,Notebook,1366x768,AMD A9-Series 9420 3GHz,256GB SSD,AMD Radeon R5,Windows 10,24029.28,budget
+14.0,8,1.63,HP,Notebook,Full HD 1920x1080,Intel Core i5 8250U 1.6GHz,1TB HDD,Intel UHD Graphics 620,Windows 10,43263.36,midrange
+14.0,4,1.65,Asus,Notebook,1366x768,AMD E-Series 6110 1.5GHz,64GB SSD,AMD Radeon R2,Windows 10 S,14811.3072,budget
+17.3,16,2.8,Dell,Notebook,Full HD 1920x1080,Intel Core i7 8550U 1.8GHz,256GB SSD +  2TB HDD,AMD Radeon 530,Windows 10,74378.88,premium
+17.3,8,2.5,HP,Notebook,Full HD 1920x1080,Intel Core i5 8250U 1.6GHz,256GB SSD,Intel UHD Graphics 620,Windows 10,49443.84,midrange
+15.6,8,2.36,Dell,Notebook,1366x768,Intel Core i5 7200U 2.5GHz,1TB HDD,AMD Radeon R7 M445,Windows 10,34045.3872,budget
+15.6,4,2.2,Dell,Notebook,Full HD 1920x1080,Intel Core i3 6006U 2GHz,1TB HDD,AMD Radeon R5 M430,Windows 10,23922.72,budget
+14.0,8,1.6,Acer,Ultrabook,IPS Panel Full HD 1920x1080,Intel Core i7 8550U 1.8GHz,256GB SSD,Intel UHD Graphics 620,Windows 10,47099.52,midrange
+15.6,4,7.2,Acer,Notebook,Full HD 1920x1080,Intel Core i3 7130U 2.7GHz,256GB SSD,Nvidia GeForce MX130,Windows 10,30476.16,budget
+15.6,8,2.05,HP,Notebook,1366x768,Intel Core i7 7500U 2.7GHz,1TB HDD,Intel HD Graphics 620,Windows 10,31861.44,budget
+14.0,8,1.63,HP,Notebook,Full HD 1920x1080,Intel Core i7 8550U 1.8GHz,256GB SSD,Intel UHD Graphics 620,Windows 10,52640.64,midrange
+15.6,4,1.9,Lenovo,Notebook,1366x768,Intel Celeron Dual Core N3350 1.1GHz,1TB HDD,Intel HD Graphics 500,No OS,13445.7408,budget
+17.3,8,3.0,Asus,Gaming,Full HD 1920x1080,Intel Core i5 7300HQ 2.5GHz,128GB SSD +  1TB HDD,Nvidia GeForce GTX 1050,Windows 10,49976.64,midrange
+15.6,4,2.2,Lenovo,Notebook,Full HD 1920x1080,Intel Core i5 7200U 2.5GHz,1TB HDD,Nvidia GeForce 920MX,No OS,26586.72,budget
+13.3,4,1.32,HP,Notebook,IPS Panel Full HD 1920x1080,Intel Core i5 7200U 2.5GHz,256GB SSD,Intel HD Graphics 620,Windows 10,37242.72,budget
+17.3,4,3.0,Acer,Notebook,IPS Panel Full HD 1920x1080,Intel Core i3 7130U 2.7GHz,1TB HDD,Nvidia GeForce MX130,Windows 10,34898.4,budget
+14.0,8,1.75,Lenovo,Notebook,IPS Panel Full HD 1920x1080,Intel Core i5 8250U 1.6GHz,256GB SSD,AMD Radeon RX 550,Windows 10,59461.5456,midrange
+15.6,8,2.4,Lenovo,Gaming,IPS Panel Full HD 1920x1080,Intel Core i7 7700HQ 2.8GHz,256GB SSD,Nvidia GeForce GTX 1050M,No OS,46300.32,midrange
+15.6,4,2.1,Toshiba,Notebook,1366x768,Intel Core i5 6200U 2.3GHz,500GB HDD,Intel HD Graphics 520,Windows 10,32074.56,budget
+15.6,4,1.86,HP,Notebook,1366x768,AMD A6-Series 9220 2.5GHz,256GB SSD,AMD Radeon R4 Graphics,Windows 10,19660.32,budget
+14.0,8,1.25,Asus,Ultrabook,Full HD 1920x1080,Intel Core i7 8550U 1.8GHz,256GB SSD,Intel UHD Graphics 620,Windows 10,58554.72,midrange
+12.5,8,0.97,HP,Ultrabook,IPS Panel 4K Ultra HD / Touchscreen 3840x2160,Intel Core M 6Y75 1.2GHz,512GB SSD,Intel HD Graphics 515,Windows 10,107305.92,premium
+15.6,4,2.0,Asus,Notebook,Full HD 1920x1080,Intel Celeron Dual Core N3350 1.1GHz,1TB HDD,Intel HD Graphics 500,Windows 10,18328.32,budget
+15.6,4,2.1,Acer,Notebook,1366x768,Intel Core i3 6006U 2GHz,1TB HDD,Intel HD Graphics 520,Windows 10,23816.16,budget
+15.6,16,2.56,Dell,Gaming,Full HD 1920x1080,Intel Core i7 7700HQ 2.8GHz,512GB SSD,Nvidia GeForce GTX 1050,Windows 10,66560.5728,midrange
+15.6,8,2.62,Dell,Gaming,Full HD 1920x1080,Intel Core i7 7700HQ 2.8GHz,1.0TB Hybrid,Nvidia GeForce GTX 1050,Windows 10,47898.72,midrange
+15.6,4,1.9,Lenovo,Notebook,1366x768,Intel Core i5 7200U 2.5GHz,128GB SSD,Intel HD Graphics 620,Windows 10,26533.44,budget
+17.3,16,2.8,MSI,Gaming,Full HD 1920x1080,Intel Core i7 7700HQ 2.8GHz,256GB SSD +  1TB HDD,Nvidia GeForce GTX 1060,Windows 10,100699.2,premium
+14.0,4,1.48,HP,Ultrabook,Full HD 1920x1080,Intel Core i5 7500U 2.7GHz,256GB SSD,Intel HD Graphics 620,Windows 10,57648.96,midrange
+15.6,6,1.91,HP,Notebook,Full HD 1920x1080,Intel Core i5 8250U 1.6GHz,256GB SSD,AMD Radeon 520,Windows 10,32980.32,budget
+14.0,4,1.74,Lenovo,2 in 1 Convertible,IPS Panel Full HD / Touchscreen 1920x1080,Intel Core i3 7100U 2.4GHz,256GB SSD,Intel HD Graphics 620,Windows 10,33513.12,budget
+13.3,8,1.1,Asus,2 in 1 Convertible,Full HD / Touchscreen 1920x1080,Intel Core i5 8250U 1.6GHz,256GB SSD,Intel HD Graphics 620,Windows 10,70063.2,premium
+15.6,8,1.56,Dell,2 in 1 Convertible,Full HD / Touchscreen 1920x1080,Intel Core i7 8550U 1.8GHz,256GB SSD,Intel UHD Graphics 620,Windows 10,55890.72,midrange
+15.6,4,2.1,Toshiba,Notebook,1366x768,Intel Core i3 6006U 2.2GHz,500GB HDD,Intel HD Graphics 520,Windows 10,23816.16,budget
+15.6,4,2.03,Asus,Notebook,1366x768,AMD A9-Series 9420 3GHz,1TB HDD,AMD Radeon R5 M420,Windows 10,21471.84,budget
+17.3,4,3.0,Acer,Notebook,IPS Panel Full HD 1920x1080,Intel Core i5 8250U 1.6GHz,256GB SSD,Nvidia GeForce MX150,Windows 10,42890.4,midrange
+15.6,8,2.13,Dell,Notebook,Full HD 1920x1080,Intel Core i5 8250U 1.6GHz,256GB SSD,AMD Radeon 520,Windows 10,38787.84,budget
+15.6,16,2.5,Lenovo,Gaming,IPS Panel Full HD 1920x1080,Intel Core i7 7700HQ 2.8GHz,256GB SSD,Nvidia GeForce GTX 1050 Ti,Windows 10,57489.12,midrange
+15.6,4,2.1,Acer,Notebook,1366x768,Intel Celeron Dual Core N3350 1.1GHz,1TB HDD,Intel HD Graphics 500,Windows 10,18541.44,budget
+15.6,16,2.4,MSI,Gaming,IPS Panel Full HD 1920x1080,Intel Core i7 7700HQ 2.8GHz,256GB SSD +  1TB HDD,Nvidia GeForce GTX 1060,Windows 10,95850.72,premium
+15.6,4,2.1,Acer,Notebook,1366x768,Intel Pentium Quad Core N4200 1.1GHz,1TB HDD,Intel HD Graphics 505,Windows 10,19367.8128,budget
+15.6,8,2.56,Dell,Gaming,Full HD 1920x1080,Intel Core i7 7700HQ 2.8GHz,128GB SSD +  1TB HDD,Nvidia GeForce GTX 1050,Windows 10,56502.9072,midrange
+17.3,8,3.0,Acer,Notebook,IPS Panel Full HD 1920x1080,Intel Core i5 8250U 1.6GHz,256GB SSD,Nvidia GeForce MX150,Windows 10,45501.12,midrange
+13.3,4,1.49,HP,Notebook,IPS Panel Full HD 1920x1080,Intel Core i5 8250U 1.6GHz,500GB HDD,Intel UHD Graphics 620,Windows 10,40173.12,midrange
+13.0,8,1.05,Huawei,Ultrabook,IPS Panel Full HD 2160x1440,Intel Core i5 7200U 2.5GHz,256GB SSD,Intel HD Graphics 620,Windows 10,71874.72,premium
+17.3,6,2.71,HP,Notebook,IPS Panel Full HD 1920x1080,Intel Core i5 7200U 2.5GHz,2TB HDD,AMD Radeon 520,Windows 10,37242.72,budget
+15.6,4,2.2,Lenovo,Notebook,1366x768,AMD A6-Series 9220 2.9GHz,500GB HDD,AMD Radeon R4 Graphics,No OS,16463.52,budget
+15.6,4,5.4,Toshiba,Notebook,1366x768,Intel Core i3 7100U 2.4GHz,500GB HDD,Intel HD Graphics 620,Windows 10,26053.92,budget
+17.3,8,2.5,HP,Notebook,Full HD 1920x1080,Intel Core i5 8250U 1.6GHz,256GB SSD,Nvidia GeForce 930MX,Windows 10,49177.44,midrange
+15.6,8,2.3,Dell,Notebook,1366x768,Intel Core i3 7100U 2.4GHz,1TB HDD,Intel HD Graphics 620,Windows 10,24455.52,budget
+15.6,4,2.1,Acer,Notebook,1366x768,Intel Core i3 6006U 2GHz,128GB SSD,Intel HD Graphics 520,Windows 10,23922.72,budget
+18.4,32,4.4,MSI,Gaming,Full HD 1920x1080,Intel Core i7 6920HQ 2.9GHz,512GB SSD +  1TB HDD,Nvidia GTX 980 SLI,Windows 10,149130.72,premium
+15.6,8,1.9,Lenovo,Notebook,Full HD 1920x1080,Intel Core i5 7200U 2.5GHz,128GB SSD +  1TB HDD,AMD R17M-M1-70,Windows 10,43316.64,midrange
+13.3,8,1.29,HP,2 in 1 Convertible,IPS Panel 4K Ultra HD / Touchscreen 3840x2160,Intel Core i5 8250U 1.6GHz,256GB SSD,Intel UHD Graphics 620,Windows 10,79866.72,premium
+15.6,16,2.02,Dell,Notebook,Full HD 1920x1080,Intel Core i7 8550U 1.8GHz,256GB SSD +  2TB HDD,AMD Radeon 530,Linux,55890.72,midrange
+13.3,8,1.23,Dell,Ultrabook,Full HD 1920x1080,Intel Core i5 8250U 1.6GHz,256GB SSD,Intel UHD Graphics 620,Windows 10,74538.72,premium
+13.9,16,1.4,Lenovo,2 in 1 Convertible,IPS Panel 4K Ultra HD / Touchscreen 3840x2160,Intel Core i7 8550U 1.8GHz,512GB SSD,Intel UHD Graphics 620,Windows 10,98514.72,premium
+15.6,8,2.0,Toshiba,Notebook,1366x768,Intel Core i5 7200U 2.5GHz,128GB SSD,Intel HD Graphics 620,Windows 10,42251.04,midrange
+15.6,8,1.95,Xiaomi,Notebook,IPS Panel Full HD 1920x1080,Intel Core i5 8250U 1.6GHz,256GB SSD,Nvidia GeForce MX150,No OS,63882.72,midrange
+17.3,16,2.77,Dell,Notebook,Full HD / Touchscreen 1920x1080,Intel Core i7 8550U 1.8GHz,512GB SSD,Nvidia GeForce 150MX,Windows 10,82530.72,premium
+15.6,16,2.06,Dell,Notebook,4K Ultra HD / Touchscreen 3840x2160,Intel Core i7 7700HQ 2.8GHz,512GB SSD,Nvidia GeForce GTX 1050,Windows 10,127712.16,premium
+15.6,8,2.4,Lenovo,Gaming,IPS Panel Full HD 1920x1080,Intel Core i5 7300HQ 2.5GHz,256GB SSD,Nvidia GeForce GTX 1050,No OS,41505.12,midrange
+13.3,8,1.12,Acer,Ultrabook,IPS Panel Full HD 1920x1080,Intel Core i5 7Y54 1.2GHz,256GB SSD,Intel HD Graphics 615,Windows 10,52693.92,midrange
+17.3,8,2.8,Dell,Notebook,Full HD 1920x1080,Intel Core i7 8550U 1.8GHz,128GB SSD +  1TB HDD,AMD Radeon 530,Windows 10,57808.8,midrange
+14.0,4,1.3,Vero,Notebook,IPS Panel Full HD 1920x1080,Intel Celeron Dual Core N3350 1.1GHz,32GB Flash Storage,Intel HD Graphics 500,Windows 10,13852.8,budget
+13.3,8,1.3,Xiaomi,Ultrabook,IPS Panel Full HD 1920x1080,Intel Core i5 7200U 2.5GHz,256GB SSD,Nvidia GeForce MX150,No OS,53274.672,midrange
+17.3,8,2.8,Lenovo,Notebook,1600x900,Intel Core i5 8250U 1.6GHz,256GB SSD,Nvidia GeForce MX150,No OS,37189.44,budget
+13.3,8,1.62,Dell,2 in 1 Convertible,IPS Panel Full HD / Touchscreen 1920x1080,Intel Core i7 8550U 1.8GHz,1TB HDD,Intel UHD Graphics 620,Windows 10,44701.92,midrange
+17.3,8,2.5,HP,Notebook,IPS Panel Full HD 1920x1080,Intel Core i5 8250U 1.6GHz,1TB HDD,Nvidia GeForce 930MX,Windows 10,48697.92,midrange
+17.3,32,3.49,Razer,Gaming,4K Ultra HD / Touchscreen 3840x2160,Intel Core i7 7820HK 2.9GHz,1TB SSD,Nvidia GeForce GTX 1080,Windows 10,324954.72,premium
+13.3,8,1.49,HP,Notebook,Full HD 1920x1080,Intel Core i5 8250U 1.6GHz,512GB SSD,Intel UHD Graphics 620,Windows 10,51095.52,midrange
+17.3,16,3.35,HP,Gaming,IPS Panel Full HD 1920x1080,Intel Core i7 7700HQ 2.8GHz,256GB SSD +  1TB HDD,Nvidia GeForce GTX 1050,Windows 10,73473.12,premium
+17.3,8,2.5,HP,Notebook,Full HD 1920x1080,Intel Core i7 8550U 1.8GHz,256GB SSD,Nvidia GeForce 930MX,Windows 10,55677.6,midrange
+15.6,16,2.65,Dell,Gaming,IPS Panel 4K Ultra HD 3840x2160,Intel Core i7 7700HQ 2.8GHz,512GB SSD +  1TB HDD,Nvidia GeForce GTX 1060,Windows 10,98301.6,premium
+15.6,4,2.1,Lenovo,Notebook,1366x768,Intel Core i5 6200U 2.3GHz,128GB SSD,Intel HD Graphics 520,Windows 10,26267.04,budget
+15.6,8,2.23,Acer,Notebook,Full HD 1920x1080,Intel Core i7 7500U 2.7GHz,1TB HDD,Nvidia GeForce 940MX,Windows 10,39533.76,midrange
+15.6,16,3.2,Lenovo,Gaming,IPS Panel Full HD 1920x1080,Intel Core i7 7700HQ 2.8GHz,512GB SSD +  1TB HDD,Nvidia GeForce GTX 1060,Windows 10,93186.72,premium
+15.6,16,2.8,Dell,Workstation,4K Ultra HD 3840x2160,Intel Xeon E3-1505M V6 3GHz,256GB SSD +  1TB HDD,Nvidia Quadro M1200,Windows 10,162770.4,premium
+15.6,16,2.4,Lenovo,Gaming,Full HD 1920x1080,Intel Core i7 7700HQ 2.8GHz,512GB SSD,Nvidia GeForce GTX 1060,No OS,74485.44,premium
+15.6,6,2.3,Dell,Notebook,Touchscreen 1366x768,Intel Core i3 7100U 2.4GHz,1TB HDD,Intel HD Graphics 620,Windows 10,23389.92,budget
+13.3,8,1.21,Dell,Ultrabook,IPS Panel 4K Ultra HD / Touchscreen 3840x2160,Intel Core i7 8550U 1.8GHz,256GB SSD,Intel UHD Graphics 620,Windows 10,103842.72,premium
+13.3,8,2.04,Dell,Ultrabook,Full HD 1920x1080,Intel Core i7 8550U 1.8GHz,256GB SSD,Intel UHD Graphics 620,Windows 10,77202.72,premium
+15.6,8,2.4,Acer,Notebook,Full HD 1920x1080,Intel Core i7 7700HQ 2.8GHz,1TB HDD,Nvidia GeForce GTX 1050,Linux,41505.12,midrange
+17.3,16,2.9,Asus,Gaming,Full HD 1920x1080,Intel Core i7 7700HQ 2.8GHz,256GB SSD +  1TB HDD,Nvidia GeForce GTX 1050,Windows 10,74964.96,premium
+15.6,4,2.1,HP,Notebook,Full HD 1920x1080,Intel Core i3 6006U 2GHz,500GB HDD,Intel HD Graphics 520,No OS,18594.72,budget
+15.6,8,2.2,Lenovo,Notebook,Full HD 1920x1080,Intel Core i5 7200U 2.5GHz,256GB SSD,Intel HD Graphics 620,No OS,29250.72,budget
+13.0,8,1.05,Huawei,Ultrabook,IPS Panel Full HD 2160x1440,Intel Core i7 7500U 2.7GHz,512GB SSD,Intel HD Graphics 620,Windows 10,79866.72,premium
+13.3,8,1.4,Dell,Ultrabook,IPS Panel Full HD 1920x1080,Intel Core i7 8550U 1.8GHz,256GB SSD,AMD Radeon 530,Windows 10,49650.5664,midrange
+17.3,8,2.8,Lenovo,Notebook,1600x900,Intel Core i5 7200U 2.5GHz,1TB HDD,Nvidia GeForce GTX 940MX,No OS,31381.92,budget
+14.0,8,1.63,HP,Notebook,Full HD 1920x1080,Intel Core i7 8550U 1.8GHz,256GB SSD,Nvidia GeForce 930MX,Windows 10,54931.68,midrange
+14.0,8,1.6,Dell,Ultrabook,Full HD 1920x1080,Intel Core i5 8250U 1.6GHz,256GB SSD,Intel UHD Graphics 620,Windows 10,61218.72,midrange
+13.3,16,1.62,Dell,2 in 1 Convertible,Full HD / Touchscreen 1920x1080,Intel Core i7 8550U 1.8GHz,512GB SSD,Intel UHD Graphics 620,Windows 10,68145.12,midrange
+15.6,8,2.2,Dell,Notebook,Full HD 1920x1080,Intel Core i5 8250U 1.6GHz,256GB SSD,AMD Radeon 520,Linux,36089.208,budget
+14.0,8,1.74,Lenovo,2 in 1 Convertible,IPS Panel Full HD 1920x1080,Intel Core i5 8250U 1.6GHz,256GB SSD,Intel UHD Graphics 620,Windows 10,47898.72,midrange
+13.3,8,1.2,Toshiba,Ultrabook,Full HD 1920x1080,Intel Core i7 6500U 2.5GHz,256GB SSD,Intel HD Graphics 520,Windows 10,72620.64,premium
+15.6,8,2.1,HP,Notebook,Full HD 1920x1080,Intel Core i5 8250U 1.6GHz,1TB HDD,Intel UHD Graphics 620,Windows 10,42304.32,midrange
+17.3,16,4.42,Dell,Gaming,IPS Panel Full HD 1920x1080,Intel Core i7 7700HQ 2.8GHz,256GB SSD +  1TB HDD,Nvidia GeForce GTX 1060,Windows 10,130873.7952,premium
+15.6,8,2.2,Acer,Notebook,Full HD 1920x1080,Intel Core i7 7500U 2.7GHz,256GB SSD,Nvidia GeForce 940MX,Windows 10,44328.96,midrange
+15.6,16,2.3,Dell,Notebook,Full HD / Touchscreen 1920x1080,Intel Core i7 7500U 2.7GHz,1TB HDD,AMD Radeon R7 M445,Windows 10,45768.0528,midrange
+15.6,8,2.0,Asus,Notebook,Full HD 1920x1080,Intel Core i5 7200U 2.5GHz,256GB SSD,Nvidia GeForce 920MX,Windows 10,40972.32,midrange
+17.3,8,2.69,Asus,Notebook,Full HD 1920x1080,Intel Core i5 7200U 2.5GHz,256GB SSD +  500GB HDD,Nvidia GeForce GTX 950M,Windows 10,47472.48,midrange
+15.6,8,1.9,HP,Notebook,Full HD 1920x1080,Intel Core i7 7500U 2.7GHz,1TB HDD,AMD FirePro W4190M,Windows 10,67612.32,midrange
+15.6,4,2.37,Asus,Notebook,1366x768,Intel Core i3 7100U 2.4GHz,1TB HDD,Intel HD Graphics 620,Windows 10,21258.1872,budget
+15.6,4,2.1,HP,Notebook,1366x768,AMD E-Series 9000e 1.5GHz,500GB HDD,AMD Radeon R2,Windows 10,17582.4,budget
+15.6,16,3.2,Lenovo,Gaming,IPS Panel Full HD 1920x1080,Intel Core i7 7700HQ 2.8GHz,256GB SSD +  1TB HDD,Nvidia GeForce GTX 1060,Windows 10,79866.72,premium
+14.0,8,1.6,Dell,Notebook,Full HD 1920x1080,Intel Core i5 7200U 2.5GHz,256GB SSD,Intel HD Graphics 620,Windows 10,45767.52,midrange
+13.3,8,1.6,Acer,2 in 1 Convertible,IPS Panel Full HD / Touchscreen 1920x1080,Intel Core i5 6200U 2.3GHz,256GB SSD,Intel HD Graphics 520,Windows 10,36709.92,budget
+15.6,16,2.36,Dell,Notebook,Full HD 1920x1080,Intel Core i7 7500U 2.7GHz,256GB SSD,AMD Radeon R7 M445,Linux,47898.72,midrange
+15.6,4,2.1,Acer,Notebook,1366x768,Intel Core i3 6006U 2GHz,1TB HDD,Intel HD Graphics 520,Linux,20779.2,budget
+15.6,4,2.2,Asus,Notebook,Full HD 1920x1080,AMD A10-Series A10-9620P 2.5GHz,128GB SSD +  1TB HDD,AMD Radeon R5 M430,Windows 10,30636.0,budget
+17.3,32,4.7,Asus,Gaming,Full HD 1920x1080,Intel Core i7 7820HK 2.9GHz,512GB SSD +  1TB HDD,Nvidia GeForce GTX 1080,Windows 10,207259.2,premium
+15.6,8,2.5,Acer,Gaming,IPS Panel Full HD 1920x1080,Intel Core i5 7300HQ 2.5GHz,256GB SSD,Nvidia GeForce GTX 1050,Windows 10,45074.88,midrange
+15.6,8,7.2,Lenovo,Notebook,1366x768,Intel Core i3 6006U 2GHz,128GB SSD,Intel HD Graphics 520,Windows 10,31381.92,budget
+17.3,8,2.1,Asus,Notebook,Full HD 1920x1080,Intel Core i7 8550U 1.8GHz,128GB SSD +  1TB HDD,Nvidia GeForce 150MX,Windows 10,61005.6,midrange
+17.3,8,2.69,Asus,Notebook,Full HD 1920x1080,Intel Core i7 7500U 2.7GHz,128GB SSD +  1TB HDD,Nvidia GeForce GTX 950M,No OS,47365.92,midrange
+15.6,8,2.56,Dell,Gaming,Full HD 1920x1080,Intel Core i5 7300HQ 2.5GHz,256GB SSD,Nvidia GeForce GTX 1050,Windows 10,46833.12,midrange
+13.9,8,1.38,Lenovo,2 in 1 Convertible,IPS Panel Full HD / Touchscreen 1920x1080,Intel Core i7 7500U 2.7GHz,256GB SSD,Intel HD Graphics 620,Windows 10,57489.12,midrange
+15.6,8,2.2,Dell,Notebook,Full HD 1920x1080,Intel Core i7 8550U 1.8GHz,128GB SSD +  2TB HDD,AMD Radeon 530,Windows 10,52480.8,midrange
+15.6,8,2.04,HP,Notebook,Touchscreen 1366x768,Intel Core i5 7200U 2.5GHz,1TB HDD,Intel HD Graphics 620,Windows 10,29783.52,budget
+17.3,16,3.6,Asus,Gaming,Full HD 1920x1080,Intel Core i7 7820HK 2.9GHz,256GB SSD,Nvidia GeForce GTX 1080,Windows 10,159786.72,premium
+13.3,4,1.49,HP,Notebook,IPS Panel Full HD 1920x1080,Intel Core i5 8250U 1.6GHz,500GB HDD,Intel UHD Graphics 620,Windows 10,35964.0,budget
+13.3,8,1.37,Apple,Ultrabook,IPS Panel Retina Display 2560x1600,Intel Core i5 3.1GHz,512GB SSD,Intel Iris Plus Graphics 650,macOS,108691.2,premium
+15.6,8,2.08,Dell,2 in 1 Convertible,IPS Panel Full HD / Touchscreen 1920x1080,Intel Core i7 8550U 1.8GHz,1TB HDD,Intel UHD Graphics 620,Windows 10,43636.32,midrange
+17.3,16,4.3,Asus,Gaming,Full HD 1920x1080,Intel Core i7 7700HQ 2.8GHz,256GB SSD +  1TB HDD,Nvidia GeForce GTX 980M,Windows 10,95850.72,premium
+15.6,4,1.68,Asus,Notebook,1366x768,AMD A9-Series 9420 3GHz,1TB HDD,AMD Radeon R5 M420,Windows 10,24988.32,budget
+13.9,8,1.37,Lenovo,2 in 1 Convertible,IPS Panel Full HD / Touchscreen 1920x1080,Intel Core i7 8550U 1.8GHz,512GB SSD,Intel UHD Graphics 620,Windows 10,98514.72,premium
+17.3,4,3.0,Acer,Notebook,IPS Panel Full HD 1920x1080,Intel Core i3 7130U 2.7GHz,256GB SSD,Nvidia GeForce MX130,Windows 10,37402.56,budget
+13.3,8,1.41,Dell,Ultrabook,Full HD 1920x1080,Intel Core i5 8250U 1.6GHz,256GB SSD,Intel UHD Graphics 620,Windows 10,50562.72,midrange
+15.6,8,1.91,HP,Notebook,1366x768,AMD A6-Series A6-9220 2.5GHz,128GB SSD,AMD Radeon R4 Graphics,Windows 10,23757.552,budget
+17.3,16,2.9,HP,Notebook,IPS Panel Full HD 1920x1080,Intel Core i7 8550U 1.8GHz,1TB HDD,Nvidia GeForce MX150,Windows 10,56423.52,midrange
+17.3,16,4.14,MSI,Gaming,Full HD 1920x1080,Intel Core i7 7700HQ 2.8GHz,512GB SSD +  1TB HDD,Nvidia GeForce GTX 1070,Windows 10,133146.72,premium
+15.6,8,2.0,Lenovo,2 in 1 Convertible,IPS Panel Full HD / Touchscreen 1920x1080,Intel Core i7 7700HQ 2.8GHz,512GB SSD,Nvidia GeForce GTX 1050M,Windows 10,90522.72,premium
+17.3,8,2.8,Dell,Notebook,Full HD 1920x1080,Intel Core i7 8550U 1.8GHz,128GB SSD +  1TB HDD,AMD Radeon 530,Windows 10,60845.76,midrange
+15.6,4,2.2,Lenovo,Notebook,Full HD 1920x1080,Intel Core i3 6006U 2GHz,256GB SSD,Intel HD Graphics 520,No OS,23656.32,budget
+15.6,4,2.1,HP,Notebook,IPS Panel Full HD 1920x1080,Intel Core i5 8250U 1.6GHz,500GB HDD,Intel HD Graphics 620,Windows 10,38468.16,budget
+15.6,4,2.18,Dell,Notebook,Full HD 1920x1080,Intel Core i5 7200U 2.5GHz,1TB HDD,Intel HD Graphics 620,Windows 10,35004.96,budget
+15.6,8,2.24,Dell,Notebook,Full HD 1920x1080,Intel Core i5 7200U 2.5GHz,1TB HDD,AMD Radeon R5 M430,Windows 10,30103.2,budget
+15.6,8,2.67,Dell,2 in 1 Convertible,Full HD / Touchscreen 1920x1080,Intel Core i5 8250U 1.6GHz,256GB SSD,Intel UHD Graphics 620,Windows 10,42570.72,midrange
+13.3,8,4.1,Asus,2 in 1 Convertible,Full HD / Touchscreen 1920x1080,Intel Core i7 8550U 1.8GHz,512GB SSD +  512GB SSD,Intel UHD Graphics 620,Windows 10,79866.72,premium
+17.3,8,2.5,HP,Notebook,Full HD 1920x1080,Intel Core i7 8550U 1.8GHz,1TB HDD,Nvidia GeForce 930MX,Windows 10,54239.04,midrange
+15.6,8,2.05,Lenovo,Notebook,Full HD 1920x1080,Intel Core i7 8550U 1.8GHz,256GB SSD,Intel UHD Graphics 620,Windows 10,46886.4,midrange
+13.3,8,1.37,Apple,Ultrabook,IPS Panel Retina Display 2560x1600,Intel Core i5 2.9GHz,512GB SSD,Intel Iris Graphics 550,macOS,104370.192,premium
+17.3,16,3.2,Asus,Gaming,Full HD 1920x1080,AMD Ryzen 1700 3GHz,256GB SSD +  1TB HDD,AMD Radeon RX 580,Windows 10,82530.72,premium
+15.6,8,2.14,Dell,Notebook,Full HD 1920x1080,Intel Core i7 8550U 1.8GHz,256GB SSD,AMD Radeon 520,Linux,39164.5296,budget
+14.0,16,1.36,Lenovo,2 in 1 Convertible,Touchscreen 2560x1440,Intel Core i7 6600U 2.6GHz,512GB SSD,Intel HD Graphics 520,Windows 10,133146.72,premium
+15.6,8,2.2,Toshiba,Notebook,1366x768,Intel Core i7 6500U 2.5GHz,500GB HDD,Nvidia GeForce 930M,Windows 10,43263.36,midrange
+15.6,12,2.3,Dell,Notebook,1366x768,Intel Core i7 7500U 2.7GHz,1TB HDD,Intel HD Graphics 620,Windows 10,37992.3696,budget
+17.3,8,2.8,Dell,Notebook,Full HD 1920x1080,Intel Core i7 8550U 1.8GHz,128GB SSD +  1TB HDD,AMD Radeon 530,Linux,58554.72,midrange
+15.6,8,2.2,Acer,Notebook,IPS Panel Full HD 1920x1080,Intel Core i7 8550U 1.8GHz,1TB HDD,Nvidia GeForce MX130,Windows 10,39693.6,midrange
+17.3,4,2.8,Lenovo,Notebook,1600x900,Intel Core i3 6006U 2GHz,1TB HDD,Intel HD Graphics 520,Windows 10,26053.92,budget
+17.3,8,2.8,Lenovo,Notebook,Full HD 1920x1080,Intel Core i7 8550U 1.8GHz,2TB HDD,Nvidia GeForce MX150,No OS,45234.72,midrange
+17.3,6,2.8,Lenovo,Notebook,1600x900,Intel Core i7 7500U 2.7GHz,128GB SSD +  1TB HDD,Nvidia GeForce 940MX,Windows 10,45767.52,midrange
+15.6,4,2.25,Dell,Notebook,Full HD 1920x1080,Intel Core i3 6006U 2.0GHz,1TB HDD,AMD Radeon R5 M430,Linux,22803.84,budget
+15.6,8,2.5,Lenovo,Gaming,IPS Panel Full HD 1920x1080,Intel Core i5 7300HQ 2.5GHz,256GB SSD,Nvidia GeForce GTX 1050,Windows 10,44169.12,midrange
+15.6,6,2.2,Lenovo,Notebook,Full HD 1920x1080,Intel Core i5 7200U 2.5GHz,256GB SSD,Intel HD Graphics 620,Windows 10,30849.12,budget
+15.6,8,3.0,Acer,Notebook,IPS Panel Full HD 1920x1080,Intel Core i7 8550U 1.8GHz,256GB SSD,Nvidia GeForce MX150,Windows 10,50669.28,midrange
+15.6,12,2.15,Acer,Notebook,IPS Panel Full HD / Touchscreen 1920x1080,Intel Core i7 7500U 2.7GHz,1TB HDD,Intel HD Graphics 620,Windows 10,35111.52,budget
+15.6,8,1.95,Lenovo,Notebook,IPS Panel Full HD 1920x1080,Intel Core i7 7500U 2.7GHz,256GB SSD,Intel HD Graphics 630,Windows 10,58448.16,midrange
+15.6,8,1.7,Asus,Ultrabook,Full HD 1920x1080,Intel Core i5 7200U 2.5GHz,256GB SSD,Nvidia GeForce 940MX,Windows 10,52054.56,midrange
+15.6,16,2.5,Lenovo,Gaming,IPS Panel Full HD 1920x1080,Intel Core i7 7700HQ 2.8GHz,256GB SSD +  1TB HDD,Nvidia GeForce GTX 1050 Ti,Windows 10,62817.12,midrange
+15.6,8,2.2,Lenovo,Notebook,Full HD 1920x1080,Intel Core i7 7500U 2.7GHz,1TB HDD,Nvidia GeForce 940MX,No OS,35112.0528,budget
+15.6,2,2.19,Acer,Notebook,1366x768,Intel Celeron Dual Core 3205U 1.5GHz,16GB SSD,Intel HD Graphics,Chrome OS,10602.72,budget
+17.3,8,3.0,Asus,Gaming,Full HD 1920x1080,Intel Core i7 7700HQ 2.8GHz,1TB HDD,Nvidia GeForce GTX 1050,Windows 10,63243.36,midrange
+17.3,8,2.54,HP,Notebook,1600x900,Intel Core i3 6006U 2GHz,1TB HDD,Intel HD Graphics 520,Windows 10,26053.92,budget
+15.6,8,2.0,Dell,Notebook,Full HD 1920x1080,Intel Core i7 7700HQ 2.8GHz,256GB SSD,Nvidia GeForce GTX 1050,Windows 10,97449.12,premium
+15.6,8,2.05,Lenovo,Notebook,Full HD 1920x1080,Intel Core i5 8250U 1.6GHz,256GB SSD,Intel UHD Graphics 620,Windows 10,39373.92,midrange
+15.6,8,3.2,Lenovo,Gaming,IPS Panel Full HD 1920x1080,Intel Core i7 7700HQ 2.8GHz,1TB HDD,Nvidia GeForce GTX 1060,Windows 10,69210.72,premium
+15.6,8,2.5,Acer,Notebook,Full HD 1920x1080,Intel Core i7 7700HQ 2.8GHz,256GB SSD,Nvidia GeForce GTX 1050 Ti,Linux,52161.12,midrange
+17.3,16,3.42,Dell,Workstation,Full HD 1920x1080,Intel Core i7 7820HQ 2.9GHz,256GB SSD,Nvidia Quadro M1200,Windows 10,153705.3408,premium
+15.6,6,2.4,Lenovo,Notebook,Full HD 1920x1080,AMD A10-Series 9600P 2.4GHz,1TB HDD,AMD Radeon R5 430,Windows 10,26586.72,budget
+15.6,16,1.63,Asus,Ultrabook,Full HD 1920x1080,Intel Core i7 7500U 2.7GHz,512GB SSD,Nvidia GeForce 940MX,Windows 10,78215.04,premium
+14.0,4,1.3,Asus,Notebook,1366x768,Intel Core i3 7100U 2.4GHz,128GB SSD,Intel HD Graphics 620,Windows 10,27119.52,budget
+17.3,16,2.9,Asus,Gaming,Full HD 1920x1080,Intel Core i7 7700HQ 2.8GHz,256GB SSD +  1TB HDD,Nvidia GeForce GTX 1070,Windows 10,113060.16,premium
+17.3,6,5.8,Lenovo,Notebook,1600x900,Intel Core i5 7200U 2.5GHz,1TB HDD,Nvidia GeForce GTX 940M,Windows 10,34578.72,budget
+15.6,8,2.2,Lenovo,Notebook,1366x768,Intel Core i5 7200U 2.5GHz,2TB HDD,Nvidia GeForce 940MX,No OS,29250.72,budget
+15.6,8,2.5,Asus,Gaming,Full HD 1920x1080,Intel Core i7 7700HQ 2.8GHz,128GB SSD +  1TB HDD,Nvidia GeForce GTX 1050 Ti,Windows 10,67399.2,midrange
+15.6,4,2.2,Lenovo,Notebook,1366x768,Intel Pentium Quad Core N4200 1.1GHz,1TB HDD,Intel HD Graphics 505,No OS,19180.2672,budget
+13.3,16,1.28,HP,2 in 1 Convertible,Full HD / Touchscreen 1920x1080,Intel Core i7 7600U 2.8GHz,256GB SSD,Intel HD Graphics 620,Windows 10,105228.0,premium
+15.6,8,2.2,Toshiba,Notebook,IPS Panel Full HD 1920x1080,Intel Core i7 6500U 2.5GHz,256GB SSD,Nvidia GeForce 930M,Windows 10,55571.04,midrange
+15.6,8,2.3,Lenovo,Notebook,Full HD 1920x1080,Intel Core i5 7200U 2.5GHz,128GB SSD +  1TB HDD,Nvidia GeForce 940MX,Windows 10,43636.32,midrange
+15.6,4,1.86,HP,Notebook,Full HD 1920x1080,Intel Core i3 6006U 2GHz,1TB HDD,Intel HD Graphics 520,Windows 10,24988.32,budget
+13.3,8,1.1,Lenovo,Notebook,IPS Panel Full HD 1920x1080,Intel Core i5 7200U 2.5GHz,256GB SSD,Intel HD Graphics 620,Windows 10,53226.72,midrange
+13.3,16,1.21,Dell,Ultrabook,IPS Panel 4K Ultra HD / Touchscreen 3840x2160,Intel Core i7 8550U 1.8GHz,1TB SSD,Intel UHD Graphics 620,Windows 10,133146.72,premium
+15.6,16,2.8,MSI,Gaming,IPS Panel Full HD 1920x1080,Intel Core i7 7700HQ 2.8GHz,256GB SSD +  1TB HDD,Nvidia GeForce GTX 1070,Windows 10,111834.72,premium
+15.6,8,2.23,Acer,Notebook,Full HD 1920x1080,AMD A8-Series 7410 2.2GHz,256GB SSD,AMD Radeon R5,Windows 10,24988.32,budget
+11.6,2,1.1,Asus,2 in 1 Convertible,Touchscreen 1366x768,Intel Celeron Dual Core N3350 1.1GHz,32GB Flash Storage,Intel HD Graphics 500,Windows 10,14652.0,budget
+15.6,8,2.33,Dell,Notebook,Full HD 1920x1080,Intel Core i5 8250U 1.6GHz,128GB SSD +  1TB HDD,AMD Radeon 530,Windows 10,44968.32,midrange
+13.3,16,1.29,HP,2 in 1 Convertible,IPS Panel 4K Ultra HD / Touchscreen 3840x2160,Intel Core i7 8550U 1.8GHz,1TB SSD,Intel UHD Graphics 620,Windows 10,130482.72,premium
+13.3,4,1.45,Lenovo,Notebook,1366x768,Intel Celeron Dual Core 3855U 1.6GHz,16GB Flash Storage,Intel HD Graphics 510,Chrome OS,24503.472,budget
+14.0,8,1.95,HP,Notebook,Full HD 1920x1080,Intel Core i5 7200U 2.5GHz,256GB SSD,Intel HD Graphics 620,Windows 10,52214.4,midrange
+11.6,4,1.4,Acer,Notebook,1366x768,Intel Pentium Quad Core N3710 1.6GHz,128GB Flash Storage,Intel HD Graphics 405,Windows 10,25840.8,budget
+14.0,8,1.48,HP,Notebook,Full HD 1920x1080,Intel Core i7 7500U 2.7GHz,256GB SSD,Intel HD Graphics 620,Windows 10,68837.76,premium
+17.3,4,2.79,Lenovo,Notebook,1600x900,Intel Core i5 7200U 2.5GHz,1TB HDD,Nvidia GeForce 920MX,Windows 10,31381.92,budget
+14.0,8,2.0,Asus,Notebook,Full HD 1920x1080,Intel Core i7 7500U 2.7GHz,256GB SSD,Intel HD Graphics 620,Windows 10,58288.32,midrange
+15.6,8,2.1,HP,Notebook,IPS Panel Full HD 1366x768,Intel Core i7 8550U 1.8GHz,1TB HDD,Intel UHD Graphics 620,Windows 10,48058.56,midrange
+15.6,8,2.2,Acer,Notebook,1366x768,AMD A12-Series 9720P 2.7GHz,256GB SSD,AMD Radeon RX 540,Windows 10,35111.52,budget
+14.0,4,1.44,Lenovo,Notebook,1366x768,Intel Celeron Dual Core N3350 1.1GHz,32GB Flash Storage,Intel HD Graphics 500,Windows 10,15557.76,budget
+15.6,6,8.23,Acer,Notebook,1366x768,Intel Core i5 7200U 2.5GHz,1TB HDD,Intel HD Graphics 620,Windows 10,29250.72,budget
+15.6,8,1.7,Asus,Ultrabook,Full HD 1920x1080,Intel Core i7 7500U 2.7GHz,256GB SSD,Nvidia GeForce 940MX,Windows 10,55938.672,midrange
+12.5,8,1.26,HP,Ultrabook,Full HD 1920x1080,Intel Core i7 7500U 2.7GHz,256GB SSD,Intel HD Graphics 620,Windows 10,71128.8,premium
+15.6,32,2.06,Dell,Notebook,4K Ultra HD / Touchscreen 3840x2160,Intel Core i7 7700HQ 2.8GHz,1TB SSD,Nvidia GeForce GTX 1050,Windows 10,140605.92,premium
+17.3,8,2.7,MSI,Gaming,Full HD 1920x1080,Intel Core i7 7700HQ 2.8GHz,256GB SSD +  1TB HDD,Nvidia GeForce GTX 1050 Ti,Windows 10,63882.72,midrange
+15.6,8,2.0,Toshiba,Notebook,IPS Panel Full HD 1920x1080,Intel Core i5 7200U 2.5GHz,256GB SSD,Intel HD Graphics 620,Windows 10,50243.04,midrange
+14.0,8,2.0,Asus,Notebook,Full HD 1920x1080,Intel Core i7 7500U 2.7GHz,256GB SSD +  1TB HDD,Intel HD Graphics 620,Windows 10,71075.52,premium
+15.6,4,1.85,Lenovo,Notebook,Full HD 1920x1080,Intel Core i3 6006U 2GHz,1TB HDD,Intel HD Graphics 520,Windows 10,23922.72,budget
+15.6,8,2.5,Asus,Gaming,Full HD 1920x1080,Intel Core i7 7700HQ 2.8GHz,256GB SSD,Nvidia GeForce GTX 1050,Windows 10,53226.72,midrange
+14.0,8,1.48,HP,Notebook,Full HD 1920x1080,Intel Core i5 7300U 2.6GHz,256GB SSD,Intel HD Graphics 620,Windows 10,67559.04,midrange
+15.6,8,1.84,HP,Notebook,Full HD 1920x1080,Intel Core i5 7200U 2.5GHz,256GB SSD,Intel HD Graphics 620,Windows 10,60952.32,midrange
+15.6,4,2.0,Asus,Notebook,1366x768,Intel Celeron Dual Core N3350 1.1GHz,1TB HDD,Intel HD Graphics 500,Linux,14651.4672,budget
+15.6,8,2.0,Dell,Notebook,Full HD 1920x1080,Intel Core i5 8250U 1.6GHz,256GB SSD,Nvidia GeForce 940MX,Windows 10,60885.72,midrange
+15.6,4,2.2,Dell,Notebook,1366x768,Intel Celeron Dual Core N3060 1.6GHz,500GB HDD,Intel HD Graphics,Linux,14646.672,budget
+15.6,12,2.2,Lenovo,Notebook,Full HD 1920x1080,AMD A12-Series 9720P 3.6GHz,2TB HDD,AMD Radeon 530,Windows 10,47898.72,midrange
+15.6,8,2.1,HP,Notebook,IPS Panel Full HD 1920x1080,Intel Core i3 7100U 2.4GHz,1TB HDD,Nvidia GeForce 930MX,Windows 10,38148.48,budget
+13.9,16,1.4,Lenovo,2 in 1 Convertible,IPS Panel 4K Ultra HD / Touchscreen 3840x2160,Intel Core i7 8550U 1.8GHz,512GB SSD,Intel UHD Graphics 620,Windows 10,111834.72,premium
+13.3,8,1.2,Dell,Ultrabook,Full HD 1920x1080,Intel Core i7 8550U 1.8GHz,256GB SSD,Intel UHD Graphics 620,Windows 10,84129.12,premium
+15.6,16,2.4,Lenovo,Gaming,IPS Panel Full HD 1920x1080,Intel Core i7 7700HQ 2.8GHz,256GB SSD +  2TB HDD,Nvidia GeForce GTX 1050 Ti,Windows 10,60153.12,midrange
+14.0,2,1.44,HP,Notebook,1366x768,Intel Celeron Dual Core N3060 1.6GHz,32GB Flash Storage,Intel HD Graphics 400,Windows 10,14865.12,budget
+15.6,16,1.88,Dell,Ultrabook,Full HD 1920x1080,Intel Core i7 8650U 1.9GHz,512GB SSD +  256GB SSD,Intel UHD Graphics 620,Windows 10,85672.1088,premium
+11.6,4,1.5,Asus,2 in 1 Convertible,Touchscreen 1366x768,Intel Celeron Dual Core N3350 1.1GHz,32GB Flash Storage,Intel HD Graphics 500,Windows 10,19980.0,budget
+15.6,8,0.0002,Dell,Ultrabook,Full HD 1920x1080,Intel Core i5 8250U 1.6GHz,1TB HDD,AMD Radeon 530,Windows 10,35324.64,budget
+15.6,8,1.84,HP,Notebook,Full HD 1920x1080,Intel Core i7 7500U 2.7GHz,256GB SSD,Intel HD Graphics 620,Windows 10,69477.12,premium
+17.3,8,2.7,MSI,Gaming,Full HD 1920x1080,Intel Core i7 7700HQ 2.8GHz,128GB SSD +  1TB HDD,Nvidia GeForce GTX 1060,Windows 10,75071.52,premium
+15.6,8,2.6,HP,Workstation,Full HD 1920x1080,Intel Core i7 7700HQ 2.8GHz,256GB SSD,Nvidia Quadro M1200,Windows 10,92615.0256,premium
+15.6,16,2.4,Toshiba,Notebook,IPS Panel Full HD 1920x1080,Intel Core i7 6500U 2.5GHz,512GB SSD,Nvidia GeForce 930M,Windows 10,74751.84,premium
+15.6,8,2.02,Dell,Notebook,Full HD 1920x1080,Intel Core i7 8550U 1.8GHz,128GB SSD +  2TB HDD,AMD Radeon 530,Windows 10,51729.552,midrange
+15.6,4,2.2,Lenovo,Notebook,1366x768,Intel Celeron Dual Core N3350 1.1GHz,1TB HDD,Intel HD Graphics 500,No OS,17155.6272,budget
+15.6,8,2.65,Dell,Gaming,Full HD 1920x1080,Intel Core i5 7300HQ 2.5GHz,1TB HDD,Nvidia GeForce GTX 1050,Windows 10,53226.72,midrange
+15.6,8,2.36,Dell,Notebook,Touchscreen 1366x768,Intel Core i5 7200U 2.5GHz,2TB HDD,Intel HD Graphics 620,Windows 10,29696.6736,budget
+14.0,8,1.36,Dell,Notebook,Full HD 1920x1080,Intel Core i5 7300U 2.6GHz,256GB SSD,Intel HD Graphics 620,Windows 10,76030.56,premium
+15.6,4,1.86,HP,Notebook,1366x768,Intel Core i3 6006U 2GHz,500GB HDD,Intel HD Graphics 520,Windows 10,23389.92,budget
+14.0,8,2.0,Asus,Notebook,Full HD 1920x1080,Intel Core i5 7200U 2.5GHz,256GB SSD,Intel HD Graphics 620,Windows 10,50349.6,midrange
+17.3,6,2.8,Lenovo,Notebook,1600x900,Intel Core i5 7200U 2.5GHz,128GB SSD +  1TB HDD,Nvidia GeForce GTX 940MX,Windows 10,38308.32,budget
+15.6,8,1.86,HP,Notebook,Full HD 1920x1080,Intel Core i5 7200U 2.5GHz,1TB HDD,Intel HD Graphics 620,Windows 10,34045.92,budget
+15.6,8,2.2,Lenovo,Notebook,1366x768,Intel Core i3 6006U 2GHz,256GB SSD,Nvidia GeForce 920MX,No OS,26586.72,budget
+15.6,8,2.04,HP,Notebook,1366x768,Intel Pentium Quad Core N3710 1.6GHz,2TB HDD,Intel HD Graphics 405,Windows 10,20725.92,budget
+17.3,8,2.8,Dell,Notebook,Full HD 1920x1080,Intel Core i5 8250U 1.6GHz,128GB SSD +  1TB HDD,AMD Radeon 530,Windows 10,57808.8,midrange
+15.6,8,2.4,Lenovo,Gaming,IPS Panel Full HD 1920x1080,Intel Core i5 7300HQ 2.5GHz,128GB SSD +  1TB HDD,Nvidia GeForce GTX 1050,No OS,43103.52,midrange
+15.6,8,2.33,Dell,Notebook,Full HD 1920x1080,Intel Core i7 7500U 2.7GHz,256GB SSD,AMD Radeon R7 M445,Windows 10,47898.72,midrange
+14.0,8,1.36,HP,Ultrabook,IPS Panel Full HD 1920x1080,Intel Core i7 7500U 2.7GHz,256GB SSD,Intel HD Graphics 620,Windows 10,93240.0,premium
+15.6,12,2.26,Asus,2 in 1 Convertible,Full HD / Touchscreen 1920x1080,Intel Core i7 7500U 2.7GHz,512GB SSD +  2TB HDD,Nvidia GeForce GT 940MX,Windows 10,58554.72,midrange
+15.6,4,2.1,Acer,Notebook,1366x768,AMD A9-Series 9420 3GHz,128GB SSD,AMD Radeon R5,Windows 10,22697.28,budget
+17.3,16,3.25,Asus,Gaming,IPS Panel Full HD 1920x1080,AMD Ryzen 1700 3GHz,256GB SSD +  1TB HDD,AMD Radeon RX 580,Windows 10,117162.72,premium
+17.3,4,2.6,Lenovo,Notebook,1600x900,AMD A8-Series 7410 2.2GHz,128GB SSD,AMD Radeon R5,Windows 10,26053.92,budget
+13.3,8,1.62,Dell,2 in 1 Convertible,Full HD / Touchscreen 1920x1080,Intel Core i7 8550U 1.8GHz,256GB SSD,Intel UHD Graphics 620,Windows 10,46300.8528,midrange
+15.6,4,1.91,HP,Notebook,Full HD 1920x1080,AMD A9-Series 9420 3GHz,256GB SSD,AMD Radeon R5,Windows 10,26053.3872,budget
+11.6,4,1.59,Lenovo,Netbook,IPS Panel 1366x768,Intel Celeron Quad Core N3450 1.1GHz,128GB SSD,Intel HD Graphics 500,Windows 10,29463.84,budget
+15.6,4,1.8,Dell,Notebook,1366x768,Intel Celeron Dual Core N3060 1.60GHz,500GB HDD,Intel HD Graphics 400,Windows 10,16463.52,budget
+14.0,4,1.5,Asus,Notebook,1366x768,Intel Celeron Dual Core N3350 1.1GHz,32GB Flash Storage,Intel HD Graphics 500,Windows 10,15238.08,budget
+15.6,8,2.4,Acer,Notebook,Full HD 1920x1080,Intel Core i7 7700HQ 2.8GHz,1TB HDD,Nvidia GeForce GTX 1050,Linux,45074.88,midrange
+17.3,8,3.35,HP,Gaming,IPS Panel Full HD 1920x1080,Intel Core i7 7700HQ 2.8GHz,128GB SSD +  1TB HDD,Nvidia GeForce GTX 1050,Windows 10,63456.48,midrange
+15.6,4,1.85,Lenovo,Notebook,Full HD 1920x1080,Intel Core i3 6006U 2GHz,128GB SSD,Intel HD Graphics 520,No OS,21498.48,budget
+15.6,8,2.3,Asus,Gaming,IPS Panel Full HD 1920x1080,Intel Core i7 7700HQ 2.8GHz,128GB SSD +  1TB HDD,Nvidia GeForce GTX 1060,Windows 10,88178.4,premium
+14.0,8,1.5,Lenovo,Notebook,IPS Panel Full HD 1920x1080,Intel Core i5 7200U 2.5GHz,256GB SSD,Nvidia GeForce 940MX,Windows 10,58554.72,midrange
+13.3,16,1.1,Asus,Ultrabook,Full HD / Touchscreen 1920x1080,Intel Core i7 7500U 2.7GHz,512GB SSD,Intel HD Graphics 620,Windows 10,93181.392,premium
+14.0,8,1.13,Lenovo,Ultrabook,IPS Panel 2560x1440,Intel Core i7 7500U 2.7GHz,512GB SSD,Intel HD Graphics 620,Windows 10,121584.96,premium
+13.3,4,1.5,Lenovo,Notebook,IPS Panel Full HD 1920x1080,Intel Core i3 7100U 2.4GHz,128GB SSD,Intel HD Graphics 620,Windows 10,29250.72,budget
+15.6,8,2.23,Dell,Workstation,Full HD 1920x1080,Intel Core i5 6440HQ 2.6GHz,500GB HDD,AMD FirePro W5130M,Windows 10,72940.32,premium
+15.6,8,2.0,Dell,Workstation,IPS Panel Full HD 1920x1080,Intel Core i7 6820HQ 2.7GHz,256GB SSD,Nvidia Quadro M1200,Windows 10,113752.8,premium
+14.0,16,1.42,Lenovo,2 in 1 Convertible,Touchscreen 2560x1440,Intel Core i7 7500U 2.7GHz,512GB SSD,Intel HD Graphics 620,Windows 10,133679.52,premium
+17.3,8,3.0,Asus,Gaming,Full HD 1920x1080,Intel Core i7 7700HQ 2.8GHz,1TB HDD,Nvidia GeForce GTX 1050,Windows 10,55357.92,midrange
+17.3,16,3.0,Asus,Gaming,Full HD 1920x1080,Intel Core i7 7700HQ 2.8GHz,256GB SSD +  1TB HDD,Nvidia GeForce GTX 1050 Ti,Windows 10,84768.48,premium
+15.6,12,2.2,Acer,Notebook,IPS Panel 1366x768,Intel Core i5 8250U 1.6GHz,1TB HDD,Nvidia GeForce MX130,Windows 10,36975.7872,budget
+17.3,8,2.7,MSI,Gaming,Full HD 1920x1080,Intel Core i7 7700HQ 2.8GHz,256GB SSD,Nvidia GeForce GTX 1050 Ti,Windows 10,71874.72,premium
+15.6,8,2.33,Dell,Notebook,Full HD 1920x1080,Intel Core i7 7500U 2.7GHz,256GB SSD,AMD Radeon R7 M445,Linux,41498.1936,midrange
+15.6,4,1.91,HP,Ultrabook,Full HD 1920x1080,AMD A9-Series 9420 3GHz,256GB SSD,AMD Radeon 520,Windows 10,26586.72,budget
+15.6,8,2.1,Lenovo,Notebook,IPS Panel Full HD 1920x1080,Intel Core i7 8550U 1.8GHz,256GB SSD,AMD Radeon RX 550,Windows 10,65510.9568,midrange
+14.0,8,1.9,Lenovo,Notebook,IPS Panel Full HD 1920x1080,Intel Core i5 7200U 2.5GHz,256GB SSD,Intel HD Graphics 620,Windows 10,49976.64,midrange
+15.6,8,1.78,Dell,Workstation,4K Ultra HD / Touchscreen 3840x2160,Intel Core i7 7700HQ 2.8GHz,256GB SSD,Nvidia Quadro M1200,Windows 10,144495.36,premium
+14.0,16,1.13,Lenovo,Ultrabook,IPS Panel 2560x1440,Intel Core i7 7500U 2.7GHz,1TB SSD,Intel HD Graphics 620,Windows 10,139860.0,premium
+15.6,4,2.2,Lenovo,Notebook,1366x768,Intel Celeron Dual Core N3350 1.1GHz,1TB HDD,Intel HD Graphics 500,Windows 10,16303.68,budget
+17.3,16,2.9,Asus,Gaming,Full HD 1920x1080,Intel Core i7 7700HQ 2.8GHz,256GB SSD +  1TB HDD,Nvidia GeForce GTX 1050,Windows 10,81465.12,premium
+25.6,8,2.1,Lenovo,Notebook,IPS Panel Full HD 1920x1080,Intel Core i5 8250U 1.6GHz,256GB SSD +  1TB HDD,AMD Radeon RX 550,Windows 10,60978.96,midrange
+15.6,8,2.5,Acer,Notebook,Full HD 1920x1080,Intel Core i7 7700HQ 2.8GHz,256GB SSD,Nvidia GeForce GTX 1050,Linux,46833.12,midrange
+17.3,16,2.8,MSI,Gaming,Full HD 1920x1080,Intel Core i7 7700HQ 2.8GHz,256GB SSD +  1TB HDD,Nvidia GeForce GTX 1070,Windows 10,119826.72,premium
+14.0,8,1.1,Asus,Ultrabook,Full HD 1920x1080,Intel Core i7 7500U 2.7GHz,512GB SSD,Intel HD Graphics 620,Windows 10,99793.44,premium
+13.3,16,1.2,Toshiba,Ultrabook,Full HD 1920x1080,Intel Core i7 6500U 2.5GHz,512GB SSD,Intel HD Graphics 520,Windows 10,93080.16,premium
+14.0,8,1.36,Dell,Ultrabook,Full HD 1920x1080,Intel Core i7 7600U 2.8GHz,512GB SSD,Intel HD Graphics,Windows 10,89510.4,premium
+35.6,4,2.2,Lenovo,Notebook,Full HD 1920x1080,Intel Core i3 6006U 2GHz,500GB HDD,Intel HD Graphics 520,Windows 10,21791.52,budget
+11.6,2,1.15,Lenovo,Notebook,1366x768,Intel Celeron Dual Core N3350 1.1GHz,32GB Flash Storage,Intel HD Graphics 500,Windows 10,16221.096,budget
+15.6,8,2.67,Lenovo,Workstation,Full HD 1920x1080,Intel Core i7 7700HQ 2.8GHz,512GB SSD,Nvidia Quadro M1200,Windows 10,102564.0,premium
+14.0,8,1.7,Lenovo,Ultrabook,IPS Panel Full HD 2560x1440,Intel Core i7 7700HQ 2.8GHz,512GB SSD,Nvidia GeForce GT 940MX,Windows 10,103523.04,premium
+15.6,4,2.1,HP,Notebook,Full HD 1920x1080,Intel Core i3 6006U 2GHz,1TB HDD,AMD Radeon 520,Windows 10,24988.32,budget
+13.3,8,1.6,Acer,2 in 1 Convertible,IPS Panel Full HD / Touchscreen 1920x1080,Intel Core i7 6500U 2.5GHz,256GB SSD,Intel HD Graphics 520,Windows 10,42038.4528,midrange
+13.3,8,1.27,Asus,2 in 1 Convertible,IPS Panel Full HD / Touchscreen 1920x1080,Intel Core i5 7200U 2.5GHz,256GB SSD,Intel HD Graphics 620,Windows 10,49443.84,midrange
+15.6,4,2.3,Dell,Notebook,Full HD 1920x1080,Intel Core i5 7200U 2.5GHz,256GB SSD,AMD Radeon R5 M430,Linux,31909.392,budget
+13.3,4,1.65,Dell,Notebook,1366x768,Intel Core i3 6006U 2GHz,128GB SSD,Intel HD Graphics 520,Windows 10,36709.92,budget
+14.0,8,1.43,HP,Ultrabook,Full HD 1920x1080,Intel Core i7 6500U 2.5GHz,256GB SSD,Intel HD Graphics 520,Windows 10,79920.0,premium
+15.6,8,2.14,Dell,Notebook,1366x768,Intel Core i5 7200U 2.5GHz,1TB HDD,Intel HD Graphics 620,Windows 10,28768.536,budget
+14.0,8,1.75,Lenovo,Ultrabook,IPS Panel Full HD 1920x1080,Intel Core i7 8550U 1.8GHz,256GB SSD,AMD Radeon RX 550,Windows 10,64755.4464,midrange
+15.6,16,2.0,Lenovo,2 in 1 Convertible,IPS Panel 4K Ultra HD / Touchscreen 3840x2160,Intel Core i7 7700HQ 2.8GHz,512GB SSD,Nvidia GeForce GTX 1050,Windows 10,101178.72,premium
+12.3,6,1.4,Chuwi,Notebook,IPS Panel Retina Display 2736x1824,Intel Celeron Quad Core N3450 1.1GHz,64GB Flash Storage,Intel HD Graphics 500,Windows 10,23922.72,budget
+15.6,8,2.31,HP,Notebook,Full HD 1920x1080,Intel Core i7 7820HQ 2.9GHz,256GB SSD,Intel HD Graphics 630,Windows 10,76030.56,premium
+35.6,8,2.3,Asus,Notebook,Full HD 1920x1080,Intel Core i3 7100U 2.4GHz,1TB HDD,Nvidia GeForce 940MX,Linux,31808.16,budget
+27.3,16,4.42,Dell,Gaming,IPS Panel 2560x1440,Intel Core i7 7820HK 2.9GHz,256GB SSD +  1TB HDD,Nvidia GeForce GTX 1070,Windows 10,149130.72,premium
+15.6,8,2.62,Dell,Gaming,IPS Panel Full HD 1920x1080,Intel Core i7 7700HQ 2.8GHz,128GB SSD +  1TB HDD,Nvidia GeForce GTX 1050 Ti,Windows 10,61751.52,midrange
+15.6,8,2.02,Dell,Notebook,Full HD 1920x1080,Intel Core i7 8550U 1.8GHz,256GB SSD +  2TB HDD,AMD Radeon 530,Windows 10,60867.072,midrange
+14.0,8,1.6,Dell,Ultrabook,Full HD 1920x1080,Intel Core i7 7600U 2.8GHz,256GB SSD,Intel HD Graphics 620,Linux,58554.72,midrange
+17.3,12,3.35,HP,Gaming,Full HD 1920x1080,Intel Core i7 7700HQ 2.8GHz,256GB SSD +  1TB HDD,Nvidia GeForce GTX 1070,Windows 10,106506.72,premium
+11.6,4,1.16,Mediacom,2 in 1 Convertible,IPS Panel Full HD / Touchscreen 1920x1080,Intel Celeron Dual Core N3350 1.1GHz,32GB SSD,Intel HD Graphics 500,Windows 10,15930.72,budget
+11.6,4,1.15,Samsung,Netbook,1366x768,Intel Celeron Dual Core N3060 1.6GHz,16GB Flash Storage,Intel HD Graphics 400,Chrome OS,14332.32,budget
+13.3,8,1.4,Lenovo,Notebook,IPS Panel Full HD 1920x1080,Intel Core i7 7500U 2.7GHz,256GB SSD,Intel HD Graphics 620,Windows 10,53812.8,midrange
+14.0,4,1.7,Lenovo,Notebook,IPS Panel Full HD 1920x1080,Intel Core i3 7130U 2.7GHz,128GB SSD,Intel HD Graphics 620,Windows 10,31914.72,budget
+15.6,16,2.3,Lenovo,Workstation,IPS Panel 4K Ultra HD 3840x2160,Intel Core i7 7600U 2.8GHz,512GB SSD,Nvidia GeForce 940MX,Windows 10,130269.6,premium
+15.6,16,2.5,Lenovo,Notebook,Full HD 1920x1080,Intel Core i7 7820HQ 2.9GHz,512GB SSD,Nvidia Quadro M2200M,Windows 10,130482.72,premium
+17.3,8,3.2,Asus,Gaming,Full HD 1920x1080,AMD Ryzen 1600 3.2GHz,256GB SSD +  1TB HDD,AMD Radeon RX 580,Windows 10,90309.6,premium
+15.6,4,2.1,HP,Notebook,1366x768,Intel Celeron Dual Core N3060 1.6GHz,500GB HDD,Intel HD Graphics 400,Windows 10,18488.16,budget
+12.3,16,1.1,Google,Ultrabook,Touchscreen 2400x1600,Intel Core i7 7Y75 1.3GHz,512GB SSD,Intel HD Graphics 615,Chrome OS,117162.72,premium
+24.0,24,1.32,Lenovo,Ultrabook,2560x1440,Intel Core i7 7500U 2.7GHz,512GB SSD,Intel HD Graphics 620,Windows 10,126912.96,premium
+15.6,4,2.0,Asus,Notebook,Full HD 1920x1080,Intel Core i5 7200U 2.5GHz,256GB SSD,Intel HD Graphics 620,Linux,29783.52,budget
+17.3,8,2.8,Lenovo,Notebook,1600x900,AMD A6-Series 9220 2.5GHz,1TB HDD,AMD Radeon R4,Windows 10,27652.32,budget
+15.6,4,2.2,Dell,Notebook,Full HD 1920x1080,Intel Core i5 8250U 1.6GHz,256GB SSD,AMD Radeon 530,Windows 10,39906.72,midrange
+12.5,8,1.36,Lenovo,Ultrabook,IPS Panel Full HD 1920x1080,Intel Core i5 7200U 2.5GHz,256GB SSD,Intel HD Graphics 620,Windows 10,76137.12,premium
+15.6,4,2.2,Lenovo,Notebook,Full HD 1920x1080,Intel Pentium Quad Core N4200 1.1GHz,128GB SSD,Intel HD Graphics 505,Windows 10,18594.72,budget
+15.6,8,2.2,HP,Gaming,IPS Panel Full HD 1920x1080,Intel Core i7 7700HQ 2.8GHz,128GB SSD +  1TB HDD,Nvidia GeForce GTX 1050,Windows 10,58554.72,midrange
+14.0,8,1.64,Dell,Notebook,Full HD 1920x1080,Intel Core i5 7440HQ 2.8GHz,256GB SSD,Nvidia GeForce 930MX,Windows 10,62817.12,midrange
+15.6,4,2.4,Acer,Notebook,1366x768,Intel Core i5 7200U 2.5GHz,500GB HDD,Intel HD Graphics 620,Linux,23539.104,budget
+15.6,8,2.23,Dell,Workstation,Full HD 1920x1080,Intel Xeon E3-1505M V6 3GHz,64GB Flash Storage +  1TB HDD,Nvidia Quadro M620,Windows 10,106187.04,premium
+15.6,8,2.2,MSI,Gaming,Full HD 1920x1080,Intel Core i5 7300HQ 2.5GHz,256GB SSD,Nvidia GeForce GTX 1050,Windows 10,54757.9872,midrange
+13.5,16,1.25,Microsoft,Ultrabook,Touchscreen 2256x1504,Intel Core i7 7660U 2.5GHz,512GB SSD,Intel Iris Plus Graphics 640,Windows 10 S,137941.92,premium
+15.6,8,1.91,HP,Notebook,1366x768,Intel Core i5 7200U 2.5GHz,128GB SSD,Intel HD Graphics 620,Windows 10,31381.92,budget
+15.6,16,2.17,Dell,Workstation,IPS Panel Full HD 1920x1080,Intel Core i7 6820HQ 2.7GHz,256GB SSD,Nvidia Quadro M620,Windows 10,105228.0,premium
+15.6,8,2.31,HP,Workstation,IPS Panel Full HD 1920x1080,Intel Core i7 7820HQ 2.9GHz,512GB SSD,Intel HD Graphics 620,Windows 10,81731.52,premium
+14.0,8,1.65,Lenovo,Notebook,Full HD 1920x1080,Intel Core i5 7200U 2.5GHz,256GB SSD,Intel HD Graphics 620,Windows 10,71661.6,premium
+15.6,8,2.36,Dell,Notebook,Full HD 1920x1080,Intel Core i7 8550U 1.8GHz,128GB SSD +  1TB HDD,AMD Radeon 530,Windows 10,52161.12,midrange
+11.6,4,1.47,Dell,2 in 1 Convertible,Touchscreen 1366x768,Intel Pentium Quad Core N3710 1.6GHz,500GB HDD,Intel HD Graphics 405,Windows 10,25521.12,budget
+17.3,8,4.42,Dell,Notebook,IPS Panel Full HD 1920x1080,Intel Core i7 7700HQ 2.7GHz,1TB HDD,Nvidia GeForce GTX 1060,Windows 10,109010.88,premium
+13.5,4,1.252,Microsoft,Ultrabook,Touchscreen 2256x1504,Intel Core M m3-7Y30 2.2GHz,128GB SSD,Intel HD Graphics 615,Windows 10 S,52693.92,midrange
+33.5,8,1.25,Microsoft,Ultrabook,Touchscreen 2256x1504,Intel Core i7 7660U 2.5GHz,256GB SSD,Intel Iris Plus Graphics 640,Windows 10 S,95850.72,premium
+17.3,8,2.5,HP,Notebook,1600x900,Intel Core i3 6006U 2GHz,256GB SSD,Intel HD Graphics 520,Windows 10,34093.872,budget
+15.6,4,2.23,Acer,Notebook,Full HD 1920x1080,Intel Core i3 6006U 2GHz,1TB HDD,Nvidia GeForce 940MX,Windows 10,28984.32,budget
+11.6,4,1.4,Acer,Netbook,1366x768,Intel Celeron Dual Core N3060 1.6GHz,128GB SSD,Intel HD Graphics 400,Windows 10,23176.8,budget
+15.6,8,2.37,Asus,Notebook,Full HD 1920x1080,Intel Core i5 7200U 2.5GHz,1TB HDD,Intel HD Graphics 620,Windows 10,39906.72,midrange
+14.0,8,1.5,Lenovo,Notebook,IPS Panel Full HD 1920x1080,Intel Core i7 7500U 2.7GHz,512GB SSD,AMD Radeon R7 M460,No OS,42570.72,midrange
+15.6,8,2.67,Lenovo,Notebook,Full HD 1920x1080,Intel Core i7 7820HQ 2.9GHz,256GB SSD,Nvidia Quadro M2200M,Windows 10,111355.2,premium
+15.6,4,2.0,Asus,Notebook,1366x768,Intel Pentium Quad Core N4200 1.1GHz,500GB HDD,Intel HD Graphics 500,Windows 10,16197.12,budget
+15.6,4,2.2,Acer,Notebook,1366x768,Intel Core i3 6006U 2GHz,500GB HDD,Nvidia GeForce GTX 940MX,Windows 10,24988.32,budget
+15.6,8,2.02,Dell,Notebook,Full HD 1920x1080,Intel Core i5 8250U 1.6GHz,2TB HDD,AMD Radeon 530,Windows 10,40439.52,midrange
+17.3,12,3.78,HP,Gaming,IPS Panel Full HD 1920x1080,Intel Core i7 7700HQ 2.8GHz,1TB HDD,Nvidia GeForce GTX 1060,Windows 10,90522.72,premium
+14.0,12,1.4,Lenovo,Ultrabook,IPS Panel Quad HD+ 2560x1440,Intel Core i7 6600U 2.6GHz,256GB SSD,Intel HD Graphics 520,Windows 10,98994.24,premium
+13.3,8,1.29,HP,2 in 1 Convertible,IPS Panel 4K Ultra HD / Touchscreen 3840x2160,Intel Core i7 8550U 1.8GHz,512GB SSD,Intel UHD Graphics 620,Windows 10,106506.72,premium
+15.6,8,1.9,HP,Notebook,Full HD 1920x1080,Intel Core i5 7200U 2.5GHz,500GB HDD,AMD FirePro W4190M,Windows 10,61485.12,midrange
+12.3,8,1.1,Google,Ultrabook,Touchscreen 2400x1600,Intel Core i5 7Y57 1.2GHz,128GB SSD,Intel HD Graphics 615,Chrome OS,67932.0,midrange
+13.3,8,1.42,Dell,Ultrabook,Full HD / Touchscreen 1920x1080,Intel Core i5 8250U 1.6GHz,256GB SSD,Intel UHD Graphics 620,Windows 10,98133.768,premium
+15.6,12,2.06,Asus,Notebook,IPS Panel 4K Ultra HD 3840x2160,Intel Core i7 6700HQ 2.6GHz,128GB SSD +  1TB HDD,Intel HD Graphics 530,Windows 10,69210.72,premium
+14.0,8,1.79,Dell,Notebook,1366x768,Intel Core i3 6100U 2.3GHz,128GB SSD,Intel HD Graphics 520,Windows 10,39427.2,midrange
+15.6,8,1.78,Dell,Workstation,Full HD 1920x1080,Intel Core i7 7700HQ 2.8GHz,256GB SSD,Nvidia Quadro M1200,Windows 10,128298.24,premium
+14.0,8,1.7,Lenovo,Notebook,Full HD 1920x1080,Intel Core i5 7200U 2.5GHz,180GB SSD,Intel HD Graphics 620,Windows 10,72673.92,premium
+13.3,8,1.05,Toshiba,Notebook,IPS Panel Full HD 1920x1080,Intel Core i5 7200U 2.5GHz,256GB SSD,Intel HD Graphics 620,Windows 10,89084.16,premium
+15.6,8,2.16,Dell,Notebook,IPS Panel Full HD 1920x1080,Intel Core i7 8550U 1.8GHz,512GB SSD,Nvidia GeForce 940MX,Windows 10,67239.36,midrange
+15.6,4,2.18,Dell,Notebook,1366x768,Intel Core i3 7100U 2.4GHz,1TB HDD,Intel HD Graphics 620,Windows 10,31254.048,budget
+13.3,4,1.49,HP,Notebook,IPS Panel Full HD 1920x1080,Intel Core i5 8250U 1.6GHz,128GB SSD,Intel UHD Graphics 620,Windows 10,38681.28,budget
+15.6,4,1.89,Chuwi,Notebook,Full HD 1920x1080,Intel Atom x5-Z8350 1.44GHz,64GB Flash Storage,Intel HD Graphics,Windows 10,13261.392,budget
+15.6,4,2.3,Lenovo,Notebook,1366x768,Intel Core i3 6006U 2.0GHz,128GB SSD,Intel HD Graphics 520,Windows 10,30103.2,budget
+14.0,8,1.75,Lenovo,Notebook,IPS Panel Full HD 1920x1080,Intel Core i5 8250U 1.6GHz,256GB SSD,Intel UHD Graphics 620,Windows 10,55890.72,midrange
+15.6,16,2.17,Dell,Workstation,IPS Panel Full HD 1920x1080,Intel Core i7 6820HQ 2.7GHz,512GB SSD,Nvidia Quadro M620,Windows 10,124568.64,premium
+15.6,16,2.06,Dell,Notebook,Full HD 1920x1080,Intel Core i7 7700HQ 2.8GHz,512GB SSD,Nvidia GeForce GTX 1050,Windows 10,101178.72,premium
+12.5,16,1.36,Lenovo,Ultrabook,IPS Panel Full HD 1920x1080,Intel Core i7 7500U 2.7GHz,512GB SSD,Intel HD Graphics 620,Windows 10,95797.44,premium
+12.5,16,0.91,Asus,Ultrabook,Full HD 1920x1080,Intel Core i7 7500U 2.7GHz,512GB SSD,Intel HD Graphics 620,Windows 10,103896.0,premium
+15.6,8,2.3,Lenovo,Notebook,IPS Panel Full HD 1920x1080,Intel Core i5 7200U 2.5GHz,256GB SSD,Nvidia GeForce 940MX,Windows 10,53918.8272,midrange
+13.3,32,1.05,Toshiba,Ultrabook,Full HD / Touchscreen 1920x1080,Intel Core i7 7500U 2.7GHz,512GB SSD,Intel HD Graphics 620,Windows 10,149130.72,premium
+15.6,8,1.99,Asus,Gaming,Full HD 1920x1080,Intel Core i7 7700HQ 2.8GHz,128GB SSD +  1TB HDD,Nvidia GeForce GTX 1050,Windows 10,71928.0,premium
+15.6,8,2.2,Acer,Notebook,1366x768,AMD A10-Series 9620P 2.5GHz,1TB HDD,AMD Radeon RX 540,Windows 10,30849.12,budget
+17.3,24,4.33,Asus,Gaming,IPS Panel Full HD / Touchscreen 1920x1080,Intel Core i7 6700HQ 2.6GHz,256GB SSD +  1TB HDD,Nvidia GeForce GTX 965M,Windows 10,67612.32,midrange
+12.5,8,1.3,Lenovo,Ultrabook,IPS Panel 1366x768,Intel Core i5 6200U 2.3GHz,180GB SSD,Intel HD Graphics 520,Windows 10,58554.72,midrange
+15.6,8,2.17,Lenovo,Notebook,Full HD 1920x1080,Intel Core i7 8550U 1.8GHz,256GB SSD,Intel UHD Graphics 620,Windows 10,47893.392,midrange
+14.0,8,1.48,HP,Notebook,Full HD 1920x1080,Intel Core i7 7600U 2.8GHz,1TB SSD,Intel HD Graphics 620,Windows 10,93186.72,premium
+13.3,8,1.4,Lenovo,Notebook,IPS Panel Full HD 1920x1080,Intel Core i3 7100U 2.4GHz,256GB SSD,Intel HD Graphics 620,Windows 10,50562.72,midrange
+15.6,8,2.3,Lenovo,Notebook,IPS Panel Full HD 1920x1080,Intel Core i5 7200U 2.5GHz,256GB SSD,Intel HD Graphics 620,Windows 10,48538.08,midrange
+11.6,4,1.2,Asus,Netbook,1366x768,Intel Celeron Dual Core N3350 1.1GHz,64GB Flash Storage,Intel HD Graphics 500,Windows 10 S,18115.2,budget
+15.6,8,1.91,HP,Notebook,1366x768,Intel Core i5 7200U 2.5GHz,256GB SSD,AMD Radeon 520,Windows 10,32979.7872,budget
+13.9,8,1.4,Lenovo,2 in 1 Convertible,IPS Panel Full HD / Touchscreen 1920x1080,Intel Core i5 8250U 1.6GHz,256GB SSD,Intel UHD Graphics 620,Windows 10,85194.72,premium
+14.0,4,2.1,Lenovo,Notebook,1366x768,Intel Celeron Dual Core N3350 1.1GHz,500GB HDD,Intel HD Graphics 500,Windows 10,15930.72,budget
+11.6,4,1.25,Lenovo,Netbook,1366x768,Intel Celeron Dual Core N3060 1.6GHz,16GB SSD,Intel HD Graphics 400,Chrome OS,14119.2,budget
+13.3,8,1.44,Lenovo,Notebook,Full HD 1920x1080,Intel Core i5 7200U 2.5GHz,256GB SSD,Intel HD Graphics 620,Windows 10,50562.72,midrange
+15.6,8,2.0,Asus,Notebook,Full HD 1920x1080,Intel Core i7 7500U 2.7GHz,256GB SSD +  1TB HDD,Intel HD Graphics 620,Windows 10,65214.72,midrange
+15.6,4,2.2,Acer,Notebook,IPS Panel Full HD 1920x1080,Intel Core i5 8250U 1.6GHz,1TB HDD,Nvidia GeForce MX150,Windows 10,32660.64,budget
+13.3,8,1.34,HP,Ultrabook,IPS Panel Full HD 1920x1080,Intel Core i7 7500U 2.7GHz,512GB SSD,Intel HD Graphics 620,Windows 10,70489.44,premium
+15.6,8,2.4,Lenovo,Gaming,IPS Panel Full HD 1920x1080,Intel Core i7 7700HQ 2.8GHz,256GB SSD +  1TB HDD,Nvidia GeForce GTX 1060,No OS,61218.72,midrange
+13.3,8,1.29,Dell,Ultrabook,IPS Panel Full HD / Touchscreen 1920x1080,Intel Core i5 7200U 2.5GHz,128GB SSD,Intel HD Graphics 620,Windows 10,47898.72,midrange
+15.6,4,2.2,Acer,Notebook,Full HD 1920x1080,Intel Core i7 7500U 2.7GHz,500GB HDD,Nvidia GeForce 940MX,Windows 10,34045.92,budget
+15.6,8,2.18,Dell,Notebook,Full HD 1920x1080,Intel Core i5 7200U 2.5GHz,1TB HDD,Intel HD Graphics 620,Windows 10,44542.08,midrange
+15.6,16,2.2,Dell,Notebook,Full HD 1920x1080,Intel Core i7 8550U 1.8GHz,256GB SSD +  2TB HDD,AMD Radeon 530,Windows 10,64961.1072,midrange
+15.6,16,1.95,Xiaomi,Notebook,IPS Panel Full HD 1920x1080,Intel Core i7 8550U 1.8GHz,256GB SSD,Nvidia GeForce MX150,No OS,74589.336,premium
+11.6,2,1.1,Asus,Netbook,1366x768,Intel Celeron Dual Core N3350 1.1GHz,32GB Flash Storage,Intel HD Graphics 500,Windows 10,13053.6,budget
+15.6,4,2.04,HP,Notebook,Touchscreen 1366x768,Intel Core i5 8250U 1.6GHz,1TB HDD,Intel UHD Graphics 620,Windows 10,27783.9216,budget
+15.6,24,2.24,Asus,Gaming,Full HD 1920x1080,Intel Core i7 7700HQ 2.8GHz,512GB SSD,Nvidia GeForce GTX1080,Windows 10,158135.04,premium
+15.6,8,2.04,HP,Notebook,Full HD 1920x1080,Intel Core i5 7200U 2.5GHz,256GB SSD,Nvidia GeForce 930MX,Windows 10,47365.92,midrange
+17.3,16,3.0,Asus,Gaming,Full HD 1920x1080,Intel Core i7 7700HQ 2.8GHz,256GB SSD +  1TB HDD,Nvidia GeForce GTX1050 Ti,Windows 10,80133.12,premium
+15.6,8,3.2,Lenovo,Gaming,IPS Panel Full HD 1920x1080,Intel Core i7 7700HQ 2.8GHz,256GB SSD +  1TB HDD,Nvidia GeForce GTX 1060,Windows 10,74538.72,premium
+13.3,8,1.32,HP,Ultrabook,IPS Panel Full HD 1920x1080,Intel Core i7 7500U 2.7GHz,256GB SSD,Intel HD Graphics 620,Windows 10,74538.72,premium
+14.0,8,1.64,Dell,Notebook,Full HD 1920x1080,Intel Core i5 7300U 2.6GHz,256GB SSD,Intel HD Graphics 620,Windows 10,68184.0144,midrange
+15.6,4,1.63,HP,Notebook,1366x768,Intel Core i3 6006U 2GHz,128GB SSD,Intel HD Graphics 520,Windows 10,36709.92,budget
+17.3,8,2.8,Dell,Notebook,IPS Panel Full HD 1920x1080,Intel Core i5 8250U 1.6GHz,128GB SSD +  1TB HDD,AMD Radeon 530,Linux,47365.92,midrange
+24.0,8,2.02,Lenovo,Notebook,Full HD 1920x1080,Intel Core i5 6200U 2.3GHz,256GB SSD,Intel HD Graphics 520,Windows 7,71395.2,premium
+15.6,4,2.2,Lenovo,Notebook,Full HD 1920x1080,Intel Core i7 7500U 2.7GHz,1TB HDD,Nvidia GeForce 920MX,Windows 10,42570.72,midrange
+15.6,8,2.2,Lenovo,Notebook,1366x768,Intel Core i3 6006U 2GHz,2TB HDD,Nvidia GeForce 920MX,No OS,24455.52,budget
+15.6,4,2.3,Dell,Notebook,Full HD 1920x1080,Intel Core i5 7200U 2.5GHz,500GB HDD,AMD Radeon R5 M430,Windows 10,31168.8,budget
+15.6,8,1.9,Dell,Notebook,Full HD 1920x1080,Intel Core i5 7440HQ 2.8GHz,256GB SSD,Intel HD Graphics 620,Windows 10,73366.56,premium
+17.3,16,4.42,Dell,Gaming,IPS Panel Full HD 1920x1080,Intel Core i7 7700HQ 2.8GHz,128GB SSD +  1TB HDD,Nvidia GeForce GTX 1070,Windows 10,160520.3856,premium
+15.6,8,2.0,Toshiba,Notebook,IPS Panel Full HD 1920x1080,Intel Core i5 7200U 2.5GHz,500GB HDD,Intel HD Graphics 620,Windows 10,45820.8,midrange
+15.6,8,2.0,Asus,Notebook,IPS Panel 4K Ultra HD 3840x2160,Intel Core i7 7500U 2.7GHz,256GB SSD +  1TB HDD,Nvidia GeForce GTX 960M,Windows 10,69210.72,premium
+13.3,4,1.2,Mediacom,Notebook,IPS Panel Full HD 1920x1080,Intel Celeron Quad Core N3450 1.1GHz,32GB SSD,Intel HD Graphics 500,Windows 10,19660.32,budget
+15.6,8,2.3,Asus,Gaming,IPS Panel Full HD 1920x1080,Intel Core i5 7300HQ 2.5GHz,128GB SSD +  1TB HDD,Nvidia GeForce GTX 1060,Windows 10,87858.72,premium
+15.6,8,1.93,Dell,Notebook,Full HD 1920x1080,Intel Core i7 7600U 2.8GHz,256GB SSD,Nvidia GeForce 930MX,Windows 10,72940.32,premium
+15.6,8,2.2,Dell,Notebook,Full HD 1920x1080,Intel Core i5 8250U 1.6GHz,256GB SSD,AMD Radeon 530,Windows 10,42486.0048,midrange
+15.6,4,1.86,HP,Notebook,Full HD 1920x1080,Intel Pentium Quad Core N3710 1.6GHz,256GB SSD,Intel HD Graphics 405,Windows 10,21258.1872,budget
+17.3,12,2.62,HP,Gaming,Full HD 1920x1080,Intel Core i7 7700HQ 2.8GHz,1TB HDD,Nvidia GeForce GTX 1060,Windows 10,95850.72,premium
+14.0,8,1.87,Lenovo,Notebook,IPS Panel Full HD 1920x1080,Intel Core i7 7500U 2.7GHz,256GB SSD,Nvidia GeForce 940MX,Windows 10,45767.52,midrange
+13.3,8,1.2,Dell,Ultrabook,Quad HD+ / Touchscreen 3200x1800,Intel Core i7 8550U 1.8GHz,256GB SSD,Intel UHD Graphics 620,Windows 10,74538.72,premium
+14.0,4,1.6,Dell,Notebook,Full HD 1920x1080,Intel Core i3 6006U 2GHz,128GB SSD,Intel HD Graphics 520,Windows 10,39207.1536,midrange
+13.3,8,1.34,HP,Ultrabook,IPS Panel Quad HD+ 3200x1800,Intel Core i7 7500U 2.7GHz,256GB SSD,Intel HD Graphics 620,Windows 10,61005.6,midrange
+15.6,8,2.4,Acer,Gaming,Full HD 1920x1080,Intel Core i5 7300HQ 2.5GHz,1TB HDD,Nvidia GeForce GTX 1050,Linux,42517.44,midrange
+15.6,4,2.0,Asus,Notebook,1366x768,AMD E-Series 7110 1.8GHz,500GB HDD,AMD Radeon R2 Graphics,Windows 10,18594.72,budget
+15.6,4,2.1,HP,Notebook,Full HD 1920x1080,Intel Core i3 7100U 2.4GHz,128GB SSD,Intel HD Graphics 620,Windows 10,37589.04,budget
+14.0,4,1.87,Lenovo,Notebook,Full HD 1920x1080,Intel Core i5 7200U 2.5GHz,500GB HDD,Intel HD Graphics 620,Windows 10,41824.8,midrange
+15.6,4,2.15,Lenovo,Notebook,Full HD 1920x1080,Intel Core i5 6200U 2.3GHz,1TB HDD,Intel HD Graphics 520,No OS,24634.008,budget
+15.6,4,1.86,HP,Notebook,Full HD 1920x1080,Intel Core i3 6006U 2GHz,500GB HDD,Intel HD Graphics 520,Windows 10,21152.16,budget
+15.6,8,1.99,Lenovo,Notebook,IPS Panel Full HD 1920x1080,Intel Core i7 7500U 2.7GHz,512GB SSD,Intel HD Graphics 620,Windows 10,92121.12,premium
+15.6,4,2.2,Lenovo,Notebook,Full HD 1920x1080,Intel Core i3 6006U 2GHz,128GB SSD,Intel HD Graphics 520,Windows 10,26586.72,budget
+15.6,8,1.9,Dell,Notebook,Full HD 1920x1080,Intel Core i5 7200U 2.5GHz,256GB SSD,Intel HD Graphics 620,Windows 10,59513.2272,midrange
+17.3,16,4.42,Dell,Gaming,IPS Panel Full HD 1920x1080,Intel Core i7 7700HQ 2.8GHz,256GB SSD +  1TB HDD,Nvidia GeForce GTX 1070,Windows 10,143802.72,premium
+17.3,8,2.65,HP,Notebook,1600x900,Intel Core i3 6006U 2GHz,1TB HDD,Intel HD Graphics 520,Windows 10,28992.312,budget
+17.3,8,2.63,HP,Notebook,Full HD 1920x1080,Intel Core i7 7500U 2.7GHz,1TB HDD,Nvidia GeForce 930MX,Windows 10,68198.4,midrange
+15.6,4,2.0,Asus,Notebook,1366x768,Intel Celeron Dual Core N3350 1.1GHz,500GB HDD,Intel HD Graphics 500,Linux,11934.72,budget
+13.3,4,1.35,Mediacom,Notebook,IPS Panel Full HD 1920x1080,Intel Atom x5-Z8350 1.44GHz,32GB Flash Storage,Intel HD Graphics,Windows 10,13586.4,budget
+17.3,6,2.8,Lenovo,Notebook,1600x900,Intel Core i7 7500U 2.7GHz,128GB SSD +  1TB HDD,Nvidia GeForce 940MX,Windows 10,50562.72,midrange
+15.6,6,1.91,HP,Notebook,IPS Panel Full HD 1920x1080,AMD A10-Series A10-9620P 2.5GHz,128GB SSD,AMD Radeon 530,Windows 10,30310.992,budget
+15.6,4,2.18,Dell,Notebook,1366x768,Intel Core i3 6006U 2GHz,1TB HDD,AMD Radeon R5 M420,Windows 10,32921.712,budget
+11.6,4,1.25,Acer,2 in 1 Convertible,IPS Panel Full HD / Touchscreen 1920x1080,Intel Celeron Dual Core N3350 2.0GHz,32GB Flash Storage,Intel HD Graphics 500,Windows 10,18594.72,budget
+15.6,4,2.05,Lenovo,Notebook,Full HD 1920x1080,Intel Core i3 7130U 2.7GHz,128GB SSD,Intel HD Graphics 620,Windows 10,33566.4,budget
+13.3,16,1.16,HP,Ultrabook,IPS Panel Quad HD+ / Touchscreen 3200x1800,Intel Core M 6Y75 1.2GHz,512GB SSD,Intel HD Graphics 515,Windows 10,104695.2,premium
+17.3,8,3.4,Lenovo,Notebook,IPS Panel Full HD 1920x1080,Intel Core i7 7700HQ 2.8GHz,256GB SSD,Nvidia Quadro M620M,Windows 10,159786.72,premium
+15.6,8,2.5,Asus,Notebook,Full HD 1920x1080,Intel Core i5 7300HQ 2.5GHz,128GB SSD +  1TB HDD,Nvidia GeForce GTX 1050,Windows 10,44701.92,midrange
+13.3,8,1.21,Dell,Ultrabook,IPS Panel 4K Ultra HD / Touchscreen 3840x2160,Intel Core i5 8250U 1.6GHz,128GB SSD,Intel UHD Graphics 620,Windows 10,85194.72,premium
+15.6,4,1.93,Dell,Notebook,1366x768,Intel Core i5 7300U 2.6GHz,500GB HDD,Intel HD Graphics 620,Windows 10,51095.52,midrange
+15.6,4,2.2,Lenovo,Notebook,Full HD 1920x1080,Intel Pentium Quad Core N4200 1.1GHz,500GB HDD,Intel HD Graphics 505,Windows 10,18328.32,budget
+14.0,4,2.02,Lenovo,Notebook,1366x768,Intel Core i5 7200U 2.5GHz,500GB HDD,Intel HD Graphics 620,Windows 10,52747.2,midrange
+17.3,8,3.14,HP,Workstation,1600x900,Intel Core i5 7440HQ 2.8GHz,500GB HDD,Nvidia Quadro M1200,Windows 10,99153.5472,premium
+14.0,8,1.94,HP,Notebook,1366x768,Intel Pentium Quad Core N3710 1.6GHz,2TB HDD,Intel HD Graphics 405,Windows 10,20725.92,budget
+15.6,6,1.95,HP,Notebook,IPS Panel Full HD 1920x1080,AMD A9-Series A9-9420 3GHz,256GB SSD,AMD Radeon 530,Windows 10,34578.72,budget
+15.6,8,2.3,Lenovo,Notebook,Full HD 1920x1080,Intel Core i5 7200U 2.5GHz,256GB SSD,Intel HD Graphics 620,Windows 10,44222.4,midrange
+15.6,4,2.05,Lenovo,Notebook,Full HD 1920x1080,Intel Core i5 8250U 1.6GHz,500GB HDD,Intel HD Graphics 620,Windows 10,36496.8,budget
+14.0,4,1.4,Mediacom,Notebook,Full HD 1920x1080,Intel Atom x5-Z8350 1.44GHz,32GB SSD,Intel HD Graphics,Windows 10,13266.72,budget
+14.0,16,1.24,Toshiba,Ultrabook,Full HD / Touchscreen 1920x1080,Intel Core i7 7500U 2.7GHz,512GB SSD,Intel HD Graphics 620,Windows 10,99367.2,premium
+17.3,32,4.6,Lenovo,Gaming,IPS Panel Full HD 1920x1080,Intel Core i7 6820HK 2.7GHz,256GB SSD +  1TB HDD,Nvidia GeForce GTX 1070,Windows 10,141884.64,premium
+17.3,16,4.14,MSI,Gaming,Full HD 1920x1080,Intel Core i7 7820HK 2.9GHz,512GB SSD +  1TB HDD,Nvidia GeForce GTX 1070,Windows 10,145401.12,premium
+15.6,8,2.2,Dell,Notebook,Full HD 1920x1080,Intel Core i7 7500U 2.7GHz,256GB SSD,AMD Radeon R5 M430,Linux,39907.2528,midrange
+14.0,4,1.45,Mediacom,Notebook,IPS Panel Full HD 1920x1080,Intel Celeron Quad Core N3450 1.1GHz,32GB SSD,Intel HD Graphics 500,Windows 10,20725.92,budget
+15.6,8,1.9,Dell,Notebook,1366x768,Intel Core i5 7300U 2.6GHz,500GB HDD,Intel HD Graphics 620,Windows 10,53733.9456,midrange
+13.3,4,1.49,HP,Notebook,Full HD 1920x1080,Intel Core i3 7100U 2.4GHz,128GB SSD,Intel HD Graphics 620,Windows 10,38308.32,budget
+15.6,16,1.93,Dell,Notebook,Full HD 1920x1080,Intel Core i7 7600U 2.8GHz,256GB SSD,Nvidia GeForce 930MX,Windows 10,81912.1392,premium
+11.6,4,1.26,Dell,Netbook,1366x768,Intel Celeron Dual Core N3060 1.6GHz,16GB Flash Storage,Intel HD Graphics 400,Chrome OS,15717.6,budget
+17.3,16,4.5,MSI,Gaming,Full HD 1920x1080,Intel Core i7 6820HK 2.7GHz,128GB SSD +  1TB HDD,Nvidia GeForce GTX 980M,Windows 10,125154.72,premium
+17.3,16,3.78,HP,Gaming,IPS Panel Full HD 1920x1080,Intel Core i7 7700HQ 2.8GHz,256GB SSD +  1TB HDD,Nvidia GeForce GTX 1050,Windows 10,79813.44,premium
+14.0,12,8.4,Lenovo,Ultrabook,IPS Panel Full HD 1920x1080,Intel Core i7 6600U 2.6GHz,256GB SSD,Intel HD Graphics 520,Windows 10,89137.44,premium
+15.6,12,2.2,Lenovo,Notebook,Touchscreen 1366x768,Intel Core i7 8550U 1.8GHz,1TB HDD,Intel HD Graphics 620,Windows 10,32447.52,budget
+17.3,8,2.73,Asus,Gaming,IPS Panel Full HD 1920x1080,Intel Core i5 7300HQ 2.5GHz,128GB SSD +  1TB HDD,Nvidia GeForce GTX 1060,Windows 10,94305.6,premium
+15.6,8,2.2,Asus,2 in 1 Convertible,Touchscreen 1366x768,Intel Core i5 7200U 2.5GHz,1TB HDD,Intel HD Graphics 520,Windows 10,39373.92,midrange
+15.6,12,2.2,Lenovo,Notebook,Full HD 1920x1080,AMD A12-Series 9720P 3.6GHz,512GB SSD,AMD Radeon 530,Windows 10,50562.72,midrange
+31.6,4,1.39,Dell,2 in 1 Convertible,Touchscreen 1366x768,Intel Core M 7Y30 1.0GHz,128GB SSD,Intel HD Graphics 615,Windows 10,32127.84,budget
+15.6,16,2.5,Samsung,Notebook,Full HD 1920x1080,Intel Core i7 7700HQ 2.8GHz,128GB SSD +  1TB HDD,Nvidia GeForce GTX 1050,Windows 10,90522.72,premium
+17.3,4,2.8,Lenovo,Notebook,Full HD 1920x1080,Intel Core i3 6006U 2GHz,500GB HDD,Intel HD Graphics 520,No OS,28185.12,budget
+15.6,8,2.29,Lenovo,Notebook,1366x768,Intel Core i3 6100U 2.3GHz,1TB HDD,Intel HD Graphics 520,Windows 10,24455.52,budget
+13.3,8,1.37,Lenovo,2 in 1 Convertible,IPS Panel Full HD / Touchscreen 1920x1080,Intel Core i7 7500U 2.7GHz,512GB SSD,Intel HD Graphics 620,Windows 10,107892.0,premium
+14.0,8,1.7,Lenovo,Notebook,IPS Panel Full HD 1920x1080,Intel Core i5 7300HQ 2.5GHz,256GB SSD,Intel HD Graphics 630,Windows 10,78534.72,premium
+12.5,8,1.34,Dell,2 in 1 Convertible,Full HD / Touchscreen 1920x1080,Intel Core i5 7200U 2.5GHz,256GB SSD,Intel HD Graphics 620,Windows 10,88977.6,premium
+15.6,8,2.06,Dell,Workstation,Full HD / Touchscreen 1920x1080,Intel Core i7 7700HQ 2.8GHz,256GB SSD,Nvidia Quadro M620,Windows 10,93932.64,premium
+15.6,8,1.84,HP,Notebook,Full HD 1920x1080,Intel Core i7 7500U 2.7GHz,256GB SSD,Intel HD Graphics 620,Windows 10,64948.32,midrange
+15.6,4,2.1,HP,Notebook,1366x768,Intel Core i3 7100U 2.4GHz,500GB HDD,Intel HD Graphics 620,Windows 10,35616.6144,budget
+14.0,4,1.6,Acer,Notebook,Full HD 1920x1080,Intel Celeron Quad Core N3450 1.1GHz,32GB Flash Storage,Intel HD Graphics 500,Windows 10,17529.12,budget
+17.3,16,4.14,MSI,Gaming,Full HD 1920x1080,Intel Core i7 6820HK 2.7GHz,128GB SSD +  1TB HDD,Nvidia GeForce GTX 970M,Windows 10,117162.72,premium
+15.6,4,2.18,Dell,Notebook,1366x768,Intel Core i3 6006U 2GHz,1TB HDD,AMD Radeon R5 M420,Linux,24775.2,budget
+15.6,16,1.8,MSI,Gaming,4K Ultra HD 3840x2160,Intel Core i7 7700HQ 2.8GHz,256GB SSD +  2TB HDD,Nvidia GeForce GTX 1060,Windows 10,122490.72,premium
+15.6,8,2.2,Toshiba,Notebook,IPS Panel Full HD 1920x1080,Intel Core i7 6500U 2.5GHz,256GB SSD,Intel HD Graphics 520,Windows 10,74538.72,premium
+15.6,6,2.4,Lenovo,Notebook,Full HD 1920x1080,Intel Core i5 7200U 2.5GHz,1TB HDD,Intel HD Graphics 620,Windows 10,30049.92,budget
+15.6,8,2.0,Lenovo,2 in 1 Convertible,IPS Panel Full HD / Touchscreen 1920x1080,Intel Core i7 7700HQ 2.8GHz,256GB SSD,Intel HD Graphics 630,Windows 10,69210.72,premium
+14.0,4,1.6,Acer,Notebook,1366x768,Intel Pentium Quad Core N3710 1.6GHz,128GB Flash Storage,Intel HD Graphics 405,Windows 10,18594.72,budget
+15.6,32,2.5,Lenovo,Notebook,IPS Panel 4K Ultra HD 3840x2160,Intel Xeon E3-1535M v6 3.1GHz,1TB SSD,Nvidia Quadro M2200M,Windows 10,261018.72,premium
+15.6,16,2.59,Dell,Gaming,Full HD 1920x1080,Intel Core i7 6700HQ 2.6GHz,1TB HDD,Nvidia GeForce GTX 960<U+039C>,Windows 10,46833.6528,midrange
+15.6,4,2.18,Dell,Notebook,1366x768,Intel Core i3 6006U 2.0GHz,1TB HDD,Intel HD Graphics 520,Linux,23650.992,budget
+15.6,4,2.25,Dell,Notebook,1366x768,Intel Core i3 6006U 2.0GHz,1TB HDD,Intel HD Graphics 520,Linux,19127.52,budget
+15.6,4,1.93,Dell,Notebook,1366x768,Intel Core i5 7300U 2.6GHz,500GB HDD,Intel HD Graphics 620,Linux,46300.32,midrange
+17.3,8,3.0,Asus,Gaming,Full HD 1920x1080,Intel Core i7 7700HQ 2.8GHz,128GB SSD +  1TB HDD,Nvidia GeForce GTX 1050,Windows 10,62231.04,midrange
+15.6,8,1.84,HP,Ultrabook,Full HD 1920x1080,Intel Core i7 7500U 2.7GHz,512GB SSD,Intel HD Graphics 620,Windows 10,74005.92,premium
+15.6,16,2.94,MSI,Gaming,Full HD 1920x1080,Intel Core i7 7700HQ 2.8GHz,256GB SSD +  1TB HDD,Nvidia GeForce GTX 1070,Windows 10,120831.5808,premium
+11.6,4,1.25,Acer,2 in 1 Convertible,IPS Panel Touchscreen 1366x768,Intel Celeron Quad Core N3160 1.6GHz,32GB Flash Storage,Intel HD Graphics 400,Chrome OS,20193.12,budget
+14.0,8,2.31,HP,Notebook,1366x768,Intel Core i5 7300U 2.6GHz,256GB SSD,Intel HD Graphics 620,Windows 10,59886.72,midrange
+14.0,8,1.65,Lenovo,Notebook,Full HD 1920x1080,Intel Core i5 6200U 2.3GHz,256GB SSD,Intel HD Graphics 520,Windows 7,78055.2,premium
+15.6,4,2.2,Dell,Notebook,Full HD 1920x1080,Intel Core i5 8250U 1.6GHz,1TB HDD,AMD Radeon 530,Windows 10,41345.28,midrange
+15.6,8,2.2,Fujitsu,Notebook,1366x768,Intel Core i5 7200U 2.5GHz,256GB SSD,Intel HD Graphics 620,Windows 10,42570.72,midrange
+15.6,4,1.88,HP,Notebook,1366x768,Intel Core i5 6200U 2.3GHz,500GB HDD,Intel HD Graphics 520,Windows 7,49656.96,midrange
+14.0,2,1.4,Mediacom,Notebook,Full HD 1920x1080,Intel Atom x5-Z8350 1.44GHz,32GB Flash Storage,Intel HD Graphics,Windows 10,12733.92,budget
+15.6,4,2.2,Lenovo,Notebook,Full HD 1920x1080,Intel Core i5 7200U 2.5GHz,128GB SSD,Intel HD Graphics 620,No OS,24935.04,budget
+13.3,6,1.5,Asus,2 in 1 Convertible,Full HD / Touchscreen 1920x1080,Intel Core i5 7200U 2.5GHz,1TB HDD,Intel HD Graphics 620,Windows 10,34046.4528,budget
+14.0,16,11.1,Asus,Ultrabook,Full HD 1920x1080,Intel Core i7 7500U 2.7GHz,512GB SSD,Intel HD Graphics 620,Windows 10,101232.0,premium
+15.6,16,2.62,Dell,Gaming,Full HD 1920x1080,Intel Core i7 7700HQ 2.8GHz,256GB SSD +  1TB HDD,Nvidia GeForce GTX 1050 Ti,Windows 10,78801.12,premium
+15.6,4,1.8,Lenovo,Notebook,Full HD 1920x1080,Intel Core i5 8250U 1.6GHz,256GB SSD,Intel UHD Graphics 620,Windows 10,44169.12,midrange
+15.6,4,2.2,Lenovo,Notebook,Full HD 1920x1080,Intel Core i3 6006U 2GHz,1TB HDD,Nvidia GeForce 920MX,Windows 10,30849.12,budget
+15.6,8,2.0,Asus,Notebook,1366x768,Intel Celeron Dual Core N3350 1.1GHz,1TB HDD,Intel HD Graphics 500,Windows 10,21258.72,budget
+15.6,8,1.99,Asus,Notebook,Full HD 1920x1080,Intel Core i5 7300HQ 2.5GHz,1TB HDD,Nvidia GeForce GTX 1050,Windows 10,48304.7136,midrange
+13.3,8,1.23,Dell,Ultrabook,Quad HD+ / Touchscreen 3200x1800,Intel Core i5 8250U 1.6GHz,256GB SSD,Intel UHD Graphics 620,Windows 10,99580.32,premium
+14.0,2,1.42,Lenovo,Notebook,1366x768,Intel Celeron Dual Core N3060 1.6GHz,32GB Flash Storage,Intel HD Graphics 400,Windows 10,13266.72,budget
+13.3,8,1.37,Lenovo,2 in 1 Convertible,IPS Panel Full HD / Touchscreen 1920x1080,Intel Core i7 7500U 2.7GHz,256GB SSD,Intel HD Graphics 620,Windows 10,93635.3376,premium
+15.6,16,2.06,Dell,Notebook,4K Ultra HD / Touchscreen 3840x2160,Intel Core i7 7700HQ 2.8GHz,1TB SSD,Nvidia GeForce GTX 1050,Windows 10,127818.72,premium
+15.6,8,2.5,Lenovo,Gaming,IPS Panel Full HD 1920x1080,Intel Core i7 7700HQ 2.8GHz,128GB SSD +  1TB HDD,Nvidia GeForce GTX 1050M,Windows 10,59087.52,midrange
+17.0,8,2.6,HP,Notebook,1600x900,AMD A9-Series 9420 3GHz,1TB HDD,AMD Radeon R5,Windows 10,27753.552,budget
+14.0,16,1.14,Lenovo,Ultrabook,IPS Panel Full HD 1920x1080,Intel Core i7 7500U 2.7GHz,512GB SSD,Intel HD Graphics 620,Windows 10,130536.0,premium
+15.6,8,2.5,Asus,Gaming,IPS Panel Full HD 1920x1080,Intel Core i7 7700HQ 2.8GHz,1TB HDD,Nvidia GeForce GTX 1050 Ti,No OS,62284.32,midrange
+15.6,4,2.4,Acer,Notebook,1366x768,Intel Core i3 6006U 2GHz,500GB HDD,Intel HD Graphics 520,Windows 10,23976.0,budget
+14.0,4,1.43,Lenovo,Notebook,1366x768,Intel Celeron Dual Core N3060 1.6GHz,32GB Flash Storage,Intel HD Graphics,Windows 10,14598.72,budget
+14.0,8,1.8,Acer,Ultrabook,IPS Panel Full HD 1920x1080,Intel Core i5 7200U 2.5GHz,256GB SSD,Intel Graphics 620,Windows 10,48964.32,midrange
+14.0,16,1.95,Razer,Gaming,Full HD 1920x1080,Intel Core i7 7700HQ 2.8GHz,256GB SSD,Nvidia GeForce GTX 1060,Windows 10,138474.72,premium
+13.3,8,1.2,Toshiba,Notebook,Full HD 1920x1080,Intel Core i5 6200U 2.3GHz,256GB SSD,Intel HD Graphics 520,Windows 10,64628.64,midrange
+12.5,8,1.36,Lenovo,Ultrabook,IPS Panel Full HD 1920x1080,Intel Core i7 7500U 2.7GHz,256GB SSD,Intel HD Graphics 620,Windows 10,84395.52,premium
+17.3,32,3.8,Asus,Gaming,IPS Panel Full HD 1920x1080,Intel Core i7 6820HK 2.7GHz,512GB SSD,Nvidia GeForce GTX 1080,Windows 10,149130.72,premium
+15.6,8,2.4,Acer,Gaming,Full HD 1920x1080,Intel Core i5 7300HQ 2.5GHz,1TB HDD,Nvidia GeForce GTX 1050,Linux,37775.52,budget
+13.3,8,1.2,Dell,Ultrabook,Full HD 1920x1080,Intel Core i5 8250U 1.6GHz,256GB SSD,Intel UHD Graphics 620,Windows 10,77250.672,premium
+15.6,8,2.2,MSI,Gaming,Full HD 1920x1080,Intel Core i7 7700HQ 2.8GHz,128GB SSD +  1TB HDD,Nvidia GeForce GTX 1050 Ti,Windows 10,63499.104,midrange
+15.6,4,1.86,HP,Notebook,1366x768,Intel Core i3 6006U 2GHz,500GB HDD,Intel HD Graphics 520,No OS,19441.872,budget
+15.6,8,2.0,Toshiba,Notebook,IPS Panel Full HD 1920x1080,Intel Core i5 7200U 2.5GHz,500GB HDD,Intel HD Graphics 620,Windows 10,56689.92,midrange
+15.6,8,6.2,Dell,Notebook,Full HD 1920x1080,Intel Core i7 8550U 1.8GHz,256GB SSD,AMD Radeon 530,Windows 10,48964.32,midrange
+15.6,16,2.2,Dell,Notebook,Full HD 1920x1080,Intel Core i7 8550U 1.8GHz,256GB SSD +  2TB HDD,AMD Radeon 530,Windows 10,60472.8,midrange
+15.6,8,3.31,Lenovo,Gaming,IPS Panel Full HD 1920x1080,Intel Core i7 6700HQ 2.6GHz,128GB SSD +  1TB HDD,Nvidia GeForce GTX 960,Windows 10,63722.88,midrange
+17.3,32,4.42,Dell,Gaming,IPS Panel 4K Ultra HD 3840x2160,Intel Core i7 7700HQ 2.8GHz,512GB SSD +  1TB HDD,Nvidia GeForce GTX 1070,Windows 10,167691.8736,premium
+14.0,8,1.56,Dell,Notebook,Full HD 1920x1080,Intel Core i5 6300U 2.4GHz,256GB SSD,Intel HD Graphics 520,Windows 10,65481.12,midrange
+15.6,4,2.2,Lenovo,Notebook,1366x768,Intel Celeron Dual Core N3350 1.1GHz,500GB HDD,Intel HD Graphics 500,Windows 10,22324.32,budget
+15.6,4,2.2,Lenovo,Notebook,Full HD 1920x1080,Intel Core i5 6200U 2.3GHz,500GB HDD,Intel HD Graphics 520,Windows 10,28504.8,budget
+15.6,6,2.04,HP,Notebook,1920x1080,Intel Core i3 6006U 2GHz,1TB HDD,AMD Radeon R5 M430,Windows 10,28717.92,budget
+17.3,8,2.7,MSI,Gaming,Full HD 1920x1080,Intel Core i7 7700HQ 2.8GHz,128GB SSD +  1TB HDD,Nvidia GeForce GTX 1060,Windows 10,79215.1056,premium
+15.6,4,2.1,Toshiba,Notebook,1366x768,Intel Core i3 6100U 2.1GHz,128GB SSD,Intel HD Graphics 520,Windows 10,26533.44,budget
+15.6,8,2.1,HP,Notebook,Full HD 1920x1080,Intel Core i7 7500U 2.7GHz,1TB HDD,AMD Radeon 530,Windows 10,39693.6,midrange
+15.6,8,2.0,Toshiba,Notebook,IPS Panel Full HD 1920x1080,Intel Core i5 7200U 2.5GHz,256GB SSD,Intel HD Graphics 620,Windows 10,67026.24,midrange
+15.6,4,2.1,Acer,Notebook,1366x768,Intel Core i3 6006U 2GHz,128GB SSD,Intel HD Graphics 520,Linux,21951.36,budget
+13.5,8,1.252,Microsoft,Ultrabook,Touchscreen 2256x1504,Intel Core i7 7600U 2.8GHz,256GB SSD,Intel Iris Plus Graphics 640,Windows 10 S,99519.048,premium
+15.6,8,1.9,Lenovo,Notebook,Full HD 1920x1080,Intel Core i5 7200U 2.5GHz,128GB SSD +  1TB HDD,AMD Radeon R5 M430,Windows 10,43580.376,midrange
+13.3,8,1.3,Lenovo,2 in 1 Convertible,IPS Panel Full HD / Touchscreen 1920x1080,Intel Core i5 7200U 2.5GHz,256GB SSD,Intel HD Graphics 620,Windows 10,55091.52,midrange
+35.6,4,2.2,Lenovo,Notebook,1366x768,AMD E-Series E2-9000 2.2GHz,128GB SSD,AMD Radeon R2 Graphics,Windows 10,18594.72,budget
+14.0,4,1.63,HP,2 in 1 Convertible,IPS Panel Full HD / Touchscreen 1920x1080,Intel Core i3 7100U 2.4GHz,128GB SSD,Nvidia GeForce 940MX,Windows 10,37242.72,budget
+15.6,16,2.4,MSI,Gaming,Full HD 1920x1080,Intel Core i7 7700HQ 2.8GHz,256GB SSD +  1TB HDD,Nvidia GeForce GTX 1050,Windows 10,68944.32,premium
+14.0,8,1.1,Asus,Ultrabook,Full HD 1920x1080,Intel Core i5 7200U 2.5GHz,256GB SSD,Intel HD Graphics 620,Windows 10,60472.8,midrange
+11.6,8,1.4,HP,2 in 1 Convertible,Touchscreen 1366x768,Intel Celeron Dual Core N3350 1.1GHz,64GB Flash Storage,Intel HD Graphics 500,Chrome OS,26373.6,budget
+15.6,8,1.09,LG,Ultrabook,IPS Panel Full HD 1920x1080,Intel Core i7 8550U 1.8GHz,512GB SSD,Intel HD Graphics 620,Windows 10,122490.72,premium
+15.6,16,2.5,Acer,Gaming,Full HD 1920x1080,Intel Core i5 7300HQ 2.5GHz,256GB SSD,Nvidia GeForce GTX 1050 Ti,Windows 10,69210.72,premium
+15.6,8,2.2,MSI,Gaming,Full HD 1920x1080,Intel Core i5 7300HQ 2.5GHz,256GB SSD,Nvidia GeForce GTX 1050,Windows 10,53168.112,midrange
+15.6,4,1.86,Asus,Notebook,1366x768,Intel Celeron Dual Core N3350 1.1GHz,128GB SSD,Intel HD Graphics 500,Windows 10,22324.32,budget
+15.6,16,3.21,Dell,Gaming,Full HD 1920x1080,Intel Core i5 7300HQ 2.5GHz,128GB SSD +  1TB HDD,Nvidia GeForce GTX 1060,Windows 10,109277.28,premium
+17.3,4,2.5,HP,Notebook,IPS Panel Full HD 1920x1080,Intel Core i3 6006U 2GHz,256GB SSD,AMD Radeon R5 520,Windows 10,37242.72,budget
+13.3,8,1.19,Lenovo,2 in 1 Convertible,IPS Panel Full HD / Touchscreen 1920x1080,Intel Core i7 8550U 1.8GHz,512GB SSD,Intel UHD Graphics 620,Windows 10,79866.72,premium
+15.6,16,3.49,Dell,Gaming,Full HD 1920x1080,Intel Core i7 7820HK 2.9GHz,256GB SSD +  1TB HDD,Nvidia GeForce GTX 1070,Windows 10,149916.6,premium
+15.6,4,1.86,HP,Notebook,1366x768,Intel Core i5 7200U 2.5GHz,500GB HDD,AMD Radeon 520,Windows 10,32639.8608,budget
+15.6,4,2.2,Dell,Notebook,1366x768,Intel Core i3 6006U 2GHz,1TB HDD,AMD Radeon R5 M430,Windows 10,29073.2976,budget
+17.3,6,2.65,HP,Notebook,IPS Panel Full HD 1920x1080,AMD A10-Series 9600P 2.4GHz,2TB HDD,AMD Radeon R7 M440,Windows 10,30316.32,budget
+15.6,4,2.1,Lenovo,Notebook,1366x768,Intel Celeron Dual Core 3855U 1.6GHz,500GB HDD,Intel HD Graphics 510,Windows 10,16943.04,budget
+14.0,4,1.45,Acer,Notebook,1366x768,Intel Celeron Dual Core 3855U 1.6GHz,32GB Flash Storage,Intel HD Graphics 510,Chrome OS,19980.0,budget
+14.0,4,1.7,Lenovo,Notebook,Full HD 1920x1080,Intel Core i5 7200U 2.5GHz,256GB SSD,Intel HD Graphics 620,Windows 10,37242.72,budget
+17.3,8,3.14,HP,Workstation,Full HD 1920x1080,Intel Core i7 7700HQ 2.8GHz,500GB HDD,Nvidia Quadro M1200,Windows 10,101657.7072,premium
+14.0,8,1.42,Lenovo,2 in 1 Convertible,Touchscreen 2560x1440,Intel Core i7 7500U 2.7GHz,256GB SSD,Intel HD Graphics 620,Windows 10,137995.2,premium
+13.3,8,1.5,Toshiba,Notebook,IPS Panel Full HD 1920x1080,Intel Core i5 7200U 2.5GHz,256GB SSD,Intel HD Graphics 620,Windows 10,51841.44,midrange
+11.6,4,1.4,Acer,Netbook,1366x768,Intel Celeron Dual Core N3050 1.6GHz,32GB Flash Storage,Intel HD Graphics,Windows 10,14332.32,budget
+14.0,16,1.38,Lenovo,2 in 1 Convertible,Full HD / Touchscreen 1920x1080,Intel Core i7 7500U 2.7GHz,512GB SSD,Intel HD Graphics 620,Windows 10,93186.72,premium
+12.5,4,1.2,Asus,2 in 1 Convertible,Full HD / Touchscreen 1920x1080,Intel Core M M3-6Y30 0.9GHz,64GB Flash Storage,Intel HD Graphics 515,Chrome OS,35644.32,budget
+13.3,16,1.36,Toshiba,Ultrabook,Full HD / Touchscreen 1920x1080,Intel Core i7 6500U 2.5GHz,512GB SSD,Intel HD Graphics 520,Windows 10,100006.56,premium
+15.6,8,2.56,Dell,Gaming,Full HD 1920x1080,Intel Core i5 7300HQ 2.5GHz,1TB HDD,Nvidia GeForce GTX 1050,Windows 10,43636.32,midrange
+15.6,4,2.2,Lenovo,Notebook,Full HD 1920x1080,AMD A9-Series 9420 2.9GHz,256GB SSD,AMD Radeon 530,Windows 10,21258.72,budget
+15.6,8,2.2,Lenovo,Notebook,1366x768,AMD A12-Series 9720P 3.6GHz,1TB HDD,AMD Radeon R7,Windows 10,22857.12,budget
+15.6,4,2.1,Lenovo,Notebook,Full HD 1920x1080,Intel Core i5 7200U 2.5GHz,1TB HDD +  1TB HDD,Intel HD Graphics 620,Windows 10,33110.856,budget
+15.6,4,1.9,Lenovo,Notebook,1366x768,Intel Core i3 6006U 2GHz,500GB HDD,Intel HD Graphics 520,No OS,23976.0,budget
+15.6,8,2.18,Dell,Notebook,Full HD 1920x1080,Intel Core i5 7200U 2.5GHz,256GB SSD,Intel HD Graphics 620,Windows 10,42357.6,midrange
+13.3,1,1.6,Acer,2 in 1 Convertible,IPS Panel Full HD / Touchscreen 1920x1080,Intel Core i5 8250U 1.6GHz,256GB SSD,Intel UHD Graphics 620,Windows 10,53226.72,midrange
+15.6,16,2.18,Lenovo,Workstation,Full HD 1920x1080,Intel Core i7 6500U 2.5GHz,512GB SSD,Nvidia Quadro M520M,Windows 7,98834.4,premium
+14.0,8,1.8,Lenovo,Notebook,Full HD 1920x1080,Intel Core i5 6300HQ 2.3GHz,256GB SSD,Intel HD Graphics 520,Windows 10,63456.48,midrange
+17.3,6,2.71,HP,Notebook,IPS Panel Full HD 1920x1080,AMD A10-Series 9620P 2.5GHz,2TB HDD,AMD Radeon 530,Windows 10,34898.9328,budget
+15.6,8,2.5,Lenovo,Gaming,IPS Panel Full HD 1920x1080,Intel Core i7 7700HQ 2.8GHz,128GB SSD +  1TB HDD,Nvidia GeForce GTX 1050 Ti,Windows 10,66546.72,midrange
+14.0,8,1.64,Dell,Notebook,Full HD 1920x1080,Intel Core i5 7440HQ 2.8GHz,256GB SSD,Nvidia GeForce 930MX,Linux,58021.92,midrange
+15.6,8,1.98,Dell,Notebook,Full HD 1920x1080,Intel Core i5 7200U 2.5GHz,1TB HDD,Intel HD Graphics 620,Linux,38681.28,budget
+14.0,4,1.5,Asus,Notebook,Full HD 1920x1080,Intel Celeron Dual Core N3350 1.1GHz,32GB Flash Storage,Intel HD Graphics 500,Windows 10,15877.44,budget
+15.6,16,1.93,Dell,Notebook,Full HD 1920x1080,Intel Core i5 7300U 2.6GHz,512GB SSD,Intel HD Graphics 620,Windows 10,76012.4448,premium
+14.0,8,1.87,Lenovo,Notebook,IPS Panel Full HD 1920x1080,Intel Core i5 7200U 2.5GHz,256GB SSD,Nvidia GeForce 920MX,Windows 10,45664.6896,midrange
+15.6,8,1.9,Dell,Notebook,Full HD 1920x1080,Intel Core i5 7300U 2.6GHz,256GB SSD,Intel HD Graphics 620,Windows 10,62817.12,midrange
+15.6,4,2.19,Lenovo,Notebook,1366x768,AMD A6-Series 7310 2GHz,500GB HDD,AMD Radeon R4,Windows 10,15877.44,budget
+14.0,4,1.4,Mediacom,Notebook,IPS Panel Full HD 1920x1200,Intel Atom Z8350 1.92GHz,32GB HDD,Intel HD Graphics 400,Windows 10,14119.2,budget
+17.3,8,2.63,HP,Notebook,Full HD 1920x1080,Intel Core i7 7500U 2.7GHz,256GB SSD,Nvidia GeForce 930MX,Windows 10,63936.0,midrange
+14.0,64,1.17,Lenovo,Ultrabook,IPS Panel Quad HD+ 2560x1440,Intel Core i7 6500U 2.5GHz,512GB SSD,Intel HD Graphics 520,Windows 10,89864.1792,premium
+13.3,8,1.58,HP,2 in 1 Convertible,IPS Panel Touchscreen 1366x768,Intel Core i5 7200U 2.5GHz,256GB SSD,Intel HD Graphics 620,Windows 10,44574.048,midrange
+14.0,8,1.32,Lenovo,Ultrabook,IPS Panel Full HD 1920x1080,Intel Core i5 7200U 2.5GHz,256GB SSD,Intel HD Graphics 620,Windows 10,79866.72,premium
+17.3,32,4.36,Dell,Gaming,4K Ultra HD 3840x2160,Intel Core i7 7700HQ 2.8GHz,1TB SSD +  1TB HDD,Nvidia GeForce GTX 1070,Windows 10,194972.832,premium
+17.3,8,2.7,MSI,Gaming,Full HD 1920x1080,Intel Core i7 7700HQ 2.8GHz,128GB SSD +  1TB HDD,Nvidia GeForce GTX 1050 Ti,Windows 10,71847.0144,premium
+15.6,4,1.9,Lenovo,Notebook,1366x768,Intel Core i5 7200U 2.5GHz,1TB HDD,Intel HD Graphics 620,No OS,26101.872,budget
+13.3,4,1.71,Dell,2 in 1 Convertible,Full HD / Touchscreen 1920x1080,Intel Core i3 7100U 2.4GHz,1TB HDD,Intel HD Graphics 620,Windows 10,34578.72,budget
+15.6,8,2.32,Dell,Notebook,1366x768,Intel Core i5 7200U 2.5GHz,1TB HDD,AMD Radeon R7 M445,Linux,31409.6256,budget
+15.6,4,2.1,HP,Notebook,Full HD 1920x1080,AMD A9-Series 9420 3GHz,1TB HDD,AMD Radeon 520,Windows 10,26053.92,budget
+17.3,16,4.2,Acer,Gaming,IPS Panel Full HD 1920x1080,Intel Core i7 6700HQ 2.6GHz,128GB SSD +  1TB HDD,Nvidia GeForce GTX 1060,Windows 10,103096.8,premium
+15.6,12,2.25,Dell,Notebook,1366x768,Intel Core i5 7200U 2.5GHz,1TB HDD,Intel HD Graphics 620,Windows 10,34578.72,budget
+15.6,6,2.1,HP,Notebook,Full HD 1920x1080,AMD A9-Series A9-9420 3GHz,128GB SSD +  1TB HDD,AMD Radeon 520,Windows 10,34632.0,budget
+15.6,4,2.4,Acer,Notebook,1366x768,Intel Core i5 7200U 2.5GHz,500GB HDD,Intel HD Graphics 620,Windows 10,29783.52,budget
+13.3,8,1.44,Lenovo,Notebook,IPS Panel Full HD 1920x1080,Intel Core i5 7200U 2.5GHz,256GB SSD,Intel HD Graphics 620,Windows 10,51148.8,midrange
+15.6,4,1.85,Lenovo,Notebook,Full HD 1920x1080,Intel Core i7 7500U 2.7GHz,1TB HDD,Intel HD Graphics 620,Windows 10,41505.12,midrange
+15.6,16,2.6,HP,Workstation,Full HD 1920x1080,Intel Core i7 7700HQ 2.8GHz,256GB SSD,Nvidia Quadro M2200,Windows 10,128884.32,premium
+13.3,8,1.55,Dell,2 in 1 Convertible,Full HD / Touchscreen 1920x1080,Intel Core i5 8250U 1.6GHz,1TB HDD,Intel UHD Graphics 620,Windows 10,35111.52,budget
+15.6,16,1.8,MSI,Gaming,Full HD 1920x1080,Intel Core i7 7700HQ 2.8GHz,256GB SSD +  1TB HDD,Nvidia GeForce GTX 1060,Windows 10,111593.8944,premium
+15.6,4,2.4,Acer,Notebook,1366x768,Intel Core i3 6006U 2GHz,500GB HDD,Intel HD Graphics 520,Windows 10,21887.424,budget
+15.6,8,2.0,Dell,Notebook,Full HD 1920x1080,Intel Core i7 7500U 2.7GHz,128GB SSD +  1TB HDD,Nvidia GeForce 940MX,Windows 10,64308.96,midrange
+15.6,8,2.0,Dell,Notebook,1366x768,Intel Core i3 6006U 2GHz,256GB SSD,Intel HD Graphics 520,Windows 10,35431.2,budget
+14.0,8,1.25,Toshiba,Notebook,IPS Panel Full HD / Touchscreen 1920x1080,Intel Core i5 7200U 2.5GHz,256GB SSD,Intel HD Graphics 620,Windows 10,81784.8,premium
+14.0,8,1.7,Lenovo,2 in 1 Convertible,Full HD / Touchscreen 1920x1080,Intel Core i5 7200U 2.5GHz,256GB SSD,Intel HD Graphics 620,Windows 10,53226.72,midrange
+15.6,16,2.5,Lenovo,Workstation,IPS Panel 4K Ultra HD 3840x2160,Intel Core i7 7600U 2.8GHz,1TB SSD,Nvidia Quadro M520M,Windows 10,175770.72,premium
+14.0,2,1.68,Acer,Notebook,1366x768,Intel Celeron Dual Core N3060 1.6GHz,32GB Flash Storage,Intel HD Graphics 400,Chrome OS,17582.4,budget
+13.3,16,0.81,Samsung,Ultrabook,Full HD 1920x1080,Intel Core i7 7500U 2.7GHz,256GB SSD,Intel HD Graphics 620,Windows 10,87858.72,premium
+14.0,8,1.6,Dell,Notebook,1366x768,Intel Core i5 7200U 2.5GHz,256GB SSD,Intel HD Graphics 620,Windows 10,60031.1088,midrange
+17.3,16,3.0,HP,Workstation,IPS Panel Full HD 1920x1080,Intel Xeon E3-1535M v5 2.9GHz,256GB SSD,Nvidia Quadro M2000M,Windows 7,233845.92,premium
+11.6,4,1.4,Lenovo,Netbook,Touchscreen 1366x768,Intel Celeron Dual Core N3060 1.6GHz,128GB SSD,Intel HD Graphics 400,Windows 10,25308.0,budget
+15.6,8,1.84,HP,Notebook,Full HD 1920x1080,Intel Core i5 6300U 2.4GHz,256GB SSD,Intel HD Graphics 520,Windows 10,101232.0,premium
+15.6,4,2.45,Asus,Notebook,1366x768,Intel Core i5 6300HQ 2.3GHz,1TB HDD,Nvidia GeForce GTX 950M,No OS,30849.12,budget
+15.6,4,2.37,Asus,Notebook,1366x768,Intel Core i7 7500U 2.7GHz,256GB SSD,Intel HD Graphics 620,Windows 10,45282.672,midrange
+13.3,8,1.3,Lenovo,2 in 1 Convertible,IPS Panel Quad HD+ / Touchscreen 3200x1800,Intel Core i5 6260U 1.8GHz,256GB SSD,Intel HD Graphics 540,Windows 10,63882.72,midrange
+15.6,8,2.2,HP,Notebook,IPS Panel Full HD 1920x1080,Intel Core i5 7300HQ 2.5GHz,128GB SSD +  1TB HDD,Nvidia GeForce GTX 1050,Windows 10,58554.72,midrange
+15.6,8,2.59,HP,Workstation,Full HD 1920x1080,Intel Core i7 6700HQ 2.6GHz,256GB SSD,Nvidia Quadro M1000M,Windows 7,83170.08,premium
+15.6,16,4.42,Dell,Gaming,IPS Panel 4K Ultra HD 3840x2160,Intel Core i7 7700HQ 2.8GHz,256GB SSD +  1TB HDD,Nvidia GeForce GTX 1070,Windows 10,152859.7872,premium
+15.6,4,2.1,Acer,Notebook,1366x768,Intel Core i5 7200U 2.5GHz,256GB SSD,Intel HD Graphics 620,Windows 10,31914.72,budget
+15.6,8,2.5,Lenovo,Gaming,IPS Panel Full HD 1920x1080,Intel Core i7 7700HQ 2.8GHz,128GB SSD +  1TB HDD,Nvidia GeForce GTX 1050,Windows 10,55837.44,midrange
+12.5,16,1.18,Dell,Ultrabook,Full HD 1920x1080,Intel Core i7 7600U 2.8GHz,256GB SSD,Intel HD Graphics 620,Windows 10,99047.52,premium
+12.3,8,1.1,Google,Ultrabook,Touchscreen 2400x1600,Intel Core i5 7Y57 1.2GHz,256GB SSD,Intel HD Graphics 615,Chrome OS,83063.52,premium
+13.3,8,1.2,Asus,Ultrabook,IPS Panel Quad HD+ 3200x1800,Intel Core i5 7200U 2.5GHz,256GB SSD,Intel HD Graphics 620,Windows 10,60153.12,midrange
+13.3,4,1.65,Dell,Notebook,1366x768,Intel Core i3 6006U 2GHz,500GB HDD,Intel HD Graphics 520,Windows 10,45234.72,midrange
+13.3,4,1.6,Acer,Notebook,1366x768,Intel Core i5 6200U 2.3GHz,128GB SSD,Intel HD Graphics 520,Windows 10,34898.4,budget
+17.3,4,2.8,Asus,Notebook,1366x768,Intel Pentium Quad Core N4200 1.1GHz,1TB HDD,Nvidia GeForce 920MX,Windows 10,25059.7152,budget
+15.6,16,2.72,Dell,Gaming,IPS Panel Touchscreen / 4K Ultra HD 3840x2160,Intel Core i7 6700HQ 2.6GHz,128GB SSD +  1TB HDD,Nvidia GeForce GTX 960M,Windows 10,58554.72,midrange
+13.3,8,1.31,Samsung,Ultrabook,Full HD / Touchscreen 1920x1080,Intel Core i7 7500U 2.7GHz,256GB SSD,Intel HD Graphics 620,Windows 10,85194.72,premium
+15.6,4,2.1,Acer,Notebook,1366x768,Intel Pentium Quad Core N4200 1.1GHz,1TB HDD,Intel HD Graphics 505,Linux,15877.44,budget
+15.6,16,2.3,Dell,Notebook,Full HD 1920x1080,Intel Core i7 7500U 2.7GHz,?,AMD Radeon R7 M445,Windows 10,62938.0656,midrange
+15.0,16,1.71,Samsung,2 in 1 Convertible,Full HD / Touchscreen 1920x1080,Intel Core i7 7500U 2.7GHz,256GB SSD,AMD Radeon 540,Windows 10,95850.72,premium
+14.0,4,1.75,Toshiba,Notebook,IPS Panel 1366x768,Intel Core i5 6200U 2.3GHz,128GB SSD,Intel HD Graphics 520,Windows 10,54345.6,midrange
+15.6,8,2.62,Dell,Gaming,Full HD 1920x1080,Intel Core i7 7700HQ 2.8GHz,1TB HDD,Nvidia GeForce GTX 1050,Windows 10,58554.72,midrange
+15.6,12,2.3,Asus,2 in 1 Convertible,Full HD / Touchscreen 1920x1080,Intel Core i7 7500U 2.7GHz,2TB HDD,Nvidia GeForce 940MX,Windows 10,44701.92,midrange
+15.6,16,2.5,Lenovo,Notebook,4K Ultra HD 3840x2160,Intel Core i7 6820HQ 2.7GHz,512GB SSD,Nvidia Quadro M2000M,Windows 7,126273.6,premium
+14.0,4,1.8,Acer,Notebook,IPS Panel Full HD 1920x1080,Intel Core i3 7100U 2.4GHz,128GB SSD,Intel HD Graphics 620,Windows 10,33886.08,budget
+14.0,16,1.95,Razer,Gaming,Full HD 1920x1080,Intel Core i7 7700HQ 2.8GHz,512GB SSD,Nvidia GeForce GTX 1060,Windows 10,154458.72,premium
+15.6,8,2.0,Asus,Notebook,1920x1080,Intel Pentium Dual Core N4200 1.1GHz,128GB SSD,Intel HD Graphics 505,Windows 10,31003.632,budget
+17.3,32,4.42,Dell,Gaming,IPS Panel Full HD 1920x1080,Intel Core i7 7700HQ 2.8GHz,1TB SSD +  1TB HDD,Nvidia GeForce GTX 1070M,Windows 10,191211.264,premium
+17.3,16,4.3,Asus,Gaming,IPS Panel Full HD 1920x1080,Intel Core i7 6700HQ 2.6GHz,256GB SSD +  1TB HDD,Nvidia GeForce GTX 1070,Windows 10,125208.0,premium
+14.0,16,1.47,Toshiba,Ultrabook,IPS Panel Full HD 1920x1080,Intel Core i7 6600U 2.6GHz,512GB SSD,Nvidia GeForce 930M,Windows 10,93985.92,premium
+15.6,8,2.2,Lenovo,Notebook,1366x768,Intel Celeron Quad Core N3710 1.6GHz,1TB HDD,Intel HD Graphics 405,No OS,17529.12,budget
+14.0,16,1.7,Lenovo,Ultrabook,Full HD 1920x1080,Intel Core i7 7500U 2.7GHz,512GB SSD,Intel HD Graphics 620,Windows 10,122490.72,premium
+14.0,16,1.6,MSI,Gaming,IPS Panel Full HD 1920x1080,Intel Core i7 7700HQ 2.8GHz,256GB SSD +  1TB HDD,Nvidia GeForce GTX 1060,Windows 10,100752.48,premium
+15.6,8,2.2,MSI,Gaming,Full HD 1920x1080,Intel Core i5 7300HQ 2.5GHz,128GB SSD +  1TB HDD,Nvidia GeForce GTX 1050,Windows 10,58021.92,midrange
+15.6,4,2.4,Lenovo,Gaming,IPS Panel Full HD 1920x1080,Intel Core i7 7700HQ 2.8GHz,1TB HDD,Nvidia GeForce GTX 1050,Windows 10,53226.72,midrange
+17.3,16,4.2,Acer,Gaming,IPS Panel Full HD 1920x1080,Intel Core i7 7700HQ 2.8GHz,256GB SSD +  1TB HDD,Nvidia GeForce GTX 1060,Windows 10,122490.72,premium
+15.6,8,2.62,Dell,Gaming,Full HD 1920x1080,Intel Core i5 7300HQ 2.5GHz,256GB SSD,Nvidia GeForce GTX 1050,Windows 10,52480.8,midrange
+15.6,8,2.24,Asus,Gaming,Full HD 1920x1080,Intel Core i7 7700HQ 2.8GHz,128GB SSD +  1TB HDD,Nvidia GeForce GTX1060,Windows 10,71341.92,premium
+14.0,4,1.22,Vero,Notebook,1920x1080,Intel Celeron Dual Core N3350 1.1GHz,32GB Flash Storage,Intel HD Graphics 500,Windows 10,10810.512,budget
+13.3,8,1.37,Lenovo,2 in 1 Convertible,IPS Panel Full HD / Touchscreen 1920x1080,Intel Core i7 7500U 2.7GHz,512GB SSD,Intel HD Graphics 620,Windows 10,104961.6,premium
+15.6,8,2.08,Lenovo,2 in 1 Convertible,Full HD / Touchscreen 1920x1080,Intel Core i5 7200U 2.5GHz,256GB SSD,AMD Radeon R7 M460,Windows 10,51095.52,midrange
+12.0,8,0.92,Apple,Ultrabook,IPS Panel Retina Display 2304x1440,Intel Core M 1.2GHz,512GB Flash Storage,Intel HD Graphics 5300,Mac OS X,62071.2,midrange
+14.0,8,1.42,Lenovo,2 in 1 Convertible,IPS Panel Touchscreen 2560x1440,Intel Core i5 7200U 2.5GHz,256GB SSD,Intel HD Graphics 620,Windows 10,124142.4,premium
+14.0,4,1.63,Asus,Notebook,1366x768,Intel Celeron Dual Core N3350 1.1GHz,32GB Flash Storage,Intel HD Graphics 500,Windows 10,15930.72,budget
+15.6,8,1.95,Dell,Notebook,1366x768,Intel Core i5 7200U 2.5GHz,128GB SSD,Intel HD Graphics 620,Windows 10,43156.8,midrange
+13.9,8,1.38,Lenovo,2 in 1 Convertible,IPS Panel Full HD / Touchscreen 1920x1080,Intel Core i7 7500U 2.7GHz,256GB SSD,Intel HD Graphics 620,Windows 10,71874.72,premium
+15.6,8,2.0,Dell,Notebook,Full HD 1920x1080,Intel Core i3 6006U 2GHz,256GB SSD,AMD Radeon R5 M420X,Windows 10,39373.92,midrange
+15.6,8,3.14,HP,Workstation,Full HD 1920x1080,Intel Core i7 7700HQ 2.8GHz,256GB SSD,Nvidia Quadro M2200,Windows 10,110017.872,premium
+15.6,8,2.37,Asus,Notebook,Full HD 1920x1080,Intel Core i5 7200U 2.5GHz,256GB SSD,Intel HD Graphics 620,Windows 10,58554.72,midrange
+13.3,8,1.29,Dell,Ultrabook,Full HD 1920x1080,Intel Core i5 7200U 2.5GHz,256GB SSD,Intel HD Graphics 620,Windows 10,79866.72,premium
+15.6,8,2.06,Dell,Notebook,4K Ultra HD / Touchscreen 3840x2160,Intel Core i5 7300HQ 2.5GHz,256GB SSD,Nvidia GeForce GTX 1050,Windows 10,93186.72,premium
+11.6,4,1.63,Dell,Netbook,1366x768,Intel Pentium Quad Core N4200 1.1GHz,128GB SSD,Intel HD Graphics 505,Windows 10,39640.32,midrange
+12.5,8,1.26,HP,Netbook,1366x768,Intel Core i5 7300U 2.6GHz,256GB SSD,Intel HD Graphics 620,Windows 10,74005.92,premium
+15.6,4,2.1,Toshiba,Notebook,1366x768,Intel Core i5 6200U 2.3GHz,500GB HDD,Intel HD Graphics 520,Windows 10,41558.4,midrange
+15.6,8,2.04,HP,Notebook,1366x768,AMD A12-Series 9700P 2.5GHz,2TB HDD,AMD Radeon R7 Graphics,Windows 10,33513.12,budget
+15.6,16,2.62,Dell,Gaming,4K Ultra HD 3840x2160,Intel Core i7 7700HQ 2.8GHz,512GB SSD,Nvidia GeForce GTX 1050 Ti,Windows 10,89457.12,premium
+15.6,4,2.4,Lenovo,Notebook,Full HD 1920x1080,Intel Core i5 7200U 2.5GHz,1TB HDD,Nvidia GeForce 920M,Windows 10,32447.52,budget
+17.3,12,3.74,HP,Gaming,IPS Panel Full HD 1920x1080,Intel Core i7 7700HQ 2.8GHz,1TB HDD,AMD Radeon RX 580,Windows 10,93186.72,premium
+17.3,16,2.9,MSI,Gaming,Full HD 1920x1080,Intel Core i7 7700HQ 2.8GHz,512GB SSD +  1TB HDD,Nvidia GeForce GTX 1070,Windows 10,128671.2,premium
+13.3,8,0.81,Samsung,Ultrabook,Full HD 1920x1080,Intel Core i5 7200U 2.5GHz,256GB SSD,Intel HD Graphics 620,Windows 10,79866.72,premium
+15.6,8,1.98,Dell,Notebook,Full HD 1920x1080,Intel Core i7 7500U 2.7GHz,1TB HDD,Nvidia GeForce GT 940MX,Windows 10,51202.08,midrange
+15.6,8,2.18,Dell,Notebook,Full HD 1920x1080,Intel Core i5 7200U 2.5GHz,256GB SSD,AMD Radeon R5 M420,Windows 10,42081.0768,midrange
+14.0,8,1.32,Lenovo,Ultrabook,Full HD 1920x1080,Intel Core i7 7500U 2.7GHz,256GB SSD,Intel HD Graphics 620,Windows 10,99047.52,premium
+12.5,16,1.29,Razer,Ultrabook,IPS Panel 4K Ultra HD / Touchscreen 3840x2160,Intel Core i7 7500U 2.5GHz,512GB SSD,Intel HD Graphics 620,Windows 10,95850.72,premium
+11.6,4,1.23,HP,Netbook,1366x768,Intel Celeron Dual Core N3060 1.6GHz,16GB Flash Storage,Intel HD Graphics 400,Chrome OS,20512.8,budget
+17.3,16,4.36,Dell,Gaming,IPS Panel Full HD 1920x1080,Intel Core i7 7700HQ 2.8GHz,128GB SSD +  1TB HDD,Nvidia GeForce GTX 1060,Windows 10,133467.4656,premium
+14.0,4,1.76,Dell,Notebook,1366x768,Intel Core i5 6200U 2.3GHz,500GB HDD,Intel HD Graphics 520,Windows 10,40226.4,midrange
+15.6,4,2.1,Lenovo,Notebook,1366x768,Intel Core i3 6006U 2GHz,500GB HDD,Intel HD Graphics 520,Windows 10,26101.872,budget
+14.0,4,1.25,Toshiba,Ultrabook,1366x768,Intel Core i5 7200U 2.5GHz,128GB SSD,Intel HD Graphics 620,Windows 10,58075.2,midrange
+14.0,8,1.13,Lenovo,Ultrabook,IPS Panel Full HD 1920x1080,Intel Core i7 7500U 2.7GHz,512GB SSD,Intel HD Graphics 620,Windows 10,133146.72,premium
+15.6,8,2.4,MSI,Gaming,Full HD 1920x1080,Intel Core i5 7300HQ 2.5GHz,256GB SSD,Nvidia GeForce GTX 1050,Windows 10,63882.72,midrange
+14.0,8,1.13,Lenovo,Ultrabook,IPS Panel Full HD 1920x1080,Intel Core i5 7200U 2.5GHz,256GB Flash Storage,Intel HD Graphics 620,Windows 10,99900.0,premium
+14.0,4,1.75,Toshiba,Notebook,1366x768,Intel Pentium Dual Core 4405U 2.1GHz,128GB SSD,Intel HD Graphics 510,Windows 10,26586.72,budget
+13.3,8,1.1,Asus,2 in 1 Convertible,Touchscreen / Full HD 1920x1080,Intel Core i5 7200U 2.5GHz,256GB SSD,Intel HD Graphics 620,Windows 10,72354.24,premium
+14.0,4,1.76,Dell,Notebook,1366x768,Intel Core i3 6006U 2GHz,500GB HDD,Intel HD Graphics 520,Windows 10,31168.8,budget
+11.6,4,1.35,Acer,Netbook,IPS Panel 1366x768,Intel Celeron Dual Core N3060 1.6GHz,32GB Flash Storage,Intel HD Graphics 400,Chrome OS,18914.4,budget
+14.0,8,1.5,Acer,Notebook,IPS Panel Full HD 1920x1080,Intel Core i3 7100U 2.4GHz,128GB SSD,Intel HD Graphics 620,Windows 10,32980.32,budget
+17.3,32,3.49,Razer,Gaming,4K Ultra HD / Touchscreen 3840x2160,Intel Core i7 7820HK 2.9GHz,512GB SSD,Nvidia GeForce GTX 1080,Windows 10,292986.72,premium
+14.0,16,1.1,Lenovo,Ultrabook,IPS Panel Quad HD+ 2560x1440,Intel Core i7 6600U 2.6GHz,512GB SSD,Intel HD Graphics 520,Windows 10,111834.72,premium
+15.6,4,2.1,Asus,Notebook,Full HD 1920x1080,Intel Core i5 7200U 2.5GHz,1TB HDD,Nvidia GeForce 920,Linux,27652.32,budget
+14.0,8,1.7,Lenovo,Notebook,Full HD 1920x1080,Intel Core i5 6200U 2.3GHz,256GB SSD,Intel HD Graphics 520,Windows 10,63190.08,midrange
+14.0,8,1.32,Lenovo,Notebook,IPS Panel Full HD 1920x1080,Intel Core i5 7300U 2.6GHz,256GB SSD,Intel HD Graphics 620,Windows 10,87912.0,premium
+15.6,16,3.21,Dell,Gaming,Full HD 1920x1080,Intel Core i7 7700HQ 2.8GHz,256GB SSD +  1TB HDD,Nvidia GeForce GTX 1070,Windows 10,147832.2864,premium
+17.3,16,2.9,Asus,Gaming,Full HD 1920x1080,Intel Core i7 7700HQ 2.8GHz,256GB SSD +  1TB HDD,Nvidia GeForce GTX 1070,Windows 10,128884.32,premium
+15.6,4,2.0,Toshiba,Notebook,1366x768,Intel Core i3 7100U 2.4GHz,500GB HDD,Intel HD Graphics 620,Windows 10,35644.32,budget
+14.0,4,1.5,Lenovo,Notebook,1366x768,Intel Celeron Quad Core N3160 1.6GHz,16GB Flash Storage,Intel HD Graphics 400,Chrome OS,17316.0,budget
+15.6,8,2.3,Asus,Notebook,Full HD 1920x1080,Intel Core i5 7200U 2.5GHz,128GB HDD,Intel HD Graphics 620,Windows 10,31435.2,budget
+17.3,16,2.73,Asus,Gaming,Full HD 1920x1080,Intel Core i7 6700HQ 2.6GHz,512GB SSD +  1TB HDD,Nvidia GeForce GTX 1060,Windows 10,95850.72,premium
+17.3,32,4.42,Dell,Gaming,IPS Panel Full HD 1920x1080,Intel Core i7 7700HQ 2.8GHz,512GB SSD +  1TB HDD,Nvidia GeForce GTX 1070,Windows 10,163723.5792,premium
+17.3,8,2.63,HP,Notebook,1600x900,Intel Core i5 7200U 2.5GHz,1TB HDD,Nvidia GeForce 930MX,Windows 10,48484.8,midrange
+15.6,8,2.18,Dell,Notebook,1366x768,Intel Core i5 7200U 2.5GHz,128GB SSD,Intel HD Graphics 620,Windows 10,38041.3872,budget
+14.0,8,1.54,HP,Ultrabook,Full HD 1920x1080,Intel Core i7 6500U 2.5GHz,512GB SSD,Intel HD Graphics 520,Windows 7,99633.6,premium
+15.6,4,2.18,Dell,Notebook,Full HD 1920x1080,Intel Core i7 7500U 2.7GHz,256GB SSD,AMD Radeon R5 M420,Windows 10,39373.92,midrange
+11.6,4,1.4,HP,2 in 1 Convertible,Touchscreen 1366x768,Intel Celeron Dual Core N3350 1.1GHz,32GB Flash Storage,Intel HD Graphics 500,Chrome OS,32767.2,budget
+13.3,8,1.45,Asus,Ultrabook,IPS Panel Full HD 1920x1080,Intel Core i5 6200U 2.3GHz,512GB SSD,Nvidia GeForce 940M,Windows 10,54665.28,midrange
+13.3,8,1.28,HP,2 in 1 Convertible,Full HD / Touchscreen 1920x1080,Intel Core i5 7200U 2.5GHz,256GB SSD,Intel HD Graphics 620,Windows 10,121318.56,premium
+14.0,8,1.54,HP,Ultrabook,Full HD 1920x1080,Intel Core i7 6500U 2.5GHz,512GB SSD,Intel HD Graphics 520,Windows 10,78215.04,premium
+15.6,4,1.86,HP,Notebook,1366x768,Intel Celeron Dual Core N3060 1.6GHz,128GB SSD,Intel HD Graphics 400,No OS,15930.72,budget
+15.6,16,2.1,Asus,Gaming,Full HD 1920x1080,Intel Core i7 7700HQ 2.8GHz,128GB SSD +  1TB HDD,Nvidia GeForce GTX 1060,Windows 10,101178.72,premium
+17.3,8,2.83,Dell,Notebook,Full HD 1920x1080,Intel Core i7 7500U 2.7GHz,1TB HDD,AMD Radeon R7 M445,Linux,46087.2,midrange
+14.0,8,1.96,Lenovo,Ultrabook,IPS Panel Full HD 1920x1080,Intel Core i7 7700HQ 2.8GHz,256GB SSD,Nvidia GeForce GT 940MX,Windows 10,101391.84,premium
+15.6,8,2.3,Asus,Notebook,IPS Panel Full HD 1920x1080,Intel Core i7 7500U 2.7GHz,256GB SSD,Nvidia GeForce GTX 930MX,Windows 10,41931.36,midrange
+15.6,8,1.9,Dell,Notebook,Full HD 1920x1080,Intel Core i5 7200U 2.5GHz,128GB SSD,Intel HD Graphics 620,Windows 10,50349.6,midrange
+15.6,4,2.0,Asus,Notebook,1366x768,Intel Pentium Quad Core N4200 1.1GHz,1TB HDD,Intel HD Graphics 505,Windows 10,23922.72,budget
+13.3,8,1.28,HP,2 in 1 Convertible,Full HD / Touchscreen 1920x1080,Intel Core i7 7600U 2.8GHz,256GB SSD,Intel HD Graphics 620,Windows 10,136343.52,premium
+13.3,8,1.62,Dell,Notebook,Full HD / Touchscreen 1920x1080,Intel Core i5 6200U 2.3GHz,1TB HDD,Intel HD Graphics 520,Windows 10,34578.72,budget
+15.6,4,2.2,Lenovo,Notebook,Full HD 1920x1080,Intel Core i3 6006U 2.0GHz,1TB HDD,Intel HD Graphics 520,No OS,24988.32,budget
+15.6,8,2.3,Lenovo,Notebook,IPS Panel Full HD 1920x1080,Intel Core i5 7200U 2.5GHz,1TB HDD,Intel HD Graphics 620,Windows 10,45323.1648,midrange
+15.6,8,1.84,HP,Notebook,Full HD 1920x1080,Intel Core i5 7300U 2.6GHz,256GB SSD,AMD Radeon R7 M465,Windows 10,71874.72,premium
+13.3,4,1.05,Toshiba,Notebook,Full HD 1920x1080,Intel Core i5 7200U 2.5GHz,128GB SSD,Intel HD Graphics 620,Windows 10,68464.8,premium
+15.6,8,2.5,Lenovo,Gaming,IPS Panel Full HD 1920x1080,Intel Core i5 7300HQ 2.5GHz,1TB HDD,Nvidia GeForce GTX 1050,No OS,54185.76,midrange
+13.3,16,1.29,Dell,Ultrabook,Quad HD+ / Touchscreen 3200x1800,Intel Core i7 7660U 2.5GHz,512GB SSD,Intel Iris Plus Graphics 640,Windows 10,119347.2,premium
+15.6,4,2.07,HP,Notebook,Full HD 1920x1080,Intel Core i5 6200U 2.3GHz,500GB HDD,Intel HD Graphics 520,Windows 10,48484.8,midrange
+13.3,8,1.2,Toshiba,Ultrabook,1366x768,Intel Core i5 6200U 2.3GHz,256GB SSD,Intel HD Graphics 520,Windows 10,58341.6,midrange
+13.3,8,1.37,Lenovo,2 in 1 Convertible,IPS Panel Full HD / Touchscreen 1920x1080,Intel Core i7 7500U 2.7GHz,256GB SSD,Intel HD Graphics 620,Windows 10,103896.0,premium
+14.0,8,1.56,Acer,Notebook,IPS Panel Full HD 1920x1080,Intel Core i5 7200U 2.5GHz,256GB SSD,Intel HD Graphics 620,Windows 10,48058.56,midrange
+15.6,8,2.23,Dell,Workstation,Full HD 1920x1080,Intel Core i7 7700HQ 2.8GHz,1TB HDD,Nvidia Quadro M620,Windows 10,94731.84,premium
+15.6,4,2.38,Lenovo,Notebook,1366x768,Intel Core i5 7200U 2.5GHz,500GB HDD,Intel HD Graphics 620,Windows 10,56210.4,midrange
+15.6,4,2.2,Lenovo,Notebook,Full HD 1920x1080,Intel Core i3 6006U 2GHz,1TB HDD,AMD Radeon R5 M430,No OS,25521.12,budget
+15.6,8,2.0,Toshiba,Notebook,IPS Panel Full HD 1920x1080,Intel Core i7 7500U 2.7GHz,256GB SSD,Intel HD Graphics 620,Windows 10,73952.64,premium
+13.3,4,1.44,Lenovo,Notebook,IPS Panel Full HD 1920x1080,Intel Core i3 7100U 2.4GHz,180GB SSD,Intel HD Graphics 620,Windows 10,39160.8,budget
+15.0,16,1.23,Samsung,Ultrabook,Full HD 1920x1080,Intel Core i7 7500U 2.7GHz,256GB SSD,Nvidia GeForce 940MX,Windows 10,98514.72,premium
+12.5,8,1.6,Dell,Ultrabook,Full HD 1920x1080,Intel Core i7 7600U 2.8GHz,256GB SSD,Intel HD Graphics 620,Windows 10,90043.2,premium
+15.6,4,2.0,Asus,Notebook,1366x768,Intel Pentium Quad Core N4200 1.1GHz,1TB HDD,Intel HD Graphics 505,Linux,21258.1872,budget
+13.3,8,1.28,Xiaomi,Ultrabook,IPS Panel Full HD 1920x1080,Intel Core i5 6200U 2.3GHz,256GB SSD,Nvidia GeForce 940MX,Windows 10,49816.8,midrange
+15.6,4,2.18,Dell,Notebook,Full HD 1920x1080,Intel Core i5 7200U 2.5GHz,128GB SSD +  1TB HDD,Nvidia GeForce 940MX,Windows 10,48618.0,midrange
+15.6,4,2.04,HP,Notebook,Full HD 1920x1080,Intel Core i5 7200U 2.5GHz,256GB SSD,Intel HD Graphics 620,Windows 10,44701.92,midrange
+13.3,4,1.28,HP,2 in 1 Convertible,Full HD / Touchscreen 1920x1080,Intel Core i5 7200U 2.5GHz,256GB SSD,Intel HD Graphics 620,Windows 10,90576.0,premium
+15.6,4,2.3,HP,2 in 1 Convertible,Touchscreen 1366x768,Intel Core i5 7200U 2.5GHz,500GB HDD,Intel HD Graphics 620,Windows 10,36486.144,budget
+14.1,4,1.65,Asus,Notebook,1366x768,Intel Celeron Dual Core N3350 1.1GHz,32GB Flash Storage,Intel HD Graphics 500,Windows 10,18541.44,budget
+15.6,8,2.2,Lenovo,Notebook,IPS Panel Full HD 1920x1080,Intel Core i7 6500U 2.5GHz,1TB HDD,Nvidia GeForce 940MX,Windows 10,35644.32,budget
+15.6,4,2.2,Dell,Notebook,1366x768,Intel Pentium Quad Core N3710 1.6GHz,500GB HDD,Intel HD Graphics,Windows 10,19660.32,budget
+13.3,4,1.28,HP,2 in 1 Convertible,Full HD / Touchscreen 1920x1080,Intel Core i5 7200U 2.5GHz,256GB SSD,Intel HD Graphics 620,Windows 10,95850.72,premium
+15.6,4,2.18,Dell,Notebook,1366x768,Intel Core i3 6006U 2.0GHz,1TB HDD,AMD Radeon R5 M420X,Linux,24279.696,budget
+17.3,12,2.2,Asus,Gaming,Full HD 1920x1080,Intel Core i5 7300HQ 2.5GHz,128GB SSD +  1TB HDD,Nvidia GeForce GTX 1050,Windows 10,72988.272,premium
+11.6,4,1.25,Acer,Netbook,IPS Panel 1366x768,Intel Celeron Dual Core N3060 1.6GHz,32GB Flash Storage,Intel HD Graphics 400,Chrome OS,15824.16,budget
+17.3,4,2.8,Lenovo,Notebook,1600x900,AMD A4-Series 7210 2.2GHz,500GB HDD,AMD Radeon R3,Windows 10,20193.12,budget
+14.0,4,1.95,HP,Notebook,Full HD 1920x1080,Intel Core i5 7200U 2.5GHz,128GB SSD,Intel HD Graphics 620,Windows 10,67399.2,midrange
+13.3,16,1.42,HP,2 in 1 Convertible,Quad HD+ / Touchscreen 3200x1800,Intel Core i7 7500U 2.7GHz,256GB SSD,Intel HD Graphics 620,Windows 10,74538.72,premium
+15.0,8,1.17,Samsung,Ultrabook,Full HD 1920x1080,Intel Core i7 7500U 2.7GHz,256GB SSD,Intel HD Graphics 620,Windows 10,90522.72,premium
+14.0,8,1.32,Lenovo,Ultrabook,IPS Panel Full HD 1920x1080,Intel Core i5 7200U 2.5GHz,256GB SSD,Intel HD Graphics 620,Windows 10,95850.72,premium
+17.3,16,2.43,MSI,Gaming,IPS Panel 4K Ultra HD 3840x2160,Intel Core i7 6700HQ 2.6GHz,512GB SSD +  2TB HDD,Nvidia GeForce GTX 1060,Windows 10,141138.72,premium
+13.3,8,1.05,Toshiba,Notebook,Full HD 1920x1080,Intel Core i5 7200U 2.5GHz,256GB SSD,Intel HD Graphics 620,Windows 10,78588.0,premium
+15.6,8,2.62,Dell,Gaming,Full HD 1920x1080,Intel Core i7 7700HQ 2.8GHz,1TB HDD,Nvidia GeForce GTX 1050Ti,Linux,49497.12,midrange
+15.6,8,2.04,HP,Notebook,Full HD 1920x1080,Intel Core i7 7500U 2.7GHz,1TB HDD,Nvidia GeForce 930MX,Windows 10,47952.0,midrange
+15.6,4,2.18,Dell,Notebook,1366x768,Intel Core i3 6006U 2.0GHz,1TB HDD,AMD Radeon R5 M420X,Windows 10,32713.92,budget
+15.6,8,1.9,Dell,Notebook,Full HD 1920x1080,Intel Core i5 7300U 2.6GHz,500GB HDD,Intel HD Graphics 620,Windows 10,49816.8,midrange
+13.3,8,1.24,Dell,2 in 1 Convertible,Quad HD+ / Touchscreen 3200x1800,Intel Core i7 7Y75 1.3GHz,512GB SSD,Intel HD Graphics 615,Windows 10,107257.968,premium
+17.3,32,3.58,Asus,Gaming,IPS Panel Full HD 1920x1080,Intel Core i7 6820HK 2.7GHz,256GB SSD +  256GB SSD,Nvidia GeForce GTX 980M,Windows 10,68145.12,midrange
+13.3,16,1.22,Dell,2 in 1 Convertible,Full HD / Touchscreen 1920x1080,Intel Core i7 7Y75 1.3GHz,256GB SSD,Intel HD Graphics 615,Windows 10,87858.72,premium
+14.0,8,1.13,Lenovo,Ultrabook,IPS Panel Full HD 1920x1080,Intel Core i7 7500U 2.7GHz,256GB Flash Storage,Intel HD Graphics 620,Windows 10,109170.72,premium
+15.6,8,1.95,Lenovo,Notebook,IPS Panel Full HD 1920x1080,Intel Core i5 7200U 2.5GHz,512GB SSD,Intel HD Graphics 620,Windows 10,104588.1072,premium
+15.6,16,1.08,LG,Ultrabook,IPS Panel Full HD / Touchscreen 1920x1080,Intel Core i7 7500U 2.7GHz,512GB SSD,Intel HD Graphics 620,Windows 10,111834.72,premium
+12.5,8,1.26,HP,Netbook,Full HD 1920x1080,Intel Core i7 7500U 2.7GHz,512GB SSD,Intel HD Graphics 620,Windows 10,79014.24,premium
+15.6,4,2.2,Acer,Notebook,IPS Panel Full HD 1920x1080,Intel Celeron Dual Core 3205U 1.5GHz,16GB Flash Storage,Intel HD Graphics,Chrome OS,19127.52,budget
+15.6,8,2.6,Lenovo,Notebook,IPS Panel Full HD 1920x1080,Intel Core i5 6300HQ 2.3GHz,128GB SSD +  1TB HDD,Nvidia GeForce GTX 960M,Windows 10,42037.92,midrange
+14.0,8,0.98,LG,Ultrabook,IPS Panel Full HD / Touchscreen 1920x1080,Intel Core i7 7500U 2.7GHz,512GB SSD,Intel HD Graphics 620,Windows 10,101178.72,premium
+14.0,8,1.6,Dell,Notebook,Full HD 1920x1080,Intel Core i5 7440HQ 2.8GHz,256GB SSD,Intel HD Graphics 620,Windows 10,64202.4,midrange
+12.5,8,1.09,HP,Ultrabook,4K Ultra HD / Touchscreen 3840x2160,Intel Core M 6Y75 1.2GHz,240GB SSD,Intel HD Graphics 515,Windows 10,165168.0,premium
+15.6,6,2.2,Lenovo,Notebook,Full HD 1920x1080,Intel Core i7 7500U 2.7GHz,256GB SSD,Nvidia GeForce 940MX,Windows 10,42037.92,midrange
+15.6,8,2.04,HP,Notebook,Full HD 1920x1080,Intel Core i7 7500U 2.7GHz,256GB SSD,Nvidia GeForce 930MX,Windows 10,54291.7872,midrange
+15.6,4,2.4,Acer,Notebook,Full HD 1920x1080,Intel Core i3 7100U 2.4GHz,1TB HDD,Intel HD Graphics 620,Windows 10,26586.72,budget
+13.3,4,1.44,Lenovo,Notebook,Full HD 1920x1080,Intel Core i5 7200U 2.5GHz,128GB SSD,Intel HD Graphics 620,Windows 10,46939.68,midrange
+13.3,8,1.49,HP,Notebook,Full HD 1920x1080,Intel Core i5 7200U 2.5GHz,256GB SSD,Intel HD Graphics 620,Windows 10,51148.8,midrange
+17.3,16,2.7,MSI,Gaming,Full HD 1920x1080,Intel Core i7 7700HQ 2.8GHz,256GB SSD +  1TB HDD,Nvidia GeForce GTX 1050 Ti,Windows 10,85194.72,premium
+15.6,16,2.6,Dell,Gaming,Full HD 1920x1080,Intel Core i7 7700HQ 2.8GHz,128GB SSD +  1TB HDD,Nvidia GeForce GTX 1050 Ti,Windows 10,71874.72,premium
+15.6,8,2.2,MSI,Gaming,Full HD 1920x1080,Intel Core i5 7300HQ 2.5GHz,128GB SSD +  1TB HDD,Nvidia GeForce GTX 1050,Windows 10,59668.8048,midrange
+15.6,4,2.18,Dell,Notebook,1366x768,Intel Core i5 7200U 2.5GHz,1TB HDD,AMD Radeon R5 M420,Windows 10,36496.2672,budget
+15.6,8,1.84,HP,Ultrabook,Full HD 1920x1080,Intel Core i7 6500U 2.5GHz,256GB SSD,AMD Radeon R7 M365X,Windows 10,69103.6272,premium
+13.3,8,1.37,Lenovo,2 in 1 Convertible,IPS Panel Full HD / Touchscreen 1920x1080,Intel Core i5 7200U 2.5GHz,512GB SSD,Intel HD Graphics 620,Windows 10,97236.0,premium
+15.6,4,1.95,Dell,Notebook,1366x768,Intel Core i5 6200U 2.3GHz,500GB HDD,Intel HD Graphics 520,Windows 10,38889.072,budget
+12.5,8,1.36,Lenovo,Ultrabook,IPS Panel Full HD 1920x1080,Intel Core i7 7500U 2.7GHz,256GB SSD,Intel HD Graphics 620,Windows 10,87912.0,premium
+15.6,8,2.31,HP,Notebook,Full HD 1920x1080,Intel Core i5 6200U 2.3GHz,256GB SSD,Intel HD Graphics 520,Windows 10,62071.2,midrange
+15.6,4,2.18,Dell,Notebook,1366x768,Intel Core i5 7200U 2.5GHz,1TB HDD,Intel HD Graphics 620,Windows 10,37725.4368,budget
+14.0,4,1.95,HP,Notebook,1366x768,Intel Core i5 6200U 2.3GHz,500GB HDD,Intel HD Graphics 520,Windows 10,61218.72,midrange
+15.6,4,2.2,Lenovo,Notebook,1366x768,Intel Pentium Quad Core N4200 1.1GHz,1TB HDD,Intel HD Graphics 505,Windows 10,16463.52,budget
+12.5,4,1.26,HP,Ultrabook,Full HD 1920x1080,Intel Core i5 6200U 2.3GHz,500GB HDD,Intel HD Graphics 520,Windows 10,84129.12,premium
+15.6,4,1.86,HP,Notebook,1366x768,Intel Celeron Dual Core N3060 1.6GHz,1TB HDD,Intel HD Graphics 400,No OS,15392.592,budget
+13.3,16,1.3,Lenovo,2 in 1 Convertible,IPS Panel Quad HD+ / Touchscreen 3200x1800,Intel Core i7 6560U 2.2GHz,1TB SSD,Intel Iris Graphics 540,Windows 10,95850.72,premium
+14.0,4,1.47,Toshiba,Notebook,IPS Panel Full HD 1920x1080,Intel Core i5 6200U 2.3GHz,128GB SSD,Intel HD Graphics 520,Windows 10,58874.4,midrange
+12.5,8,1.26,HP,Netbook,Full HD 1920x1080,Intel Core i5 6200U 2.3GHz,256GB SSD,Intel HD Graphics 520,Windows 10,88924.32,premium
+15.6,4,2.18,Dell,Notebook,1366x768,Intel Core i3 6006U 2.0GHz,1TB HDD,Intel HD Graphics 520,Windows 10,29762.208,budget
+15.6,8,2.2,MSI,Gaming,Full HD 1920x1080,Intel Core i7 7700HQ 2.8GHz,128GB SSD +  1TB HDD,Nvidia GeForce GTX 1050,Windows 10,63882.72,midrange
+17.3,16,4.36,Dell,Gaming,2560x1440,Intel Core i7 6820HK 2.7GHz,512GB SSD +  1TB HDD,Nvidia GeForce GTX 1080,Windows 10,146946.24,premium
+17.3,8,2.75,HP,Gaming,IPS Panel Full HD 1920x1080,Intel Core i5 6300HQ 2.3GHz,128GB SSD +  1TB HDD,Nvidia GeForce GTX 965M,Windows 10,74538.72,premium
+17.3,4,2.8,Asus,Notebook,1600x900,Intel Pentium Quad Core N3710 1.6GHz,1TB HDD,Nvidia GeForce 920MX,Windows 10,28238.4,budget
+15.6,4,2.23,Acer,Notebook,1366x768,Intel Core i5 7200U 2.5GHz,500GB HDD,Intel HD Graphics 620,Windows 10,32980.32,budget
+15.6,8,2.2,Toshiba,Notebook,1366x768,Intel Core i5 6200U 2.3GHz,256GB SSD,Intel HD Graphics 520,Windows 10,59620.32,midrange
+11.3,8,1.1,Lenovo,2 in 1 Convertible,IPS Panel Full HD / Touchscreen 1920x1080,Intel Core M m7-6Y75 1.2GHz,256GB SSD,Intel HD Graphics 515,Windows 10,69210.72,premium
+15.6,16,2.5,Lenovo,Gaming,IPS Panel Full HD 1920x1080,AMD FX 8800P 2.1GHz,512GB SSD +  1TB HDD,AMD Radeon R9 M385,Windows 10,53226.72,midrange
+12.5,8,1.36,Dell,Ultrabook,Full HD / Touchscreen 1920x1080,Intel Core i5 7200U 2.5GHz,256GB SSD,Intel HD Graphics,Windows 10,78438.816,premium
+15.6,8,2.2,Lenovo,Notebook,Full HD 1920x1080,Intel Core i7 7500U 2.7GHz,1TB HDD,Nvidia GeForce 920MX,No OS,36496.8,budget
+17.3,4,2.36,Dell,Notebook,1600x900,Intel Core i3 6006U 2.0GHz,1TB HDD,AMD Radeon R7 M445,Windows 10,35111.52,budget
+14.0,4,1.68,Acer,Notebook,1366x768,Intel Celeron Dual Core N3060 1.6GHz,32GB Flash Storage,Intel HD Graphics 400,Chrome OS,18594.72,budget
+15.6,8,2.0,HP,Workstation,IPS Panel Full HD 1920x1080,Intel Core i7 6820HQ 2.7GHz,8GB SSD,Nvidia Quadro M1000M,Windows 10,119826.72,premium
+14.0,8,1.36,Dell,Ultrabook,Full HD 1920x1080,Intel Core i7 7600U 2.8GHz,256GB SSD,Intel HD Graphics 620,Windows 10,94572.0,premium
+13.3,8,1.2,Toshiba,Notebook,Full HD 1920x1080,Intel Core i5 6200U 2.3GHz,256GB SSD,Intel HD Graphics 520,Windows 7,77788.8,premium
+12.5,8,1.2,Asus,2 in 1 Convertible,Full HD 1920x1080,Intel Core M M7-6Y75 1.2GHz,64GB Flash Storage,Intel HD Graphics 515,Chrome OS,61751.52,midrange
+14.0,8,1.7,Lenovo,Ultrabook,IPS Panel Full HD 1920x1080,Intel Core i7 6600U 2.6GHz,256GB SSD,Intel HD Graphics 520,Windows 10,79333.3872,premium
+17.3,16,4.36,Dell,Gaming,IPS Panel 4K Ultra HD 3840x2160,Intel Core i7 7700HQ 2.8GHz,512GB SSD +  1TB HDD,Nvidia GeForce GTX 1070,Windows 10,168045.12,premium
+13.3,8,1.24,Dell,2 in 1 Convertible,Full HD / Touchscreen 1920x1080,Intel Core i5 7Y54 1.2GHz,256GB SSD,Intel HD Graphics 615,Windows 10,101178.72,premium
+11.6,4,1.45,HP,2 in 1 Convertible,Touchscreen 1366x768,Intel Pentium Quad Core N4200 1.1GHz,256GB SSD,Intel HD Graphics 505,Windows 10,41292.0,midrange
+13.3,8,1.3,Dell,Ultrabook,Quad HD+ 3200x1800,Intel Core i7 6500U 2.5GHz,256GB SSD,Intel HD Graphics 520,Windows 10,67559.04,midrange
+11.6,4,1.25,Acer,2 in 1 Convertible,IPS Panel Touchscreen 1366x768,Intel Celeron Dual Core N3060 1.6GHz,32GB Flash Storage,Intel HD Graphics 400,Chrome OS,20725.92,budget
+13.3,8,1.2,Toshiba,Notebook,Full HD 1920x1080,Intel Core i5 6300U 2.4GHz,256GB SSD,Intel HD Graphics 520,Windows 10,81784.8,premium
+12.5,8,1.36,Lenovo,Ultrabook,IPS Panel Full HD 1920x1080,Intel Core i5 7300U 2.6GHz,256GB SSD,Intel HD Graphics 620,Windows 10,93772.8,premium
+15.6,12,2.4,Acer,Notebook,Full HD 1920x1080,Intel Core i5 7200U 2.5GHz,128GB SSD +  1TB HDD,Nvidia GeForce GTX 950M,Windows 10,53759.52,midrange
+12.5,8,1.1,Toshiba,Ultrabook,Full HD / Touchscreen 1920x1080,Intel Core i7 7500U 2.7GHz,512GB SSD,Intel HD Graphics 620,Windows 10,95371.2,premium
+15.6,8,2.04,HP,Notebook,1366x768,Intel Core i5 7200U 2.50GHz,1TB HDD,Nvidia GeForce 930MX,Windows 10,45101.52,midrange
+15.6,4,2.25,Dell,Notebook,1366x768,Intel Core i3 6006U 2.0GHz,1TB HDD,AMD Radeon R5 M430,Linux,24808.2336,budget
+15.6,4,1.9,Dell,Notebook,1366x768,Intel Core i5 7200U 2.5GHz,500GB HDD,Intel HD Graphics 620,Windows 10,43956.0,midrange
+15.6,4,2.04,HP,Notebook,Full HD 1920x1080,Intel Core i3 7100U 2.4GHz,500GB HDD,Intel HD Graphics 620,Windows 10,36496.8,budget
+17.3,32,4.42,Dell,Gaming,IPS Panel Full HD 1920x1080,Intel Core i7 7700HQ 2.8GHz,256GB SSD +  1TB HDD,Nvidia GeForce GTX 1070,Windows 10,167778.72,premium
+15.6,6,2.4,Lenovo,Notebook,Full HD 1920x1080,Intel Core i5 7200U 2.5GHz,256GB SSD,Nvidia GeForce 920MX,Windows 10,37029.6,budget
+13.3,16,1.22,Dell,2 in 1 Convertible,Quad HD+ / Touchscreen 3200x1800,Intel Core i7 7Y75 1.3GHz,512GB SSD,Intel HD Graphics 615,Windows 10,101178.72,premium
+14.0,8,1.5,Dell,Ultrabook,Touchscreen 2560x1440,Intel Core i7 6600U 2.6GHz,256GB SSD,Intel HD Graphics 520,Windows 10,104587.5744,premium
+17.3,32,4.42,Dell,Gaming,Full HD 1920x1080,Intel Core i7 6700HQ 2.6GHz,256GB SSD +  1TB HDD,Nvidia GeForce GTX 1070,Windows 10,149184.0,premium
+14.0,8,1.95,Toshiba,Notebook,Full HD 1920x1080,Intel Core i5 6200U 2.3GHz,256GB SSD,Intel HD Graphics 520,Windows 10,62870.4,midrange
+17.3,16,2.73,Asus,Gaming,Full HD 1920x1080,Intel Core i7 7700HQ 2.8GHz,256GB SSD +  1TB HDD,Nvidia GeForce GTX 1060,Windows 10,109218.672,premium
+15.6,8,2.04,HP,Notebook,IPS Panel Full HD 1920x1080,Intel Core i5 7200U 2.70GHz,128GB SSD +  1TB HDD,Nvidia GeForce 930MX,Windows 10,52161.12,midrange
+14.0,4,1.7,Lenovo,Notebook,1366x768,Intel Core i5 6200U 2.3GHz,508GB Hybrid,Intel HD Graphics 520,Windows 7,53386.56,midrange
+15.6,16,2.3,Asus,2 in 1 Convertible,4K Ultra HD / Touchscreen 3840x2160,Intel Core i7 7500U 2.7GHz,512GB SSD +  2TB HDD,Nvidia GeForce GTX 950M,Windows 10,95850.72,premium
+17.3,16,2.99,Asus,Gaming,Full HD 1920x1080,Intel Core i7 7700HQ 2.8GHz,256GB SSD +  1TB HDD,Nvidia GeForce GTX 1050 Ti,Windows 10,93186.72,premium
+15.6,12,2.19,Dell,2 in 1 Convertible,IPS Panel Full HD / Touchscreen 1920x1080,Intel Core i7 7500U 2.7GHz,512GB SSD,Intel HD Graphics 620,Windows 10,69210.72,premium
+13.3,4,1.2,Toshiba,Notebook,Full HD 1920x1080,Intel Core i5 6200U 2.3GHz,128GB SSD,Intel HD Graphics 520,Windows 7,63669.6,midrange
+15.6,6,2.2,Lenovo,Notebook,Full HD 1920x1080,AMD A12-Series 9720P 3.6GHz,256GB SSD,AMD Radeon 530,Windows 10,29250.72,budget
+15.6,4,2.3,Fujitsu,Notebook,1366x768,Intel Core i5 6200U 2.3GHz,256GB SSD,Intel HD Graphics 520,Windows 10,34578.72,budget
+14.0,4,1.75,Toshiba,Notebook,1366x768,Intel Core i5 6200U 2.3GHz,500GB HDD,Intel HD Graphics 520,Windows 10,48751.2,midrange
+15.6,4,2.25,Dell,Notebook,1366x768,Intel Core i5 7200U 2.5GHz,500GB HDD,AMD Radeon R5 M430,Windows 10,31914.72,budget
+15.6,8,2.04,HP,Notebook,Full HD 1920x1080,Intel Core i5 7200U 2.5GHz,1TB HDD,Intel HD Graphics 620,Windows 10,42943.68,midrange
+15.6,8,2.5,Lenovo,Gaming,IPS Panel Full HD 1920x1080,Intel Core i7 7700HQ 2.8GHz,128GB SSD +  1TB HDD,Nvidia GeForce GTX 1060,Windows 10,63349.92,midrange
+15.6,8,2.36,Dell,Notebook,1366x768,Intel Core i7 7500U 2.7GHz,1TB HDD,AMD Radeon R7 M445,Windows 10,39906.72,midrange
+14.0,8,1.6,Dell,Notebook,Full HD 1920x1080,Intel Core i5 7200U 2.5GHz,128GB SSD,Intel HD Graphics 620,Windows 10,59620.32,midrange
+12.5,8,0.97,HP,Netbook,Full HD 1920x1080,Intel Core M 6Y75 1.2GHz,512GB SSD,Intel HD Graphics 515,Windows 10,101658.24,premium
+15.6,4,2.1,HP,Notebook,Full HD 1920x1080,Intel Core i3 6006U 2GHz,128GB SSD +  1TB HDD,AMD Radeon 520,Windows 10,26586.72,budget
+15.6,4,1.9,Lenovo,Notebook,1366x768,Intel Celeron Dual Core N3350 1.1GHz,128GB SSD,Intel HD Graphics 500,No OS,14418.6336,budget
+15.6,8,2.3,Lenovo,Notebook,Full HD 1920x1080,Intel Core i5 6200U 2.3GHz,256GB SSD,Intel HD Graphics 520,Windows 10,71874.72,premium
+13.3,8,1.4,Asus,Notebook,Quad HD+ 3200x1800,Intel Core i5 7200U 2.5GHz,256GB SSD,Intel HD Graphics 620,Windows 10,61272.0,midrange
+13.3,8,1.11,HP,Ultrabook,IPS Panel Full HD / Touchscreen 1920x1080,Intel Core i7 7500U 2.7GHz,256GB SSD,Intel HD Graphics 620,Windows 10,71874.72,premium
+15.6,4,2.4,Acer,Notebook,1366x768,Intel Pentium Quad Core N4200 1.1GHz,500GB HDD,Intel HD Graphics 505,Windows 10,20246.4,budget
+15.6,16,2.5,Asus,Gaming,Full HD 1920x1080,Intel Core i7 7700HQ 2.8GHz,256GB SSD +  1TB HDD,Nvidia GeForce GTX 1050 Ti,Windows 10,95850.72,premium
+14.0,8,1.48,HP,Ultrabook,Full HD 1920x1080,Intel Core i7 7500U 2.7GHz,512GB SSD,Intel HD Graphics 620,Windows 10,111301.92,premium
+15.6,8,2.7,Acer,Gaming,IPS Panel Full HD 1920x1080,Intel Core i7 7700HQ 2.8GHz,128GB SSD +  1TB HDD,Nvidia GeForce GTX 1050,Windows 10,67132.8,midrange
+13.3,8,1.34,HP,Notebook,IPS Panel Full HD 1920x1080,Intel Core i5 7200U 2.5GHz,256GB SSD,Intel HD Graphics 620,Windows 10,63349.92,midrange
+15.6,4,2.18,Dell,Notebook,1366x768,Intel Core i3 7100U 2.4GHz,128GB SSD,Intel HD Graphics 620,Windows 10,29144.16,budget
+14.0,4,1.64,HP,Notebook,1366x768,Intel Core i5 7200U 2.5GHz,500GB HDD,Intel HD Graphics 620,Windows 10,41505.12,midrange
+13.3,4,1.2,Toshiba,Notebook,Full HD 1920x1080,Intel Core i5 6200U 2.3GHz,128GB SSD,Intel HD Graphics 520,Windows 10,63669.6,midrange
+14.0,4,1.48,HP,Notebook,1366x768,Intel Core i5 6300U 2.4GHz,256GB SSD,Intel HD Graphics 520,Windows 10,58607.4672,midrange
+14.0,4,1.95,HP,Notebook,Full HD 1920x1080,Intel Core i5 7200U 2.5GHz,256GB SSD,Intel HD Graphics 620,Windows 10,64202.4,midrange
+14.0,8,1.43,HP,Ultrabook,Full HD 1920x1080,Intel Core i7 6600U 2.6GHz,256GB SSD,Intel HD Graphics 520,Windows 7,77202.72,premium
+14.0,8,1.64,HP,Notebook,Full HD 1920x1080,Intel Core i5 7200U 2.5GHz,256GB SSD,Nvidia GeForce 930MX,Windows 10,55904.5728,midrange
+14.0,4,1.64,HP,Notebook,1366x768,Intel Core i3 7100U 2.4GHz,500GB HDD,Intel HD Graphics 620,Windows 10,36443.52,budget
+15.6,8,2.65,Dell,Gaming,Full HD 1920x1080,Intel Core i5 7300HQ 2.5GHz,1.0TB Hybrid,Nvidia GeForce GTX 1050,Windows 10,50562.72,midrange
+12.5,4,1.26,HP,Ultrabook,Full HD 1920x1080,Intel Core i5 7200U 2.5GHz,500GB HDD,Intel HD Graphics 620,Windows 10,81997.92,premium
+14.0,4,1.48,HP,Notebook,Full HD 1920x1080,Intel Core i5 7200U 2.5GHz,256GB SSD,Intel HD Graphics 620,Windows 10,84715.2,premium
+14.0,8,1.54,HP,Ultrabook,Full HD 1920x1080,Intel Core i7 6500U 2.5GHz,256GB SSD,Intel HD Graphics 520,Windows 10,100550.5488,premium
+13.3,4,1.49,HP,Notebook,1366x768,Intel Core i3 7100U 2.4GHz,500GB HDD,Intel HD Graphics 620,Windows 10,42624.0,midrange
+13.3,8,1.5,Toshiba,Notebook,1366x768,Intel Core i5 6200U 2.3GHz,256GB SSD,Intel HD Graphics 520,Windows 10,64468.8,midrange
+15.6,4,2.04,HP,Notebook,1366x768,Intel Core i3 7100U 2.4GHz,256GB SSD,Intel HD Graphics 620,Windows 10,41025.0672,midrange
+17.3,16,2.4,Lenovo,Notebook,IPS Panel 4K Ultra HD 3840x2160,Intel Core i7 6820HQ 2.7GHz,512GB SSD,Nvidia Quadro 3000M,Windows 7,158135.04,premium
+14.0,8,1.47,Toshiba,Notebook,IPS Panel Full HD 1920x1080,Intel Core i5 6200U 2.3GHz,256GB SSD,Intel HD Graphics 520,Windows 10,79387.2,premium
+14.0,8,1.43,HP,Notebook,Full HD 1920x1080,Intel Core i7 6500U 2.5GHz,256GB SSD,Intel HD Graphics 520,Windows 10,118761.12,premium
+15.6,4,2.08,Dell,2 in 1 Convertible,IPS Panel Full HD / Touchscreen 1920x1080,Intel Core i3 6100U 2.3GHz,1TB HDD,Intel HD Graphics 520,Windows 10,42410.3472,midrange
+13.3,8,1.2,Toshiba,Ultrabook,Full HD 1920x1080,Intel Core i5 6200U 2.3GHz,256GB SSD,Intel HD Graphics 520,Windows 10,84715.2,premium
+13.3,8,1.11,HP,Notebook,IPS Panel Full HD 1920x1080,Intel Core i5 7200U 2.5GHz,256GB SSD,Intel HD Graphics 620,Windows 10,61218.72,midrange
+14.0,8,1.64,HP,Notebook,Full HD 1920x1080,Intel Core i7 7500U 2.7GHz,256GB SSD,Nvidia GeForce 930MX,Windows 10,63159.7104,midrange
+15.6,8,2.09,Dell,Notebook,Full HD 1920x1080,Intel Core i5 6300U 2.4GHz,500GB HDD,Intel HD Graphics 520,Windows 10,55754.3232,midrange
+12.5,4,1.26,HP,Ultrabook,1366x768,Intel Core i5 7200U 2.5GHz,256GB SSD,Intel HD Graphics 620,Windows 10,83063.52,premium
+14.0,4,2.31,HP,Notebook,1366x768,Intel Core i5 7200U 2.5GHz,500GB HDD,Intel HD Graphics 620,Windows 10,63349.92,midrange
+14.0,4,1.95,HP,Notebook,1366x768,Intel Core i5 7200U 2.5GHz,500GB HDD,Intel HD Graphics 620,Windows 10,56476.8,midrange
+13.3,8,1.29,Dell,Ultrabook,Quad HD+ / Touchscreen 3200x1800,Intel Core i5 7200U 2.5GHz,256GB SSD,Intel HD Graphics 620,Windows 10,86526.72,premium
+17.3,8,2.63,HP,Notebook,Full HD 1920x1080,Intel Core i5 7200U 2.5GHz,256GB SSD,Nvidia GeForce 930MX,Windows 10,57542.4,midrange
+14.0,4,1.64,HP,Notebook,1366x768,Intel Core i5 7200U 2.5GHz,256GB SSD,Intel HD Graphics 620,Windows 10,51841.44,midrange
+15.6,6,2.1,Acer,Notebook,1366x768,AMD A9-Series 9420 3GHz,1TB HDD,AMD Radeon R5,Windows 10,21791.52,budget
+17.3,8,2.7,MSI,Gaming,Full HD 1920x1080,Intel Core i7 7700HQ 2.8GHz,128GB SSD +  1TB HDD,Nvidia GeForce GTX 1050,Windows 10,63499.104,midrange
+14.0,8,1.95,HP,Notebook,Full HD 1920x1080,Intel Core i5 6200U 2.3GHz,256GB SSD,Intel HD Graphics 520,Windows 7,63669.6,midrange
+15.6,8,1.84,HP,Notebook,Full HD 1920x1080,Intel Core i7 6500U 2.5GHz,256GB SSD,Intel HD Graphics 520,Windows 10,65480.5872,midrange
+12.5,8,1.26,HP,Ultrabook,Full HD 1920x1080,Intel Core i7 6500U 2.5GHz,256GB SSD,Intel HD Graphics 520,Windows 10,71874.72,premium
+15.6,4,2.04,HP,Notebook,1366x768,Intel Core i5 7200U 2.5GHz,500GB HDD,Intel HD Graphics 620,Windows 10,39533.76,midrange
+14.0,8,1.47,Toshiba,Ultrabook,IPS Panel Full HD 1920x1080,Intel Core i7 6600U 2.6GHz,256GB SSD,Intel HD Graphics 520,Windows 10,91908.0,premium
+15.6,8,2.09,Dell,Notebook,Full HD 1920x1080,Intel Core i5 6300U 2.4GHz,256GB SSD,Intel HD Graphics 520,Windows 7,56633.976,midrange
+14.0,8,1.64,HP,Notebook,Full HD 1920x1080,Intel Core i5 7200U 2.5GHz,256GB SSD,Intel HD Graphics 620,Windows 10,53839.9728,midrange
+15.6,4,1.8,Lenovo,2 in 1 Convertible,IPS Panel Full HD / Touchscreen 1920x1080,Intel Core i7 6500U 2.5GHz,256GB SSD,Intel HD Graphics 520,Windows 10,45128.16,midrange
+14.0,2,1.45,Vero,Notebook,1366x768,Intel Atom X5-Z8350 1.44GHz,32GB Flash Storage,Intel HD Graphics 400,Windows 10,11231.424,budget
+15.6,16,2.4,Toshiba,Notebook,IPS Panel Full HD 1920x1080,Intel Core i7 6500U 2.5GHz,256GB SSD,Nvidia GeForce 930M,Windows 10,75924.0,premium
+15.6,8,2.3,Lenovo,Notebook,Full HD 1920x1080,Intel Core i5 6200U 2.3GHz,256GB SSD,Intel HD Graphics 520,Windows 10,55922.688,midrange
+14.0,4,1.54,HP,Notebook,Full HD 1920x1080,Intel Core i5 6200U 2.3GHz,500GB HDD,Intel HD Graphics 520,Windows 10,53280.0,midrange
+15.6,8,1.84,HP,Notebook,Full HD 1920x1080,Intel Core i5 6300U 2.4GHz,256GB SSD +  500GB HDD,Intel HD Graphics 520,Windows 10,112065.9552,premium
+14.0,8,1.43,HP,Notebook,Full HD 1920x1080,Intel Core i5 6200U 2.3GHz,256GB SSD,Intel HD Graphics 520,Windows 7,78268.32,premium
+17.3,16,3.78,MSI,Gaming,IPS Panel Full HD 1920x1080,Intel Core i7 6820HK 2.7GHz,256GB SSD +  1TB HDD,Nvidia GeForce GTX 980M,Windows 10,82351.6992,premium
+17.3,16,4.6,Lenovo,Gaming,IPS Panel Full HD 1920x1080,Intel Core i7 6700HQ 2.6GHz,128GB SSD +  1TB HDD,Nvidia GeForce GTX 980M,Windows 10,122010.6672,premium
+11.6,4,1.2,Asus,Netbook,1366x768,Intel Celeron Dual Core N3060 1.6GHz,16GB Flash Storage,Intel HD Graphics 400,Chrome OS,15339.312,budget
+14.0,16,1.1,Lenovo,Notebook,IPS Panel 2560x1440,Intel Core i7 6600U 2.6GHz,256GB SSD,Intel HD Graphics 520,Windows 7,139593.6,premium
+15.6,8,1.91,HP,Notebook,IPS Panel Full HD 1920x1080,Intel Core i7 7500U 2.7GHz,1TB HDD,Nvidia GeForce 940MX,Windows 10,52161.12,midrange
+15.6,8,2.3,Dell,2 in 1 Convertible,IPS Panel Full HD / Touchscreen 1920x1080,Intel Core i5 7200U 2.7GHz,256GB SSD,Intel HD Graphics 620,Windows 10,58288.32,midrange
+15.6,4,2.04,HP,Notebook,1366x768,Intel Core i5 7200U 2.5GHz,256GB SSD,Intel HD Graphics 620,Windows 10,52161.12,midrange
+13.3,16,1.2,Dell,Ultrabook,Quad HD+ / Touchscreen 3200x1800,Intel Core i7 7500U 2.7GHz,1TB SSD,Intel HD Graphics 620,Windows 10,120093.12,premium
+15.6,4,2.31,HP,Notebook,1366x768,Intel Core i3 6100U 2.3GHz,500GB HDD,Intel HD Graphics 520,Windows 10,37570.392,budget
+15.6,4,1.96,HP,Notebook,1366x768,Intel Core i5 7200U 2.5GHz,500GB HDD,Intel HD Graphics 620,No OS,26586.72,budget
+15.6,8,2.4,Acer,Notebook,1366x768,AMD A8-Series 7410 2.2GHz,1TB HDD,AMD Radeon R5,Windows 10,23922.72,budget
+13.3,12,1.6,Dell,2 in 1 Convertible,IPS Panel Full HD / Touchscreen 1920x1080,Intel Core i7 7500U 2.7GHz,256GB SSD,Intel HD Graphics 620,Windows 10,69210.72,premium
+15.6,16,2.94,MSI,Gaming,Full HD 1920x1080,Intel Core i7 6700HQ 2.6GHz,256GB SSD +  1TB HDD,Nvidia GeForce GTX 1060,Windows 10,96916.32,premium
+17.3,16,4.0,Asus,Gaming,IPS Panel Full HD 1920x1080,Intel Core i7 6700HQ 2.6GHz,1TB HDD,Nvidia GeForce GTX 965M,No OS,53173.44,midrange
+15.6,4,2.25,Dell,Notebook,Full HD 1920x1080,Intel Core i5 7200U 2.5GHz,1TB HDD,Intel HD Graphics,Windows 10,29783.52,budget
+15.6,16,2.32,Dell,Notebook,Full HD 1920x1080,Intel Core i7 7500U 2.7GHz,2TB HDD,AMD Radeon R7 M445,Windows 10,52746.6672,midrange
+15.6,16,1.8,MSI,Gaming,Full HD 1920x1080,Intel Core i7 6700HQ 2.6GHz,256GB SSD +  1TB HDD,Nvidia GeForce GTX 1060,Windows 10,102777.12,premium
+13.3,8,1.29,Dell,Ultrabook,Full HD 1920x1080,Intel Core i7 7500U 2.7GHz,256GB SSD,Intel HD Graphics 620,Windows 10,77682.24,premium
+17.3,64,3.58,Asus,Gaming,IPS Panel Full HD 1920x1080,Intel Core i7 6820HK 2.7GHz,1TB SSD,Nvidia GeForce GTX 980,Windows 10,211788.0,premium
+13.3,8,1.62,Dell,2 in 1 Convertible,Full HD / Touchscreen 1920x1080,Intel Core i7 6500U 2.5GHz,256GB SSD,Intel HD Graphics 520,Windows 10,42517.9728,midrange
+15.6,16,3.21,Dell,Gaming,4K Ultra HD 3840x2160,Intel Core i7 6700HQ 2.6GHz,256GB SSD +  1TB HDD,Nvidia GeForce GTX 970M,Windows 10,70809.12,premium
+12.0,8,0.92,Apple,Ultrabook,IPS Panel Retina Display 2304x1440,Intel Core M 1.1GHz,256GB Flash Storage,Intel HD Graphics 515,Mac OS X,69264.0,premium
+15.6,4,2.06,Dell,Notebook,1366x768,Intel Core i3 6100U 2.3GHz,500GB HDD,Intel HD Graphics 520,Windows 10,25679.8944,budget
+15.6,4,2.31,HP,Notebook,1366x768,Intel Core i5 6200U 2.3GHz,500GB HDD,Intel HD Graphics 520,Windows 10,63882.72,midrange
+12.5,8,1.26,HP,Ultrabook,Full HD 1920x1080,Intel Core i5 6200U 2.3GHz,256GB SSD,Intel HD Graphics 520,Windows 7,63882.72,midrange
+13.3,8,1.49,HP,Notebook,Full HD 1920x1080,Intel Core i7 7500U 2.7GHz,256GB SSD,Intel HD Graphics 620,Windows 10,58075.2,midrange
+12.5,8,1.3,Lenovo,Ultrabook,IPS Panel Full HD / Touchscreen 1920x1080,Intel Core i7 6500U 2.5GHz,256GB SSD,Intel HD Graphics 520,Windows 10,91294.7472,premium
+17.3,8,3.0,Lenovo,Notebook,1600x900,Intel Core i5 6200U 2.3GHz,1.0TB HDD,AMD Radeon R5 M330,Windows 10,35111.52,budget
+15.6,4,2.3,Lenovo,Notebook,IPS Panel Full HD 1920x1080,Intel Core i5 6300HQ 2.3GHz,1TB HDD,Nvidia GeForce GTX 950M,Windows 10,52054.56,midrange
+17.3,16,3.78,MSI,Gaming,Full HD 1920x1080,Intel Core i7 7700HQ 2.8GHz,256GB SSD +  1TB HDD,Nvidia GeForce GTX 1070,Windows 10,133146.72,premium
+15.6,4,2.1,Lenovo,Notebook,1366x768,Intel Core i5 6200U 2.3GHz,500GB HDD,Intel HD Graphics 520,Windows 10,28771.2,budget
+15.6,4,2.31,HP,Notebook,Full HD 1920x1080,Intel Core i5 6200U 2.3GHz,500GB HDD,Intel HD Graphics 520,Windows 7,50083.2,midrange
+12.5,8,0.99,Lenovo,Ultrabook,IPS Panel Touchscreen 2560x1440,Intel Core M 6Y75 1.2GHz,512GB SSD,Intel HD Graphics 515,Windows 10,74538.72,premium
+17.3,32,4.6,Lenovo,Gaming,IPS Panel Full HD 1920x1080,Intel Core i7 6820HK 2.7GHz,512GB SSD +  1.0TB Hybrid,Nvidia GeForce GTX 980M,Windows 10,172627.2,premium
+10.1,4,0.69,Lenovo,2 in 1 Convertible,IPS Panel Touchscreen 1920x1200,Intel Atom x5-Z8550 1.44GHz,64GB Flash Storage,Intel HD Graphics 400,Windows 10,34433.2656,budget
+13.3,16,1.3,HP,Ultrabook,IPS Panel 4K Ultra HD 3840x2160,Intel Core i7 7500U 2.7GHz,512GB SSD,Intel HD Graphics 620,Windows 10,109170.72,premium
+15.6,8,2.18,Dell,Notebook,Full HD 1920x1080,Intel Core i5 7200U 2.5GHz,256GB SSD,Intel HD Graphics 620,Windows 10,39960.0,midrange
+14.0,4,1.54,HP,Notebook,Full HD 1920x1080,Intel Core i5 6200U 2.3GHz,500GB HDD,Intel HD Graphics 520,Windows 7,54931.1472,midrange
+15.6,8,1.9,HP,Workstation,Full HD 1920x1080,Intel Core i7 6500U 2.5GHz,256GB SSD,AMD FirePro W4190M,Windows 7,79653.6,premium
+14.0,8,1.7,Lenovo,Notebook,Full HD 1920x1080,Intel Core i5 6200U 2.3GHz,180GB SSD,Intel HD Graphics 520,Windows 7,63882.72,midrange
+13.3,4,1.29,HP,Notebook,Quad HD+ 3200x1800,Intel Pentium Dual Core 4405Y 1.5GHz,32GB Flash Storage,Intel HD Graphics 515,Chrome OS,32767.2,budget
+15.6,4,2.4,Acer,Notebook,1366x768,AMD A8-Series 7410 2.2GHz,500GB HDD,AMD Radeon R5,Windows 10,20619.36,budget
+15.6,4,2.2,Dell,Notebook,1366x768,Intel Pentium Quad Core N3700 1.6GHz,500GB HDD,Intel HD Graphics,Linux,20965.1472,budget
+15.6,4,1.86,HP,Notebook,1366x768,Intel Core i3 6006U 2GHz,1TB HDD,Intel HD Graphics 520,No OS,18434.3472,budget
+17.3,8,2.7,Asus,Gaming,IPS Panel Full HD 1920x1080,Intel Core i7 7700HQ 2.8GHz,256GB SSD +  1TB HDD,Nvidia GeForce GTX 1060,Windows 10,85194.72,premium
+13.3,4,1.4,Dell,Ultrabook,IPS Panel Full HD 1920x1080,Intel Core i5 8250U 1.6GHz,256GB SSD,AMD Radeon 530,Windows 10,43601.688,midrange
+12.5,4,2.4,HP,Netbook,1366x768,Intel Core i5 6200U 2.3GHz,128GB SSD,Intel HD Graphics 520,Windows 7,85194.72,premium
+15.6,8,2.4,Acer,Notebook,Full HD 1920x1080,Intel Core i5 7200U 2.5GHz,256GB SSD +  1TB HDD,Nvidia GeForce GTX 950M,Windows 10,42570.72,midrange
+15.6,8,2.36,Dell,Notebook,Full HD 1920x1080,Intel Core i5 7200U 2.5GHz,1TB HDD,AMD Radeon R7 M445,Windows 10,34035.264,budget
+17.3,8,2.6,MSI,Gaming,Full HD 1920x1080,Intel Core i7 6700HQ 2.6GHz,256GB SSD,Nvidia GeForce GTX 965M,Windows 10,85194.72,premium
+15.6,4,1.96,HP,Notebook,1366x768,Intel Pentium Quad Core N3710 1.6GHz,1TB HDD,Intel HD Graphics 405,Windows 10,26640.0,budget
+17.3,16,4.3,Asus,Gaming,IPS Panel Full HD 1920x1080,Intel Core i7 6700HQ 2.6GHz,128GB SSD +  1TB HDD,Nvidia GeForce GTX 980M,Windows 10,122490.72,premium
+12.5,4,1.5,Dell,Ultrabook,1366x768,Intel Core i3 6100U 2.3GHz,500GB HDD,Intel HD Graphics 520,Windows 7,60480.792,midrange
+12.5,4,1.5,Dell,Ultrabook,1366x768,Intel Core i3 6100U 2.3GHz,128GB SSD,Intel HD Graphics 520,Windows 7,62176.1616,midrange
+15.6,4,2.2,Acer,Notebook,1366x768,Intel Celeron Dual Core 3205U 1.5GHz,16GB SSD,Intel HD Graphics,Chrome OS,11135.52,budget
+17.3,8,3.0,HP,Workstation,IPS Panel Full HD 1920x1080,Intel Core i7 6700HQ 2.6GHz,1TB HDD,AMD FirePro W6150M,Windows 7,154458.72,premium
+15.6,16,2.4,Lenovo,Gaming,Full HD 1920x1080,Intel Core i7 7700HQ 2.8GHz,512GB SSD,Nvidia GeForce GTX 1050 Ti,Windows 10,63882.72,midrange
+12.5,8,1.5,Dell,Ultrabook,1366x768,Intel Core i5 6200U 2.3GHz,256GB SSD,Intel HD Graphics 520,Windows 7,75289.968,premium
+17.3,8,2.9,MSI,Gaming,Full HD 1920x1080,Intel Core i7 6700HQ 2.6GHz,128GB SSD +  1TB HDD,Nvidia GeForce GTX 960M,Windows 10,80516.2032,premium
+15.6,4,2.1,Lenovo,2 in 1 Convertible,IPS Panel Full HD / Touchscreen 1920x1080,Intel Core i5 6200U 2.3GHz,256GB SSD,Intel HD Graphics 520,Windows 10,46193.76,midrange
+15.6,4,2.1,HP,Notebook,Full HD 1920x1080,AMD A6-Series 9220 2.5GHz,1TB HDD,AMD Radeon R4,Windows 10,21205.44,budget
+15.6,16,2.59,Asus,Gaming,IPS Panel Full HD 1920x1080,Intel Core i7 6700HQ 2.6GHz,128GB SSD +  1TB HDD,Nvidia GeForce GTX 960M,Windows 10,71341.92,premium
+13.3,8,1.16,HP,Notebook,Quad HD+ / Touchscreen 3200x1800,Intel Core M 6Y54 1.1GHz,256GB SSD,Intel HD Graphics 515,Windows 10,90522.72,premium
+15.6,4,2.24,Dell,Notebook,1366x768,Intel Core i5 6200U 2.3GHz,500GB HDD,AMD Radeon R5 M315,Windows 7,40980.312,midrange
+15.6,4,2.1,Lenovo,Notebook,1366x768,Intel Core i3 6006U 2.0GHz,128GB SSD,Intel HD Graphics 520,Windows 10,22857.12,budget
+13.3,8,1.16,HP,Ultrabook,Full HD 1920x1080,Intel Core i7 6500U 2.5GHz,512GB SSD,Intel HD Graphics 520,Windows 10,104908.32,premium
+10.1,4,0.69,Lenovo,2 in 1 Convertible,IPS Panel Touchscreen 1920x1200,Intel Atom x5-Z8550 1.44GHz,64GB Flash Storage,Intel HD Graphics 400,Android,29250.72,budget
+13.3,8,1.23,Dell,Ultrabook,Full HD 1920x1080,Intel Core i7 7560U 2.4GHz,256GB SSD,Intel Iris Plus Graphics 640,Windows 10,73473.12,premium
+17.3,16,4.6,Lenovo,Gaming,IPS Panel Full HD 1920x1080,Intel Core i7 6820HK 2.7GHz,256GB SSD +  1.0TB Hybrid,Nvidia GeForce GTX 980M,Windows 10,146519.4672,premium
+12.5,8,1.25,Razer,Ultrabook,Touchscreen / 4K Ultra HD 3840x2160,Intel Core i7 6500U 2.5GHz,256GB SSD,Intel HD Graphics 520,Windows 10,54825.12,midrange
+13.3,16,1.05,Toshiba,Ultrabook,Full HD 1920x1080,Intel Core i7 7500U 2.7GHz,512GB SSD,Intel HD Graphics 620,Windows 10,118601.28,premium
+17.3,8,3.52,Asus,Gaming,Full HD 1920x1080,Intel Core i7 6700HQ 2.6GHz,128GB SSD +  1TB HDD,Nvidia GeForce GTX 960M,Windows 10,69929.4672,premium
+13.3,4,1.35,Vero,Notebook,Full HD 1920x1080,Intel Atom X5-Z8350 1.44GHz,32GB Flash Storage,Intel HD Graphics 400,Windows 10,10442.88,budget
+13.3,8,1.16,HP,Notebook,Full HD 1920x1080,Intel Core i5 6200U 2.3GHz,256GB SSD,Intel HD Graphics 520,Windows 10,90043.2,premium
+14.0,8,1.43,HP,Notebook,Full HD 1920x1080,Intel Core i5 6200U 2.3GHz,256GB SSD,Intel HD Graphics 520,Windows 7,80612.64,premium
+15.6,4,2.09,Dell,Notebook,1366x768,Intel Core i5 6200U 2.3GHz,500GB HDD,Intel HD Graphics 520,Linux,27899.0064,budget
+15.6,4,2.0,Asus,Notebook,1366x768,Intel Core i3 7100U 2.4GHz,1TB HDD,Intel HD Graphics 620,Windows 10,23176.8,budget
+14.0,8,1.8,Lenovo,2 in 1 Convertible,IPS Panel Full HD / Touchscreen 1920x1080,Intel Core i7 6500U 2.5GHz,256GB SSD,Intel HD Graphics 520,Windows 10,88924.32,premium
+10.1,4,0.69,Lenovo,2 in 1 Convertible,IPS Panel Touchscreen 1920x1200,Intel Atom x5-Z8550 1.44GHz,64GB Flash Storage,Intel HD Graphics 400,Windows 10,25521.12,budget
+12.5,8,1.26,HP,Ultrabook,1366x768,Intel Core i5 6300U 2.4GHz,256GB SSD,Intel HD Graphics 520,Windows 7,100965.6,premium
+15.6,8,2.4,Lenovo,Gaming,IPS Panel Full HD 1920x1080,Intel Core i5 7300HQ 2.5GHz,128GB SSD +  1TB HDD,Nvidia GeForce GTX 1060,No OS,52693.92,midrange
+17.3,8,3.35,HP,Gaming,IPS Panel Full HD 1920x1080,Intel Core i5 6300HQ 2.3GHz,128GB SSD +  1TB HDD,Nvidia GeForce GTX 1060,Windows 10,60153.12,midrange
+15.6,8,2.04,HP,Notebook,1366x768,Intel Core i7 7500U 2.7GHz,2TB HDD,Intel HD Graphics 620,Windows 10,33513.12,budget
+14.0,8,1.8,Lenovo,2 in 1 Convertible,IPS Panel Full HD / Touchscreen 1920x1080,Intel Core i7 6600U 2.6GHz,512GB SSD,Nvidia Quadro M500M,Windows 7,109244.2464,premium
+14.0,4,1.5,Asus,Notebook,1366x768,Intel Celeron Dual Core N3350 1.1GHz,32GB Flash Storage,Intel HD Graphics 500,Windows 10,14811.84,budget
+15.6,8,1.84,HP,Ultrabook,Full HD 1920x1080,Intel Core i7 7500U 2.7GHz,256GB SSD,Intel HD Graphics 620,Windows 10,40066.56,midrange
+15.6,4,2.23,Acer,Notebook,Full HD 1920x1080,Intel Core i5 7200U 2.5GHz,1TB HDD,Nvidia GeForce 940MX,Windows 10,32820.48,budget
+15.6,16,2.5,Lenovo,Notebook,Full HD 1920x1080,Intel Core i7 6500U 2.5GHz,1.0TB Hybrid,AMD Radeon R7 M360,Windows 10,58554.72,midrange
+17.3,8,3.0,HP,Workstation,IPS Panel Full HD 1920x1080,Intel Core i7 6700HQ 2.6GHz,256GB SSD,Nvidia Quadro M3000M,Windows 7,210424.032,premium
+15.6,8,2.5,Dell,Notebook,1366x768,Intel Core i5 7200U 2.5GHz,1TB HDD,AMD Radeon R7 M445,Windows 10,41771.52,midrange
+17.3,16,3.78,MSI,Gaming,Full HD 1920x1080,Intel Core i7 6820HQ 2.7GHz,256GB SSD +  1TB HDD,Nvidia GeForce GTX 980M,Windows 10,127818.72,premium
+15.6,8,1.88,HP,Ultrabook,Full HD 1920x1080,Intel Core i7 6500U 2.5GHz,256GB SSD,Intel HD Graphics 520,Windows 7,115709.2416,premium
+14.0,16,2.8,Lenovo,2 in 1 Convertible,IPS Panel Touchscreen 2560x1440,Intel Core i7 6600U 2.6GHz,512GB SSD,Intel HD Graphics 520,Windows 10,130003.2,premium
+15.6,8,2.4,MSI,Gaming,Full HD 1920x1080,Intel Core i7 7700HQ 2.8GHz,128GB SSD +  1TB HDD,Nvidia GeForce GTX 1050,Windows 10,60888.384,midrange
+13.3,8,1.48,HP,2 in 1 Convertible,Full HD / Touchscreen 1920x1080,Intel Core i5 6300U 2.4GHz,256GB SSD,Intel HD Graphics 520,Windows 10,86793.12,premium
+15.6,8,2.59,HP,Workstation,IPS Panel Full HD 1920x1080,Intel Core i7 6700HQ 2.6GHz,256GB SSD,Nvidia Quadro M1000M,Windows 7,118761.12,premium
+13.3,8,1.48,HP,2 in 1 Convertible,Touchscreen 2560x1440,Intel Core i7 6600U 2.6GHz,256GB SSD,Intel HD Graphics 520,Windows 10,95850.72,premium
+15.6,8,2.0,HP,Workstation,Full HD 1920x1080,Intel Core i7 6700HQ 2.6GHz,256GB SSD,Nvidia Quadro M1000M,Windows 7,101178.72,premium
+12.5,8,1.26,HP,Ultrabook,Full HD 1920x1080,Intel Core i7 6500U 2.50GHz,256GB SSD,Intel HD Graphics 520,Windows 7,122381.496,premium
+15.6,8,2.18,Dell,Notebook,Full HD 1920x1080,Intel Core i7 7500U 2.7GHz,256GB SSD,Nvidia GeForce 940MX,Windows 10,53807.472,midrange
+15.6,8,1.88,HP,Notebook,Full HD 1920x1080,Intel Core i5 6200U 2.3GHz,256GB SSD,Intel HD Graphics 520,Windows 7,84129.12,premium
+14.0,8,1.27,Lenovo,2 in 1 Convertible,IPS Panel Touchscreen 2560x1440,Intel Core i7 6500U 2.5GHz,256GB SSD,Intel HD Graphics 520,Windows 10,124621.92,premium
+15.6,4,1.9,Lenovo,Notebook,1366x768,Intel Core i3 6006U 2.0GHz,1TB HDD,Intel HD Graphics 520,No OS,18061.92,budget
+15.6,4,1.86,HP,Notebook,1366x768,AMD E-Series 7110 1.8GHz,500GB HDD,AMD Radeon R2 Graphics,Windows 10,15824.16,budget
+15.6,8,2.32,Lenovo,Notebook,Full HD 1920x1080,Intel Core i5 6200U 2.3GHz,1TB HDD,AMD Radeon R5 M330,No OS,31914.72,budget
+15.6,8,2.62,Dell,Gaming,Full HD 1920x1080,Intel Core i7 7700HQ 2.8GHz,1TB HDD,Nvidia GeForce GTX 1050Ti,Windows 10,63882.72,midrange
+15.6,8,2.04,Dell,Notebook,IPS Panel Touchscreen / 4K Ultra HD 3840x2160,Intel Core i5 6300HQ 2.3GHz,256GB SSD,Nvidia GeForce 960M,Windows 10,119916.2304,premium
+15.6,4,1.91,HP,Notebook,Full HD 1920x1080,AMD A6-Series A6-9220 2.5GHz,256GB SSD,AMD Radeon 520,Windows 10,25515.2592,budget
+17.3,16,2.7,MSI,Gaming,Full HD 1920x1080,Intel Core i7 7700HQ 2.8GHz,256GB SSD +  1TB HDD,Nvidia GeForce GTX 1050 Ti,Windows 10,79536.384,premium
+14.0,12,1.4,Lenovo,Ultrabook,Full HD 1920x1080,Intel Core i7 6600U 2.6GHz,512GB SSD,Intel HD Graphics 520,Windows 7,122490.72,premium
+15.6,8,2.5,Lenovo,Notebook,Full HD 1920x1080,Intel Core i5 6200U 2.3GHz,1.0TB Hybrid,AMD Radeon R5 M330,Windows 10,42010.7472,midrange
+13.3,8,1.48,HP,2 in 1 Convertible,Touchscreen 2560x1440,Intel Core i7 6600U 2.6GHz,512GB SSD,Intel HD Graphics 520,Windows 10,108744.48,premium
+14.0,8,1.7,Lenovo,Ultrabook,Full HD 1920x1080,Intel Core i7 6600U 2.6GHz,256GB SSD,Intel HD Graphics 520,Windows 7,79866.72,premium
+14.0,16,1.7,MSI,Gaming,Full HD 1920x1080,Intel Core i7 6700HQ 2.6GHz,256GB SSD +  1TB HDD,Nvidia GeForce GTX 970M,Windows 10,94252.32,premium
+15.6,8,2.62,HP,Gaming,IPS Panel Full HD 1920x1080,Intel Core i7 7700HQ 2.8GHz,1TB HDD,Nvidia GeForce GTX 1050,Windows 10,47898.72,midrange
+15.6,8,2.2,Lenovo,Notebook,1366x768,Intel Core i3 6006U 2.0GHz,1TB HDD,Intel HD Graphics 520,Windows 10,24455.52,budget
+15.6,4,2.1,HP,Notebook,1366x768,Intel Core i5 6200U 2.3GHz,500GB HDD,Intel HD Graphics 520,No OS,25414.0272,budget
+15.6,8,2.62,Dell,Gaming,4K Ultra HD 3840x2160,Intel Core i7 7700HQ 2.8GHz,128GB SSD +  1TB HDD,Nvidia GeForce GTX 1050 Ti,Windows 10,79813.44,premium
+15.6,8,1.95,Lenovo,Notebook,IPS Panel Full HD 1920x1080,Intel Core i5 7200U 2.5GHz,256GB SSD,Intel HD Graphics 620,Windows 10,74059.2,premium
+15.6,4,2.2,Lenovo,Notebook,Full HD 1920x1080,Intel Core i3 6006U 2GHz,1TB HDD,Nvidia GeForce 920MX,Windows 10,24935.04,budget
+14.0,2,1.44,HP,Notebook,1366x768,Intel Celeron Dual Core N3060 1.6GHz,32GB Flash Storage,Intel HD Graphics 400,Windows 10,13266.72,budget
+15.6,8,2.2,MSI,Gaming,IPS Panel Full HD 1920x1080,Intel Core i7 7500U 2.7GHz,1TB HDD,Nvidia GeForce GTX 1050,Windows 10,44701.92,midrange
+15.6,8,1.96,HP,Notebook,Full HD 1920x1080,Intel Core i7 6500U 2.5GHz,256GB SSD,Intel HD Graphics 520,Windows 10,36177.12,budget
+15.6,16,2.1,HP,Notebook,Full HD 1920x1080,Intel Core i7 8550U 1.8GHz,512GB SSD,Intel UHD Graphics 620,Windows 10,61751.52,midrange
+15.6,4,2.2,Asus,Notebook,1366x768,Intel Celeron Dual Core N3050 1.6GHz,500GB HDD,Intel HD Graphics,Windows 10,19660.32,budget
+15.6,4,2.1,Lenovo,Notebook,1366x768,Intel Core i5 6200U 2.3GHz,500GB HDD,Intel HD Graphics 520,No OS,21205.44,budget
+15.6,8,2.2,Lenovo,Notebook,Full HD 1920x1080,Intel Core i7 7500U 2.7GHz,1TB HDD,Nvidia GeForce 940MX,No OS,37775.52,budget
+14.0,4,2.0,Asus,Notebook,Full HD 1920x1080,Intel Core i3 7100U 2.4GHz,256GB SSD,Intel HD Graphics 620,Windows 10,40972.32,midrange
+15.6,4,2.32,Lenovo,Notebook,Full HD 1920x1080,Intel Core i7 6500U 2.5GHz,1.0TB Hybrid,Intel HD Graphics 520,Windows 7,43956.0,midrange
+15.6,16,3.31,Lenovo,Gaming,IPS Panel Full HD 1920x1080,Intel Core i7 6700HQ 2.6GHz,512GB SSD,Nvidia GeForce GTX 960,Windows 10,69530.4,premium
+15.6,16,1.91,MSI,Gaming,Full HD 1920x1080,Intel Core i7 6700HQ 2.6GHz,128GB SSD +  1TB HDD,Nvidia GeForce GTX 970M,Windows 10,114731.5536,premium
+15.6,4,2.07,HP,Notebook,1366x768,Intel Core i3 6100U 2.3GHz,500GB HDD,Intel HD Graphics 520,Windows 10,34632.0,budget
+14.0,8,1.36,Lenovo,2 in 1 Convertible,IPS Panel Touchscreen 2560x1440,Intel Core i5 6200U 2.3GHz,256GB SSD,Intel HD Graphics 520,Windows 10,87219.36,premium
+15.6,6,1.54,Lenovo,Ultrabook,Full HD 1920x1080,Intel Core i7 7500U 2.7GHz,256GB SSD,Nvidia GeForce 920M,Windows 10,44275.68,midrange
+15.6,8,1.98,Dell,Notebook,Full HD 1920x1080,Intel Core i7 7500U 2.7GHz,256GB SSD,Nvidia GeForce GT 940MX,Linux,47686.1328,midrange
+15.6,4,2.1,Acer,Notebook,1366x768,Intel Celeron Dual Core N3350 2GHz,500GB HDD,Intel HD Graphics 500,Windows 10,17742.24,budget
+15.6,6,2.18,HP,Notebook,IPS Panel Full HD 1920x1080,Intel Core i7 6700HQ 2.6GHz,1TB HDD,Nvidia GeForce GTX 960M,Windows 10,42570.72,midrange
+15.6,8,2.591,Asus,Gaming,IPS Panel Full HD 1920x1080,Intel Core i7 6700HQ 2.6GHz,256GB SSD +  1TB HDD,Nvidia GeForce GTX 960M,Windows 10,48431.52,midrange
+15.6,16,2.09,Dell,2 in 1 Convertible,Full HD / Touchscreen 1920x1080,Intel Core i7 7500U 2.7GHz,512GB SSD,Intel HD Graphics 620,Windows 10,62817.12,midrange
+15.6,4,2.23,Acer,Notebook,Full HD 1920x1080,Intel Core i5 7200U 2.5GHz,256GB SSD,Nvidia GeForce 940MX,Windows 10,36816.48,budget
+13.3,8,1.23,Dell,Ultrabook,Quad HD+ / Touchscreen 3200x1800,Intel Core i5 6300U 2.4GHz,256GB SSD,Intel HD Graphics 520,Linux,58554.72,midrange
+17.3,16,4.2,Acer,Gaming,IPS Panel Full HD 1920x1080,Intel Core i7 7700HQ 2.8GHz,256GB SSD +  1TB HDD,Nvidia GeForce GTX 1070,Windows 10,138474.72,premium
+15.6,8,2.4,Lenovo,Gaming,IPS Panel Full HD 1920x1080,Intel Core i5 7300HQ 2.5GHz,1TB HDD,Nvidia GeForce GTX 1050,Windows 10,43636.32,midrange
+12.3,4,1.15,Samsung,2 in 1 Convertible,IPS Panel Touchscreen 2400x1600,Samsung Cortex A72&A53 2.0GHz,32GB Flash Storage,ARM Mali T860 MP4,Chrome OS,35111.52,budget
+15.6,4,1.86,HP,Notebook,1366x768,Intel Core i5 7200U 2.5GHz,500GB HDD,Intel HD Graphics 620,Windows 10,25840.8,budget
+12.0,8,0.92,Apple,Ultrabook,IPS Panel Retina Display 2304x1440,Intel Core M 1.1GHz,256GB Flash Storage,Intel HD Graphics 5300,Mac OS X,61964.64,midrange
+13.3,8,1.6,Dell,2 in 1 Convertible,IPS Panel Full HD / Touchscreen 1920x1080,Intel Core i5 7200U 2.5GHz,256GB SSD,Intel HD Graphics 620,Windows 10,63882.72,midrange
+15.6,12,2.21,HP,Notebook,IPS Panel Full HD 1920x1080,Intel Core i7 7700HQ 2.8GHz,128GB SSD +  1TB HDD,Nvidia GeForce GTX 1050,Windows 10,70702.56,premium
+15.6,4,1.9,Lenovo,Notebook,1366x768,Intel Core i3 6006U 2GHz,1TB HDD,AMD Radeon R5 M430,No OS,19607.04,budget
+17.3,16,4.3,Asus,Gaming,IPS Panel Full HD 1920x1080,Intel Core i7 6700HQ 2.6GHz,512GB SSD +  1TB HDD,Nvidia GeForce GTX 980M,Windows 10,114552.0,premium
+15.6,4,2.1,Acer,Notebook,1366x768,Intel Celeron Dual Core N3350 2GHz,1TB HDD,Intel HD Graphics 500,Linux,14492.16,budget
+17.3,16,2.43,MSI,Gaming,Full HD 1920x1080,Intel Core i7 7700HQ 2.8GHz,256GB SSD +  1TB HDD,Nvidia GeForce GTX 1060,Windows 10,109165.392,premium
+15.6,4,2.3,Dell,Notebook,1366x768,Intel Core i3 6006U 2.0GHz,128GB SSD,AMD Radeon R7 M440,Windows 10,26586.72,budget
+15.6,8,2.2,Lenovo,Notebook,1366x768,Intel Core i7 6500U 2.5GHz,500GB HDD,Nvidia GeForce 920MX,No OS,33513.12,budget
+13.3,16,1.2,Dell,Ultrabook,Quad HD+ / Touchscreen 3200x1800,Intel Core i7 7500U 2.7GHz,512GB SSD,Intel HD Graphics 620,Windows 10,142790.4,premium
+15.6,8,2.2,Asus,Gaming,Full HD 1920x1080,Intel Core i7 6700HQ 2.6GHz,1TB HDD,Nvidia GeForce GTX 1060,Windows 10,62284.32,midrange
+15.6,8,2.36,Dell,Notebook,Full HD 1920x1080,Intel Core i5 7200U 2.5GHz,256GB SSD,AMD Radeon R7 M445,Windows 10,47365.92,midrange
+15.6,8,1.91,HP,Notebook,1366x768,Intel Core i5 7200U 2.5GHz,256GB SSD,Intel HD Graphics 620,Windows 10,30849.12,budget
+15.6,4,2.2,Lenovo,Notebook,1366x768,AMD E-Series 9000 2.2GHz,500GB HDD,AMD Radeon R2 Graphics,Windows 10,15930.72,budget
+17.3,8,3.3,Acer,Notebook,1600x900,Intel Core i3 6006U 2.0GHz,1TB HDD,Nvidia GeForce 940MX,Windows 10,33513.12,budget
+15.6,16,2.2,Asus,Gaming,Full HD 1920x1080,Intel Core i7 7700HQ 2.8GHz,256GB SSD +  1TB HDD,Nvidia GeForce GTX 1070,Windows 10,130482.72,premium
+12.0,8,0.92,Apple,Ultrabook,IPS Panel Retina Display 2304x1440,Intel Core M 1.2GHz,512GB Flash Storage,Intel HD Graphics 515,Mac OS X,68145.12,midrange
+15.6,16,2.2,Asus,Notebook,Full HD 1920x1080,Intel Core i7 7700HQ 2.8GHz,128GB SSD +  1TB HDD,Nvidia GeForce GTX 1060,Windows 10,93186.72,premium
+17.3,16,2.43,MSI,Gaming,IPS Panel Full HD 1920x1080,Intel Core i7 6700HQ 2.6GHz,256GB SSD +  1TB HDD,Nvidia GeForce GTX 1060,Windows 10,103842.1872,premium
+15.6,8,2.191,Dell,2 in 1 Convertible,IPS Panel Full HD / Touchscreen 1920x1080,Intel Core i5 7200U 2.5GHz,256GB SSD,Intel HD Graphics 620,Windows 10,53226.72,midrange
+17.3,16,2.9,Asus,Gaming,Full HD 1920x1080,Intel Core i7 7700HQ 2.8GHz,256GB SSD +  1TB HDD,Nvidia GeForce GTX 1060,Windows 10,103842.72,premium
+11.6,2,1.3,Acer,Netbook,1366x768,Intel Celeron Dual Core 3205U 1.5GHz,32GB SSD,Intel HD Graphics,Chrome OS,9270.72,budget
+17.3,4,3.3,Acer,Notebook,1600x900,Intel Core i3 6006U 2GHz,1TB HDD,Nvidia GeForce 940MX,Windows 10,31861.44,budget
+17.3,8,2.8,Lenovo,Notebook,1600x900,Intel Core i5 7200U 2.5GHz,1TB HDD,Intel HD Graphics 620,No OS,28717.92,budget
+15.6,8,2.6,Lenovo,Gaming,IPS Panel Full HD 1920x1080,Intel Core i7 6700HQ 2.6GHz,128GB SSD +  1TB HDD,Nvidia GeForce GTX 960<U+039C>,Windows 10,67772.16,midrange
+14.0,8,1.2,Acer,2 in 1 Convertible,IPS Panel Full HD / Touchscreen 1920x1080,Intel Core i7 7Y75 1.3GHz,256GB SSD,Intel HD Graphics 615,Windows 10,61218.72,midrange
+15.6,8,2.3,Lenovo,Notebook,IPS Panel Full HD 1920x1080,Intel Core i7 6600U 2.6GHz,256GB SSD,Intel HD Graphics 520,Windows 10,81465.12,premium
+15.6,8,2.2,MSI,Gaming,Full HD 1920x1080,Intel Core i7 6700HQ 2.6GHz,128GB SSD +  1TB HDD,Nvidia GeForce GTX 1060,Windows 10,78647.1408,premium
+15.6,6,2.1,HP,Notebook,Full HD 1920x1080,AMD A12-Series 9720P 2.7GHz,1TB HDD,AMD Radeon 530,Windows 10,28185.12,budget
+12.5,8,1.26,Dell,Ultrabook,Full HD / Touchscreen 1920x1080,Intel Core i5 6300U 2.4GHz,256GB SSD,Intel HD Graphics 520,Windows 7,91288.3536,premium
+15.0,4,2.08,Dell,2 in 1 Convertible,Full HD / Touchscreen 1920x1080,Intel Core i3 7100U 2.4GHz,500GB HDD,Intel HD Graphics 620,Windows 10,27119.52,budget
+15.6,4,2.65,Asus,Notebook,1366x768,Intel Pentium Quad Core N3710 1.6GHz,1TB HDD,Intel HD Graphics 405,Windows 10,16463.52,budget
+13.3,8,1.29,Dell,Ultrabook,Quad HD+ / Touchscreen 3200x1800,Intel Core i7 7500U 2.7GHz,256GB SSD,Intel HD Graphics 620,Windows 10,78694.56,premium
+15.6,4,2.18,Dell,Notebook,1366x768,Intel Core i5 7200U 2.5GHz,1TB HDD,Intel HD Graphics 520,Linux,27804.7008,budget
+15.6,16,2.6,Lenovo,Gaming,IPS Panel Full HD / Touchscreen 1920x1080,Intel Core i7 6700HQ 2.6GHz,128GB SSD +  1TB HDD,Nvidia GeForce GTX 960M,Windows 10,54825.12,midrange
+15.6,8,2.2,MSI,Gaming,Full HD 1920x1080,Intel Core i7 7700HQ 2.8GHz,128GB SSD +  1TB HDD,Nvidia GeForce GTX 1050,Windows 10,61218.72,midrange
+12.5,16,1.3,Lenovo,Netbook,IPS Panel Full HD / Touchscreen 1920x1080,Intel Core i7 6500U 2.50GHz,512GB SSD,Intel HD Graphics 520,Windows 10,87912.0,premium
+14.0,16,1.95,Razer,Gaming,Full HD 1920x1080,Intel Core i7 7700HQ 2.8GHz,1TB SSD,Nvidia GeForce GTX 1060,Windows 10,186426.72,premium
+15.6,8,2.3,Dell,Notebook,Touchscreen 1366x768,Intel Core i3 7100U 2.4GHz,1TB HDD,Intel HD Graphics 620,Windows 10,24988.8528,budget
+17.3,16,2.7,MSI,Gaming,Full HD 1920x1080,Intel Core i7 7700HQ 2.8GHz,256GB SSD +  1TB HDD,Nvidia GeForce GTX 1060,Windows 10,85141.44,premium
+11.6,4,1.08,Apple,Ultrabook,1366x768,Intel Core i5 1.6GHz,256GB Flash Storage,Intel HD Graphics 6000,Mac OS X,51095.52,midrange
+15.6,4,2.1,HP,Notebook,Full HD 1920x1080,Intel Core i3 6006U 2GHz,1TB HDD,Intel HD Graphics 520,Windows 10,25467.84,budget
+14.0,8,1.54,HP,Ultrabook,2560x1440,Intel Core i7 6500U 2.5GHz,256GB SSD,Intel HD Graphics 520,Windows 7,117119.5632,premium
+15.6,4,2.24,Dell,Notebook,1366x768,Intel Core i5 6200U 2.3GHz,500GB HDD,Intel HD Graphics 520,Windows 7,39267.36,midrange
+15.6,8,2.3,MSI,Gaming,Full HD 1920x1080,Intel Core i7 6700HQ 2.6GHz,128GB SSD +  1TB HDD,Nvidia GeForce GTX 960M,Windows 10,62284.32,midrange
+13.3,16,1.4,Lenovo,Notebook,IPS Panel Full HD 1920x1080,Intel Core i7 7500U 2.7GHz,512GB SSD,Intel HD Graphics 620,Windows 10,79866.72,premium
+15.6,6,2.2,Lenovo,Notebook,Full HD 1920x1080,AMD A12-Series 9720P 3.6GHz,256GB SSD,AMD Radeon 530,Windows 10,31838.5296,budget
+13.3,8,1.45,Asus,Ultrabook,Full HD 1920x1080,Intel Core i7 6500U 2.5GHz,256GB SSD,Intel HD Graphics 520,Windows 10,68198.4,midrange
+15.6,4,2.4,Acer,Notebook,1366x768,Intel Core i3 6006U 2.0GHz,500GB HDD,Intel HD Graphics 520,Linux,19276.704,budget
+17.3,16,2.77,Dell,2 in 1 Convertible,Full HD / Touchscreen 1920x1080,Intel Core i7 7500U 2.7GHz,512GB SSD,Nvidia GeForce 940MX,Windows 10,95850.72,premium
+14.0,4,1.54,HP,Notebook,Full HD 1920x1080,Intel Core i5 6200U 2.3GHz,256GB SSD,Intel HD Graphics 520,Windows 7,58607.4672,midrange
+14.0,4,1.6,Dell,Notebook,1366x768,Intel Core i5 7200U 2.5GHz,500GB HDD,Intel HD Graphics 620,Windows 10,46620.0,midrange
+15.6,16,2.34,Asus,Gaming,IPS Panel Full HD 1920x1080,Intel Core i7 6700HQ 2.6GHz,256GB SSD +  1TB HDD,Nvidia GeForce GTX 1070,Windows 10,123876.0,premium
+15.6,8,2.3,Lenovo,Notebook,IPS Panel Full HD 1920x1080,Intel Core i5 7200U 2.5GHz,256GB SSD,Intel HD Graphics 620,No OS,30529.44,budget
+13.3,8,1.24,Dell,2 in 1 Convertible,Quad HD+ / Touchscreen 3200x1800,Intel Core i5 7Y54 1.2GHz,256GB SSD,Intel HD Graphics 615,Windows 10,96596.64,premium
+15.6,4,2.2,Dell,Notebook,1366x768,Intel Pentium Quad Core N3710 1.6GHz,500GB HDD,Intel HD Graphics,Linux,17262.72,budget
+15.6,4,1.86,HP,Notebook,1366x768,AMD A6-Series 9220 2.5GHz,500GB HDD,AMD Radeon R4 Graphics,Windows 10,21258.72,budget
+15.6,6,2.4,Lenovo,Notebook,Full HD 1920x1080,Intel Core i3 6100U 2.3GHz,128GB SSD,Nvidia GeForce 920MX,Windows 10,30316.32,budget
+14.0,8,1.9,Lenovo,Notebook,IPS Panel Full HD 1920x1080,Intel Core i5 6200U 2.3GHz,256GB SSD,Intel HD Graphics 520,Windows 10,57116.16,midrange
+15.6,4,2.2,Dell,Notebook,1366x768,Intel Pentium Quad Core N3700 1.6GHz,500GB HDD,Intel HD Graphics,Windows 10,23655.7872,budget
+15.6,4,2.0,Asus,Notebook,1366x768,Intel Celeron Dual Core N3350 1.1GHz,1TB HDD,Intel HD Graphics 500,Windows 10,18061.92,budget
+17.3,16,4.0,Asus,Gaming,IPS Panel Full HD 1920x1080,Intel Core i7 6700HQ 2.6GHz,128GB SSD +  1TB HDD,Nvidia GeForce GTX 970M,Windows 10,101232.0,premium
+15.6,4,2.29,Dell,Notebook,1366x768,Intel Core i3 6006U 2GHz,500GB HDD,Intel HD Graphics 520,Windows 10,26107.2,budget
+15.6,8,2.32,Lenovo,Notebook,Full HD 1920x1080,Intel Core i7 6500U 2.5GHz,1.0TB Hybrid,AMD Radeon R5 M330,Windows 7,47685.6,midrange
+15.6,8,2.4,MSI,Gaming,Full HD 1920x1080,Intel Core i7 6700HQ 2.6GHz,128GB SSD +  1TB HDD,Nvidia GeForce GTX 960M,Windows 10,65481.12,midrange
+14.0,4,1.8,Lenovo,2 in 1 Convertible,Full HD / Touchscreen 1920x1080,Intel Core i5 6200U 2.3GHz,128GB SSD,Intel HD Graphics 520,Windows 10,44382.7728,midrange
+13.3,8,1.2,Asus,Ultrabook,IPS Panel Full HD 1920x1080,Intel Core M 6Y30 0.9GHz,512GB SSD,Intel HD Graphics 515,Windows 10,38841.12,budget
+15.6,6,2.3,Dell,Notebook,1366x768,Intel Core i3 7100U 2.4GHz,1TB HDD,Intel HD Graphics 620,Windows 10,24455.52,budget
+15.6,4,2.4,Acer,Notebook,1366x768,Intel Celeron Dual Core N3060 1.6GHz,500GB HDD,Intel HD Graphics 400,Linux,15397.92,budget
+15.6,2,2.2,Dell,Notebook,1366x768,Intel Celeron Dual Core N3050 1.6GHz,500GB HDD,Intel HD Graphics,Windows 10,20193.12,budget
+15.6,8,2.6,Lenovo,Notebook,IPS Panel Full HD 1920x1080,Intel Core i7 6700HQ 2.6GHz,1TB HDD,Nvidia GeForce GTX 960M,Windows 10,47898.72,midrange
+15.6,6,2.04,HP,Notebook,Full HD 1920x1080,AMD A9-Series 9410 2.9GHz,1.0TB Hybrid,AMD Radeon R7 M440,Windows 10,29303.4672,budget
+15.6,8,2.3,Dell,Notebook,1366x768,Intel Core i7 7500U 2.7GHz,1TB HDD,AMD Radeon R5 M430,Linux,42943.1472,midrange
+11.6,2,1.17,HP,Netbook,1366x768,Intel Celeron Dual Core N3060 1.6GHz,32GB Flash Storage,Intel HD Graphics 400,Windows 10,11135.52,budget
+15.6,4,2.2,Asus,Notebook,1366x768,Intel Core i7 6500U 2.5GHz,500GB HDD,Nvidia GeForce 920M,Windows 10,38378.6496,budget
+14.0,4,1.8,Lenovo,2 in 1 Convertible,IPS Panel Full HD / Touchscreen 1920x1080,Intel Core i7 6500U 2.5GHz,128GB SSD,Intel HD Graphics 520,Windows 10,33992.64,budget
+13.3,16,1.3,Lenovo,2 in 1 Convertible,IPS Panel Quad HD+ / Touchscreen 3200x1800,Intel Core i7 6500U 2.5GHz,512GB SSD,Intel HD Graphics 520,Windows 10,79866.72,premium
+14.0,2,1.5,Lenovo,Notebook,1366x768,Intel Celeron Dual Core N3050 1.6GHz,64GB Flash Storage,Intel HD Graphics,Windows 10,12201.12,budget
+15.6,6,2.19,HP,Notebook,1366x768,Intel Core i7 6500U 2.5GHz,1TB HDD,AMD Radeon R5 M330,Windows 10,40705.92,midrange
