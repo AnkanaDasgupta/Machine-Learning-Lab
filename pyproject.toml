@@ -1,7 +1,7 @@
 [project]
 name = "machine-learning-lab"
-version = "0.1.0"
-description = "Add your description here"
+version = "1.0.0"
+description = "College ML lab classes"
 readme = "README.md"
 authors = [
     { name = "sayantanbal", email = "balsayantan3@gmail.com" }
@@ -11,15 +11,12 @@ dependencies = [
     "kagglehub>=1.0.3",
     "matplotlib>=3.11.2",
     "pandas>=3.1.1",
+    "pillow>=13.0.0",
     "scikit-learn>=1.9.1",
 ]
 
-[project.scripts]
-machine-learning-lab = "machine_learning_lab:main"
-
-[build-system]
-requires = ["uv_build>=0.13.10,<0.14.0"]
-build-backend = "uv_build"
+[tool.uv]
+package = false
 
 [dependency-groups]
 dev = [
