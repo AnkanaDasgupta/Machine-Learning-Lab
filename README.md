@@ -1,45 +1,84 @@
 # Machine Learning Lab
 
-## Kaggle data access
+A collection of Jupyter notebooks for practicing Python data tools and
+introductory machine-learning workflows. Each lesson is meant to be opened and
+run independently.
 
-KaggleHub 1.0.3 is installed; the Kaggle CLI is not required. The public laptop
-and AI-requirements datasets used in this lab downloaded successfully without a
-configured API token. KaggleHub caches raw downloads outside the repository.
+## Get started
 
-The API token visible in the shared screenshot is exposed. Revoke it in Kaggle
-and do not use or commit it. If Kaggle requires authentication for another
-dataset, create a fresh token and set `KAGGLE_API_TOKEN` only in the current
-PowerShell session:
+The project requires Python 3.14 or newer and uses `uv` to manage its
+environment and dependencies:
 
-```powershell
-$secureToken = Read-Host "Kaggle API token" -AsSecureString
-$env:KAGGLE_API_TOKEN = [System.Net.NetworkCredential]::new("", $secureToken).Password
+```bash
+uv sync
 ```
 
-Install or refresh project dependencies with `uv sync`.
+In VS Code, open a notebook under `src/`, select the project `.venv` Python
+environment as its kernel, then choose **Run All**. Run cells from top to
+bottom: the first code cell installs that notebook's screenshot capture hook.
 
-## Lesson notebooks
+## Lessons
 
-Each numbered lesson folder under `src/` contains its notebook. The
-workspace is configured to use the project-root `.venv`; select the **Python
-(Machine Learning Lab)** kernel in each notebook. Install or refresh the
-environment with `uv sync`.
+| Folder | Topics and data |
+| --- | --- |
+| `src/01_numpy/` | NumPy arrays, matrix operations, summaries, image pixels, and sales |
+| `src/02_pandas/` | Kaggle AI job-requirements data, pandas EDA, and five feature-scaling methods |
+| `src/03_linear_regression/` | Simple linear regression on scikit-learn's Diabetes dataset |
+| `src/04_multilinear_regression/` | Multiple regression on seeded synthetic home-price data |
+| `src/05_polynomial_regression/` | Linear vs. quadratic regression on seeded synthetic data |
+| `src/06_knn/` | k-nearest neighbors on scikit-learn's Iris dataset |
+| `src/07_svm/` | Support vector classification on scikit-learn's Breast Cancer dataset |
+| `src/08_multilinear_regression/` | Multiple regression on laptop features and prices |
 
-The [02_pandas notebook](./src/02_pandas/02_pandas.ipynb) contains Assignment 2:
-inspection and five numeric feature-scaling methods applied to Kaggle's [AI
-Skills in Job Requirements
-dataset](https://www.kaggle.com/datasets/datamatastudios/ai-requirements-index).
-It includes the assignment's `seniority`, `pct`, and `required_count` fields.
-Credit Datamata Studios; the dataset is licensed under CC BY 4.0.
+Every model lesson contains its own EDA before training. Lessons 03, 06, and 07
+use datasets included with scikit-learn; lessons 04 and 05 create their sample
+data in the notebook. Lesson 08 reads the tracked
+[`src/data/laptop_prices_preprocessed.csv`](./src/data/laptop_prices_preprocessed.csv)
+and performs its own EDA. These lessons do not depend on running another
+notebook first.
 
-Run [eda_laptop_prices.ipynb](./src/eda_laptop_prices.ipynb) first to explore
-the Kaggle laptop-price dataset and create
-`src/data/laptop_prices_preprocessed.csv`. The regression and classification
-notebooks use this same cleaned dataset.
+Lesson 02 downloads the public [AI Skills in Job Requirements
+dataset](https://www.kaggle.com/datasets/datamatastudios/ai-requirements-index)
+through KaggleHub. It uses `seniority`, `pct`, and `required_count` for the
+assignment. Dataset credit: Datamata Studios, CC BY 4.0. KaggleHub needs
+network access on the first download and caches the raw dataset outside the
+repository. Do not put API tokens or other secrets in notebooks or source
+control.
 
-Run notebook cells from the top (or choose **Run All**) so the first code cell
-can enable output capture. Each subsequent code cell automatically saves a
-PNG of its output (text, tables, or image output) in `src/outputs/<lesson>/`.
-The PNG contains only the output, not the code. Files are named
-`output-001.png`, `output-002.png`, and so on for output-producing cells. The
-notebook continues to display and save its normal outputs as well.
+## Optional laptop-price exploration
+
+[`src/eda_laptop_prices.ipynb`](./src/eda_laptop_prices.ipynb) explores the
+raw Kaggle laptop-price dataset, cleans its fields, and can regenerate the
+tracked preprocessed CSV used by lesson 08. This is optional: lesson 08 can run
+from the CSV without running the EDA notebook first.
+
+[`src/laptop_data.py`](./src/laptop_data.py) contains the download,
+preprocessing, and saving helpers used by that optional EDA notebook. Keep it
+if you want to run or modify the laptop-price preparation workflow.
+
+[`src/prepare_lesson_datasets.py`](./src/prepare_lesson_datasets.py) can export
+local CSV copies of the datasets for lessons 03–07. The notebooks now load or
+generate their data directly, so running this utility is not required.
+
+## Output screenshots
+
+[`src/output_screenshots.py`](./src/output_screenshots.py) captures each
+output-producing cell as a PNG in `src/outputs/<lesson>/`. The screenshots show
+cell output only; normal notebook outputs remain visible in VS Code too.
+Rerunning a notebook replaces that lesson's numbered screenshots. Text and
+tables are rendered for readability, and Matplotlib figures use a higher DPI.
+
+## Main project files
+
+```text
+pyproject.toml                 Dependencies and Python requirement
+uv.lock                        Locked dependency versions
+src/
+  01_numpy/ ... 08_*/           Lesson notebooks
+  data/                         Tracked lesson and laptop-price CSVs
+  outputs/                      Generated output screenshots by lesson
+  eda_laptop_prices.ipynb       Optional laptop dataset exploration
+  laptop_data.py                Laptop dataset preparation helpers
+  output_screenshots.py         Notebook output-to-PNG capture helper
+  prepare_lesson_datasets.py    Optional CSV export utility
+```
