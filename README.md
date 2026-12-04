@@ -32,10 +32,9 @@ bottom: the first code cell installs that notebook's screenshot capture hook.
 
 Every model lesson contains its own EDA before training. Lessons 03, 06, and 07
 use datasets included with scikit-learn; lessons 04 and 05 create their sample
-data in the notebook. Lesson 08 reads the tracked
-[`src/data/laptop_prices_preprocessed.csv`](./src/data/laptop_prices_preprocessed.csv)
-and performs its own EDA. These lessons do not depend on running another
-notebook first.
+data in the notebook. Lesson 08 downloads the raw Kaggle laptop dataset and
+shows its inspection and preprocessing steps in the notebook. It does not read
+or require a preprocessed CSV or another notebook.
 
 Lesson 02 downloads the public [AI Skills in Job Requirements
 dataset](https://www.kaggle.com/datasets/datamatastudios/ai-requirements-index)
@@ -45,16 +44,9 @@ network access on the first download and caches the raw dataset outside the
 repository. Do not put API tokens or other secrets in notebooks or source
 control.
 
-## Optional laptop-price exploration
-
-[`src/eda_laptop_prices.ipynb`](./src/eda_laptop_prices.ipynb) explores the
-raw Kaggle laptop-price dataset, cleans its fields, and can regenerate the
-tracked preprocessed CSV used by lesson 08. This is optional: lesson 08 can run
-from the CSV without running the EDA notebook first.
-
-[`src/laptop_data.py`](./src/laptop_data.py) contains the download,
-preprocessing, and saving helpers used by that optional EDA notebook. Keep it
-if you want to run or modify the laptop-price preparation workflow.
+Lesson 08 requires network access to download the public dataset on its first
+run; KaggleHub caches the raw download outside the repository. The tracked
+`src/data/laptop_prices_preprocessed.csv` is not used by that notebook.
 
 [`src/prepare_lesson_datasets.py`](./src/prepare_lesson_datasets.py) can export
 local CSV copies of the datasets for lessons 03–07. The notebooks now load or
